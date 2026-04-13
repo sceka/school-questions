@@ -1,0 +1,256 @@
+FIZIKA
+EKSTERNA PROVJERA ZNANJA NA KRAJU III CIKLUSA OSNOVNE ŠKOLE
+MAJ 2016.GOD.
+UPUTSTVO ZA BODOVANJE
+Napomene:
+ Pridržavajte se predloženog uputstva za bodovanje kako bi svi učenici bili na isti način
+ocijenjeni.
+ Ne ispravljajte i ne dopunjujte zadatke već bodujte samo ono što je napisano.
+ Zadatke otvorenog tipa učenici bi trebalo da rješavaju postupno, kao i da pravilno
+zapisuju jedinice mjere. Učenici mogu tokom rada brojne vrijednosti zaokružiti na dvije
+decimale pa to morate uzeti u ubzir prilikom ocjenjivanja.
+ Prilikom rješavanja zadataka, za vrijednost ubrzanje slobodnog pada pri površini
+Zemlje umjesto g= 9,81 m/s2 učenici često koriste g= 10 m/s2, pa time prave grešku u
+izračunavanju brojne vrijednosti. Ukoliko je postupak rješavanja tačan može se i brojna
+vrijednost dobijena na ovaj način način uzeti kao tačna.
+ Prilikom rješavanja zadataka otvorenog tipa, kada učenici treba da daju kratak
+odgovor, greške u pravopisu i gramatici treba zanemariti, osim ako su takve da utiču
+na tačno rješenje.
+ Ukoliko je učenik napisao tačno rješenje zadatka otvorenog tipa a ono ne slijedi iz
+tačnog postupka, rješenje se ne priznaje.
+ Ukoliko je učenik radio zadatak na neki drugi ispravan način koji nije predviđen
+datom shemom vrednujte ga sa maksimalnim brojem bodova.
+ Ukoliko je učenik rješevao zadatak otvorenog tipa na više mjesta i načina a nije
+nedvosmislemo označio koje rješenje ocjenjivač treba da boduje, tada bodujte prvo
+rješenje tj. prvi način.
+Učenikov rad mora biti napisan hemijskom olovkom. Samo skice i grafici mogu biti nacrtani
+grafitnom olovkom.
+Zadatak vrednujte sa nula bodova ako je:
+- netačan ili nije rađen
+- zaokruženo više ponuđenih odgovora
+- nečitko i nejasno napisan
+- rješenje napisano grafitnom olovkom
+Maksimalan broj bodova u ovom testu je 30.
+Netačno riješen zadatak ne donosi negativne bodove
+.
+
+-- 1 of 8 --
+
+2
+Rješenja sa uputstvom za bodovanjem
+1.
+B. 500
+Tačan odgovor 2 boda__________________________________________________________
+2.
+A.	2
+m
+0, 2 s u smjeru sile	2	F
+
+Tačan odgovor 2 boda____________________________________________________________
+3.
+B. 11,70 kJ
+Tačan odgovor 2 boda___________________________________________________________
+4.
+Fizička veličina Tačno Netačno
+sila X
+brzina X
+vrijeme X
+zapremina X
+masa X
+Četiri tačna odgovora 1 bod.
+Pet tačnih odgovora 2 boda_____________________________________________________
+5.
+Sila potiska koja djeluje na kuglu zaronjenu u sud sa tečnošću zavisi od:
+Tvrdnja Tačna Netačna
+dubine suda X
+gustine tečnosti X
+zapremine kugle X
+zapremine suda X
+Tri tačna odgovora 1 bod.
+Četiri tačna odgovora 2 boda_____________________________________________________
+
+-- 2 of 8 --
+
+3
+6.
+Tri tačna odgovora 1 bod.
+Četiri tačna odgovora 2 boda_____________________________________________________
+7.
+B A D C
+Tačno ređanje 1 boda__________________________________________________________
+8.
+A. Pri kretanju tijela od položaja A ka položaju B smanjuje se potencijalna_ energija , a
+povećava kinetička energija.
+Zadio odgovora smanjuje se potencijalna 1 bod
+Za dio odgovora: povećava kinetička energija 1 bod
+Za tačan odgovor A dati 2 boda
+B. Zbog tehničkog nedostatka u testu (izostaje jedna linija) ovaj dio zadatka se ne boduje.
+________________________________________________________________________
+9.
+Maksimalno rastojanje za koje se tijelo koje osciluje pomjeri u odnosu na ravnotežni položaj
+naziva se amplituda.
+Tačan odgovor 1 bod__________________________________________________________
+10. Ako koristimo pravilo desne ruke, strelica A predstavlja smjer struje (1 bod)
+a strelica B smjer magnetnog polja( 1 bod)(ili smjer linija sile magnetnog polja)
+Tačan odgovor 2 boda__________________________________________________________
+Formula Tačna Netačna
+A. x
+B. x
+C. x
+D. x
+
+-- 3 of 8 --
+
+4
+11.
+S
+l
+R 	
+
+2	6
+3	8
+10	2
+10	4	10	8	,	2
+m
+m	m
+R 
+
+
+			
+
+		
+
+	
+ 
+
+10	6	,	5
+10	2
+10	2	,	11 2	6
+2	5
+m
+m
+R
+	 56	R	
+…………………………………………………………………….1 bod
+R	I	U
+R
+U
+I 				
+…………………………………………………………...1 bod
+V	A	U 84	56	5	,	1 				
+……………………………………………………….. 1 bod
+Tačno riješen zadatak 3 boda________________________________________________
+12.
+ 		1 2	U 50V 50V 100V.............1bod
+U
+E d
+100V V N
+E 2500 ................1bod
+0, 04m m C
+       
+
+ 
+   
+ 
+Tačno riješen zadatak 2 boda________________________________________________
+13.
+A. Početna brzina tijela jem
+2 s ………….1 bod
+0
+2
+v v	v
+B. a t t
+m m
+6 2 m	s sa 1 .....................1bod
+4s s
+	
+ 
+
+
+ 
+0
+sr
+v v m
+C. v 4 ...............1bod
+2 s
+
+ 
+Prihvata se svaki fizički ispravan način rješavanja ovog zadatka.
+Tačno riješen zadatak 3 boda_______________________________________________
+
+-- 4 of 8 --
+
+5
+14.
+0
+2
+v v gt
+m m m
+v 20 10 1s 10 ...............1bod
+s s s
+ 
+   
+2
+2
+k
+k
+m
+0, 05kg 10
+m v s
+E 2 2
+E 2, 5J.................1bod
+ 
+    
+
+Tačno riješen zadatak 2 boda________________________________________________
+15.
+ 	
+2
+2
+2 2
+2
+2 2
+1
+T
+g	1
+2 l
+g	1
+4
+g ............................1bod
+4
+m
+10 s 0, 40m........................1bod
+0, 8Hz 43, 14
+ 
+  
+  
+   
+ 
+
+Ukoliko se uzme da je	2
+m
+g 9,81 s
+	 , tada je rješenje	0, 39m	
+Ili Tačno izražena dužina preko perioda2
+2
+T g ............................1bod
+4
+ 
+Tačno izračunata vrijednost:
+0, 40m........................1bod	
+Tačno riješen zadatak 2 boda________________________________________________
+
+-- 5 of 8 --
+
+6
+
+-- 6 of 8 --
+
+7
+
+-- 7 of 8 --
+
+8
+
+-- 8 of 8 --
+

@@ -1,0 +1,210 @@
+FIZIKA
+EKSTERNA PROVJERA ZNANJA NA KRAJU III CIKLUSA OSNOVNE ŠKOLE
+APRIL, 2024.GOD.
+UPUTSTVO ZA BODOVANJE
+Napomene:
+ Pridržavajte se predloženog uputstva za bodovanje kako bi svi učenici bili na isti način
+ocijenjeni.
+ Ne ispravljajte i ne dopunjujte zadatke već bodujte samo ono što je napisano.
+ Zadatke otvorenog tipa učenici bi trebalo da rješavaju postupno, kao i da pravilno
+zapisuju jedinice mjere. Učenici mogu tokom rada brojne vrijednosti zaokružiti na
+dvije decimale pa to morate uzeti u ubzir prilikom ocjenjivanja.
+ Prilikom rješavanja zadataka, za vrijednost ubrzanje slobodnog pada pri površini
+Zemlje umjesto g= 9,81 m/s2 učenici često koriste g= 10 m/s2, pa time prave grešku u
+izračunavanju brojne vrijednosti. Ukoliko je postupak rješavanja tačan može se i
+brojna vrijednost dobijena na ovaj način način uzeti kao tačna.
+ Prilikom rješavanja zadataka otvorenog tipa, kada učenici treba da daju kratak
+odgovor, greške u pravopisu i gramatici treba zanemariti, osim ako su takve da utiču
+na tačno rješenje.
+ Ukoliko je učenik napisao tačno rješenje zadatka otvorenog tipa a ono ne slijedi iz
+tačnog postupka, rješenje se ne priznaje.
+ Ukoliko je učenik radio zadatak na neki drugi ispravan način koji nije predviđen
+datom shemom vrednujte ga sa maksimalnim brojem bodova.
+ Ukoliko je učenik rješevao zadatak otvorenog tipa na više mjesta i načina a nije
+nedvosmislemo označio koje rješenje ocjenjivač treba da boduje, tada bodujte prvo
+rješenje tj. prvi način.
+Učenikov rad mora biti napisan hemijskom olovkom. Samo skice i grafici mogu biti nacrtani
+grafitnom olovkom.
+Zadatak vrednujte sa nula bodova ako je:
+- netačan ili nije rađen
+- zaokruženo više ponuđenih odgovora
+- nečitko i nejasno napisan
+- rješenje napisano grafitnom olovkom
+Maksimalan broj bodova u ovom testu je 30.
+Netačno riješen zadatak ne donosi negativne bodove
+.
+
+-- 1 of 5 --
+
+2
+Rješenja sa uputstvom za bodovanjem
+1.
+D. 21,05 cm
+Tačan odgovor 2 boda______________________________________________________
+2.
+D. 4A
+Tačan odgovor 2 boda______________________________________________________
+3.
+C.2
+T m	
+Tačan odgovor 2 boda______________________________________________________
+4.
+A. uvećan, uspravan i imaginaran
+Tačan odgovor 2 boda______________________________________________________
+5.
+2 3 1 4
+Tačno ređanje 1 bod______________________________________________________________
+6.
+Tvrdnja Tačna Netačna
+A. Težina tijela koje miruje na podlozi je veća od sile teže koja
+djeluje na njega. x
+B. Gravitaciona sila kojom Zemlja privlači tijela koja su u njenoj
+blizini je sila teže. x
+C. Gravitaciona sila jednaka je težini tijela koje pada. x
+D. Težina tijela je sila kojom tijelo vuče nit o kojoj je obješeno. x
+
+-- 2 of 5 --
+
+3
+Dva tačna odgovora 1 bod
+Tri tačna odgovora 2 boda
+Četiri tačna odgovora 3 boda______________________________________________________
+7.
+Jačina ektričnog polja i potencijal električnog polja
+Napomena:
+- ne priznaje se ako učenik napiše samo jačina polja ili samo potencijal polja
+- priznaje se ako učenik napiše i jačina i potencijal polja
+Tačana odgovor 1 bod __________________________________________________________
+8.
+Toričeli je eksperimentom (ogledom) utvrdio da je vrijednost (normalnog) atmosferskog
+pritiska 760 mm Hg
+Tačno dopunjena rečenica 1 bod_____________________________________________
+9.
+Odgovor: ultrazvuk
+Tačan odgovor 1 bod__________________________________________________
+10.
+Agregatno stanje 1. Naziv procesa Agregatno stanje 2.
+tečno očvršćavanje čvrsto
+gas kondezacija tečno
+čvrsto sublimacija gas
+Dva tačna odgovora 1 bod
+Tri tačna odgovora 2 boda__________________________________________________
+11.
+α
+-čestice potiču iz_jezgra atoma (ne priznaje se odgovor samo jezgro ili samo atom)
+Tačno dopunjena rečenica 1 bod____________________________________________
+
+-- 3 of 5 --
+
+4
+12.
+A.Odgovor:	0
+m
+60 ..................1bod
+s
+v 
+B. Rješenje:
+0
+2
+m m
+60 40 m	s s 2 ...........................1bod
+10 s
+o	v v at
+v v
+a t
+a s
+ 
+
+
+
+ 
+C.
+1
+2
+m m m
+60 2 15s=30 ...................1bod
+s s s
+o	v v at
+v
+ 
+  
+D.
+0
+2
+0
+m
+60 s 30s...................1bod
+m
+2 s
+o z
+o z
+z
+v v at
+v
+v at
+v
+t a
+ 
+
+
+  
+Ukupno 4 boda_____________________________________________________________
+13.
+
+-- 4 of 5 --
+
+5
+e
+e
+e
+e
+U
+I= ........1bod
+R
+1 1 1 2
+= + =
+R R R R
+R
+R = = 3Ω........1bod
+2
+U 24V
+I= = = 8A........1bod
+R 3Ω
+Ukupno 3 boda__________________________________________________________
+14.
+ 
+   
+..........1bod
+60W 24 3600s 5184kJ..........1 bod
+E P t
+E
+Ukupno 2 boda__________________________________________________________
+15.
+32cm ...1bod
+1
+1
+160 .......1bod
+4 .......1b
+2
+1 1
+od
+1 1
+f
+p f
+f p
+R
+f p
+cm
+u p
+f p
+ 
+ 
+
+ 
+ 
+ 
+
+Ukupno 3 boda___________________________________________________________
+
+-- 5 of 5 --
+

@@ -1,0 +1,182 @@
+FIZIKA
+EKSTERNA PROVJERA ZNANJA NA KRAJU III CIKLUSA OSNOVNE ŠKOLE
+MAJ 2017.GOD.
+UPUTSTVO ZA BODOVANJE
+Napomene:
+ Pridržavajte se predloženog uputstva za bodovanje kako bi svi učenici bili na isti način
+ocijenjeni.
+ Ne ispravljajte i ne dopunjujte zadatke već bodujte samo ono što je napisano.
+ Zadatke otvorenog tipa učenici bi trebalo da rješavaju postupno, kao i da pravilno
+zapisuju jedinice mjere. Učenici mogu tokom rada brojne vrijednosti zaokružiti na dvije
+decimale pa to morate uzeti u ubzir prilikom ocjenjivanja.
+ Prilikom rješavanja zadataka, za vrijednost ubrzanje slobodnog pada pri površini
+Zemlje umjesto g= 9,81 m/s2 učenici često koriste g= 10 m/s2, pa time prave grešku u
+izračunavanju brojne vrijednosti. Ukoliko je postupak rješavanja tačan može se i brojna
+vrijednost dobijena na ovaj način način uzeti kao tačna.
+ Prilikom rješavanja zadataka otvorenog tipa, kada učenici treba da daju kratak
+odgovor, greške u pravopisu i gramatici treba zanemariti, osim ako su takve da utiču
+na tačno rješenje.
+ Ukoliko je učenik napisao tačno rješenje zadatka otvorenog tipa a ono ne slijedi iz
+tačnog postupka, rješenje se ne priznaje.
+ Ukoliko je učenik radio zadatak na neki drugi ispravan način koji nije predviđen
+datom shemom vrednujte ga sa maksimalnim brojem bodova.
+ Ukoliko je učenik rješevao zadatak otvorenog tipa na više mjesta i načina a nije
+nedvosmislemo označio koje rješenje ocjenjivač treba da boduje, tada bodujte prvo
+rješenje tj. prvi način.
+Učenikov rad mora biti napisan hemijskom olovkom. Samo skice i grafici mogu biti nacrtani
+grafitnom olovkom.
+Zadatak vrednujte sa nula bodova ako je:
+- netačan ili nije rađen
+- zaokruženo više ponuđenih odgovora
+- nečitko i nejasno napisan
+- rješenje napisano grafitnom olovkom
+Maksimalan broj bodova u ovom testu je 30.
+Netačno riješen zadatak ne donosi negativne bodove
+.
+
+-- 1 of 7 --
+
+2
+Rješenja sa uputstvom za bodovanjem
+1.
+A. 0,20 N
+Tačan odgovor 2 boda__________________________________________________________
+2.
+C. 25k Pa
+Tačan odgovor 2 boda____________________________________________________________
+3.
+D. zvuk
+Tačan odgovor 2 boda___________________________________________________________
+4.
+Tvrdnja Tačna Netačna
+A. X
+B. X
+C. X
+D. X
+Tri tačna odgovora 1 bod
+Četiri tačna odgovora 2 boda_____________________________________________________
+5.
+Sila uzajamnog djelovanja dva tačkasta naelektrisanja zavisi od:
+Tvrdnja Tačna Netačna
+A. X
+B. X
+C. X
+D. X
+Tri tačna odgovora 1 bod
+Četiri tačna odgovora 2 boda_____________________________________________________
+
+-- 2 of 7 --
+
+3
+6
+Za svaki tačan odgovor 1 bod
+Ukupno 3 boda________________________________________________________________
+7.
+Tačno ređanje 1 bod__________________________________________________________
+8.
+1.koeficijenta elastičnosti (priznati i krutosti opruge, karakteristika opruge, oblika i vrste
+materijala od kojeg je opruga napravljena)
+2. deformacije (priznat i sabijanja opruge)
+Za svaki tačan odgovor 1 bod
+Ukupno 2boda
+9.
+Mjesta na magnetu na kojima se osjeća najjače magnetno djelovanje su magnetni polovi_(ili
+samo polovi).
+Tačan odgovor 1 bod_____________________________________________________________
+10.
+ρ1 >ρ
+ρ2=ρ
+ρ3<ρ
+Za dva tačna odgovora 1 bod
+Za tri tačna odgovora 2 boda______________________________________________________
+Stvaran
+(realan) x
+Prividan
+(imaginaran)
+Uspravan
+Izvrnut x
+Uvećan
+Umanjen x
+C A D B
+
+-- 3 of 7 --
+
+4
+11. Odgovor: 15o.
+Tačan odgovor 1 bod_____________________________________________________________
+12.
+A. 25 920 s = 7,2_h
+B. 0,15 h = 9 min
+C. 1godina=8760 h
+Za svaki tačan odgovor 1 bod
+Ukupno 3 boda
+13.
+1 1 1 1 1 1
+... n .................1bod
+Re R R R R R
+R
+n Re
+100
+n 2..........................................1bod
+50
+     
+
+
+ 
+
+Tačno riješen zadatak 2 boda_______________________________________________
+14.
+Način I
+ 	
+1
+2
+2 1
+T 333K
+T 299K
+T T T 34K........................................................1bod
+Q mc T
+J
+Q 5kg 4200 299K 333K ..................1bod
+kgK
+Q 714000J 714kJ...................................1bod
+
+
+   
+ 
+  
+ 
+Način II
+Zadatak se priznaje ako je korišćena skala Celzijusa.
+Tačno riješen zadatak 3 boda________________________________________________
+
+-- 4 of 7 --
+
+5
+15.
+h =2
+2
+t	g 
+t =g
+h	2
+t = 2 s ..................................... 1 bod
+v = g ∙ t
+v = 20s
+m ................................ 1 bod
+Ukoliko se uzme da je	2
+m
+g 9,81 s
+	 , tada je rješenje v = 20,2s
+m
+Tačno riješen zadatak 2 boda
+Priznaje se svako tačno rješavanje zadatka.
+
+-- 5 of 7 --
+
+6
+
+-- 6 of 7 --
+
+7
+
+-- 7 of 7 --
+

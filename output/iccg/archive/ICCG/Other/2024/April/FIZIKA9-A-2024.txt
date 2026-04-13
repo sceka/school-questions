@@ -1,0 +1,333 @@
+1
+FIZIKA
+APRIL, ŠKOLSKE 2023/2024. GODINE
+UPUTSTVO
+VRIJEME RJEŠAVANJA TESTA: 60 MINUTA
+Ne otvarajte test dok vam test-administrator ne kaže da možete početi sa radom.
+Učenikov rad mora biti napisan hemijskom olovkom. Samo skice i grafici mogu biti
+nacrtani grafitnom olovkom. Tokom ispita dopuštena je upotreba digitrona
+(džepnog kalkulatora).
+Pažljivo pročitajte svaki zadatak.
+Pažljivo pročitajte uputstva koja su napisana ispred svake grupe zadataka.
+U zadacima od 1 do 4 zaokružite slovo ispred tačnog odgovora. Prilikom rješavanja zadatka
+5 i 6 požljivo popunite tabelu. U zadacima od 7 do 15 rješenja jasno i precizno napišite
+na za to predviđeno mjesto. Zadatke rješavajte postupno, pravilno zapišite jedinice mjere
+a brojne vrijednosti zaokružite na dvije decimale. Ako zadatak rješavate na više načina,
+nedvosmisleno označite koje rješenje da ocjenjivač boduje.
+Pitanje će se vrednovati sa 0 bodova ako je:
+ 	netačno
+ 	zaokruženo više ponuđenih odgovora
+ 	nečitko i nejasno napisano
+ 	koriščen pribor koji nije dozvoljen
+Ukoliko pogriješite, prekrižite i rješavajte ponovo. Nije dozvoljena upotreba korektora.
+Kao prilog testu date su osnovne formule, konstante i prefiksi koji vam mogu biti od
+pomoći prilikom rješavanja testa.
+Želimo vam puno uspjeha!
+
+-- 1 of 16 --
+
+2
+
+-- 2 of 16 --
+
+3
+P R A Z N A 	S T R A N A
+
+-- 3 of 16 --
+
+4
+OSNOVNE FORMULE
+OBLAST 	OSNOVNE FORMULE
+Fizičke veličine i
+mjerenje = 	± ∆	sr	x 	x 	x ,
+∆
+δ = 	ρ =	x
+s
+x 	m
+,
+x 	V
+Mehanika
+→ 	→ 	→ 	→
+∆ 	⋅
+= 	⋅ 	= 	= 	± 	⋅ 	= 	±
+∆
+⋅
+=± 	= ± 	= 	=
+⋅
+= 	⋅ 	= 	⋅ 	= 	μ 	= 	γ ⋅
+=	⋅ 	= 	= =	ρ 	=	ρ
+2
+s 	0 	0
+2 	2
+0 	0 	k 	p
+1 	2
+tr 	n 	2
+p
+v 	a t
+s 	v 	t, 	a 	, 	v 	v 	a t, 	s 	v t 	,
+t 	2
+g t 	mv
+v 	v 	gt, 	h 	v t 	, 	E 	, E 	mgh,
+2 	2
+m 	m
+F 	m a, 	Q 	m g, 	F 	F , F 	,
+r
+A 	F
+A 	F s, 	P 	, 	p 	, 	p 	gh, 	F 	gV
+t 	S
+= 	⋅ 	= 	ν =
+ 	
+= 	λ = 	⋅	 	
+ 	
+⋅
+= γ
+e
+1 	2
+g 	2
+t 	1
+F 	k x, 	T 	,
+n 	T
+1
+f 	, 	v T
+T
+m 	m
+F r
+Elektromagnetizam
+⋅
+=	⋅ 	=	⋅ 	=
+ε
+==	= = =	ρ 	=	⋅ +
+= 	⋅ 	= 	Φ = 	⋅
+
+e	1 	2
+e 	2
+2
+e
+F	q 	q
+q 	n e, 	F 	k 	, 	E 	,
+r 	q
+U 	q 	U
+E 	, 	I 	, I 	, I 	, 	R 	, 	A 	q U,
+d 	t 	R 	r 	R 	S
+P 	U I, 	Q 	I Rt, 	B S
+Geometrijska optika 	+ 	= 	= 	= 	ω =
+1 	1 	1 	L 	1
+, 	U 	,
+p 	f 	P 	p 	f
+
+
+Unutrašnja energija,
+temperatura i toplota 	= 	∆	Q 	mc T
+
+-- 4 of 16 --
+
+5
+OSNOVNE FIZIČKE KONSTANTE
+Gustina vode 	2	H 0 	3
+kg
+1000 m
+ρ 	=
+Ubrzanje slobodnog pada pri površini Zemlje  	
+= 	≈	 	
+ 	
+2 	2
+m 	m
+g 	9,81 	, 	g 	10
+s 	s
+Normalni atmosferski pritisak 	0	p 	100kPa	=
+Specifična toplota vode J
+c 	4200 kgK
+=
+Brzina svjetlosti u vakuumu 	= 	⋅ 8 m
+c 	3 10 s
+Brzina zvuka kroz vazduh 	= m
+u 	340 s
+Elementarna količina naelektrisanja 19
+e 	1,6 10 	C−
+= 	⋅
+Masa elektrona 31
+e	m 	9,1 10 	kg−
+= 	⋅
+Gravitaciona konstanta
+2
+11
+2
+Nm
+6,67 10 kg
+−
+γ = 	⋅
+Konstanta srazmjernosti kada se naelektrisana tijela nalaze u vakuumu
+2
+9
+0 	2
+Nm
+k 	9 10 C
+= 	⋅
+PREFIKSI
+NAZIV
+PREFIKSA OZNAKA 	VRIJEDNOST
+giga 	G 	109
+mega 	M 	106
+kilo 	k 	103
+hekto 	h 	10 2
+deka 	da 	101
+deci 	d 	10-1
+centi 	c 	10-2
+mili 	m 	10-3
+mikro 	μ 	10 -6
+nano 	n 	10-9
+piko 	p 	10-12
+
+-- 5 of 16 --
+
+6
+U zadacima od 1 do 4 zaokružite slovo ispred tačnog odgovora.
+1. 	Mjerenjem širine knjige dobijeni su sljedeći rezultati: 20,9 cm, 21,0 cm, 21,1 cm,
+20,8cm, 21,2 cm, 21,3 cm. Srednja vrijednost ovog mjerenja je:
+A. 	20,08 cm
+B. 	20,09 cm
+C. 	21,03 cm
+D. 	21,05 cm
+2 boda
+2. 	Malo tijelo obješeno o neistegljivu nit u toku jedne oscilacije pređe put čija je
+dužina:
+A. 	četvrtina amplitude
+B. 	polovina amplitude
+C. 	dvije amplitude
+D. 	četiri amplitude
+2 boda
+3. 	Jedinica za magnetni fluks može se izraziti kao:
+A. 	T m	⋅
+B. T
+s
+C. 2
+T m	⋅
+D. T m
+s
+⋅
+2 boda
+4. 	Kakav je lik premeta P prikazanog na slici?
+A. 	uvećan, uspravan i imaginaran
+B. 	uvećan, uspravan i realan
+C. 	umanjen, uspravan i imaginaran
+D. 	umanjen, obrnut i realan
+2 boda
+C 	F 	F
+P
+
+-- 6 of 16 --
+
+7
+U zadacima od 5 i 6 pažljivo popunite tabelu.
+5. 	Popunite tabelu brojevima tako da poređate date vrijednosti mase od
+do NAJMANJE do NAJVEĆE.
+1. 4
+21 10 g	⋅
+2. 	240 hg
+3. 3
+20 10 dag	⋅
+4. 	250 kg 
+1 bod
+6. 	Upišite X pored odgovarajuće tvrdnje (tačne ili netačne).
+TVRDNJA 	TAČNO 	NETAČNO
+A. Težina tijela koje miruje na podlozi je veća od sile teže
+koja djeluje na njega.
+B. Gravitaciona sila kojom Zemlja privlači tijela
+koja su u njenoj blizini je sila teže.
+C. Gravitaciona sila jednaka je težini tijela koje pada.
+D. Težina tijela je sila kojom tijelo vuče nit o koju je obješeno.
+3 boda
+
+-- 7 of 16 --
+
+8
+U zadacima od 7 do 15 odgovore upišite na za to predviđena mjesta.
+7. 	Kako se nazivaju fizičke veličine koje opisuju polje nastalo oko naelektrisanog
+tijela?
+Odgovor:_________________________________________
+1 bod
+8. 	Toričeli je eksperimentom (ogledom) utvrdio da je vrijednost
+___________________________________________________________________.
+1 bod
+9. 	Kako se naziva vrsta zvuka čije je frekvencija iznad 20kHz?
+Odgovor: _____________________________________________________________
+1 bod
+10. 	Upišite u tabelu naziv procesa kojim supstanca prelazi iz jednog u drugo
+agregatno stanje.
+Agregatno stanje 1. 	Naziv procesa 	Agregatno stanje 2.
+tečno 	čvrsto
+gas 	tečno
+čvrsto 	gas
+2 boda
+11. α-čestica potiče iz_________________________________________
+1 bod
+
+-- 8 of 16 --
+
+9
+12. 	Grafikom je prikazano kako se, od početka kočenja, mijenja tokom vremena
+brzina kretanja automobila.
+A. Kolika je početna brzina automobila?
+B. Koliko je usporenje automobila?
+C. Kolika je njegova brzina nakon 15s kretanja?
+D. Nakon koliko vremena se automobil zaustavio?
+(prikazati postupak izrade zadatka)
+4 boda
+Rješenje:
+v(m/s)
+t(s)
+60
+40
+10
+5 	15	10
+
+-- 9 of 16 --
+
+10
+
+-- 10 of 16 --
+
+11
+13. 	Izračunajte jačinu struje koju pokazuje ampermetar vezan u strujno kolo na slici:
+(prikazati postupak izrade zadatka)
+A
+I = ?
+U = 24 V
+R1 = 6 Ω
+R 2 = 6 Ω
++
+Rješenje:
+3 boda
+
+-- 11 of 16 --
+
+12
+14. 	Odredite količinu električne energije koju potroši sijalica snage 60W ako je
+upaljena 1 dan.
+(prikazati postupak izrade zadatka)
+Rješenje:
+2 boda
+
+-- 12 of 16 --
+
+13
+15. 	Ispred udubljenog sfernog ogledala poluprečnika krivine 64cm nalazi se
+predmet na udaljenosti 40cm od tjemena ogledala. Koliko je uvećanje ogledala?
+(prikazati postupak izrade zadatka)
+Rješenje:
+3 boda
+
+-- 13 of 16 --
+
+14
+
+-- 14 of 16 --
+
+15
+
+-- 15 of 16 --
+
+16
+
+-- 16 of 16 --
+

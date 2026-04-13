@@ -1,0 +1,248 @@
+1
+HEMIJA
+EKSTERNA PROVJERA ZNANJA NA KRAJU III CIKLUSA OSNOVNE ŠKOLE
+JUN 2015.GOD.
+UPUTSTVO ZA BODOVANJE
+Napomene:
+ Pridržavajte se predloženog uputstva za bodovanje kako bi svi učenici bili na isti način
+ocijenjeni.
+ Ne ispravljajte i ne dopunjujte zadatke već bodujte samo ono što je napisano.
+ Zadatke otvorenog tipa učenici bi trebalo da rješavaju postupno, kao i da pravilno
+zapisuju jedinice mjere. Učenici, prilikom izračunavanja brojne vrijednosti zaokružuju na
+dvije decimale pa to morate uzeti u ubzir prilikom ocjenjivanja.
+ Prilikom rješavanja zadataka otvorenog tipa , kada učenici treba da daju kratak odgovor,
+greške u pravopisu i gramatici treba zanemariti, osim ako su takve da utiču na tačno
+rješenje.
+ Ukoliko je učenik napisao tačno rješenje zadatka otvorenog tipa a ono ne slijedi iz
+tačnog postupka, rješenje se ne priznaje.
+ Ukoliko je učenik radio zadatak na neki drugi ispravan način koji nije predviđen datim
+uputstvom vrednujte ga sa maksimalnim brojem bodova.
+ Ukoliko je učenik rješevao zadatak otvorenog tipa na više mjesta i načina a nije
+nedvosmislemo označio koje rješenje ocjenjivač treba da boduje, tada bodujte prvo
+rješenje tj. prvi način.
+Učenikov rad mora biti napisan hemijskom olovkom. Samo skice i grafici mogu biti nacrtani
+grafitnom olovkom.
+Zadatak vrednujte sa nula bodova ako je:
+- netačan ili nije rađen
+- zaokruženo više ponuđenih odgovora
+- nečitko i nejasno napisan
+- koriščen pribor koji nije dozvoljen
+Maksimalan broj bodova u ovom testu je 30.
+Netačno riješen zadatak ne donosi negativne bodove.
+
+-- 1 of 9 --
+
+2
+
+-- 2 of 9 --
+
+3
+Rješenja sa uputstvom za bodovanjem
+1.
+Tačan odgovor: C. 44 g 2 boda
+------------------------------------------------------------------------------------------------------------------------------
+2.
+Tačan odgovor: C.24
+2,73 10		 2 boda
+-----------------------------------------------------------------------------------------------------------------------------
+3.
+Tačan odgovor: B. amino grupa i karboksilna grupa 2 boda
+---------------------------------------------------------------------------------------------------------------------------
+4.
+Za dva tačna odgovora 1 bod.
+Za tri tačna odgovora 2 boda.
+-------------------------------------------------------------------------------------------------------------------------------
+5.
+4 2 3 5 1
+Tačan prvi i posljednji 1 bod
+Tačno ređanje 2 boda
+------------------------------------------------------------------------------------------------------------------------------
+Klase org.
+jedinjenja
+Supstance
+1. 2. 3. 4.
+A. X
+B. x
+C. X
+
+-- 3 of 9 --
+
+4
+6.
+Za četiri tačna odgovora 1 bod
+Za pet tačnih odgovora 2 boda
+-------------------------------------------------------------------------------------------------------------------------------
+7.
+Bazni oksidi Kiseli oksidi
+CaO ,K2O N2O5 ,SO3, CO2
+Pravilno razvrstani svi oksidi------------------------- 1 bod
+------------------------------------------------------------------------------------------------------------------------------
+Tvrdnje Tačno Netačno
+A X
+B X
+C X
+D X
+E X
+
+-- 4 of 9 --
+
+5
+8.
+Formula
+supstance
+NaCl HNO3 Mg(OH)2
+Naziv supstance
+Natrijum-hlorid Nitratna
+kiselina
+(azotna)
+Magnezijum-
+hidroksid
+Dva tačna odgovora -------------------------------- 1 bod
+Tri tačna odgovora --------------------------------- 2 boda
+-------------------------------------------------------------------------------------------------------------------------------
+9.
+A. Gvožđe pripada grupi prelaznih metla.
+B. Najpoznatija legura gvožđa je čelik .
+Svaki tačan odgovor po 1 bod.
+Ukupno 2 boda
+-------------------------------------------------------------------------------------------------------------------------------
+10.
+A. Esterifikacija je reakcija karboksilnih kiselina i alkohola. ...............................................1 bod
+B. Proizvodi ove reakcije su estar i voda. ...............................................................................1 bod
+Ukupno 2 boda
+------------------------------------------------------------------------------------------------------------------------------
+
+-- 5 of 9 --
+
+6
+11.
+C	H3C
+CH3
+CH2 CH2 CH3	
+HC
+CH3	CH3
+Tačan odgovor 1 bod
+------------------------------------------------------------------------------------------------------------------------------
+12.
+  	 	O O
+3 2 3 3	CH – CH – OH CH CHO CH COOH	 
+Tačan odgovor 1 bod
+-------------------------------------------------------------------------------------------------------------------------------
+13.
+12 22 11 2 6 12 6 6 12 6	C H O H O C H O C H O	  
+Za tačno napisane reaktante 1 bod
+Tačan odgovor 2 boda
+------------------------------------------------------------------------------------------------------------------------------
+14.
+ 	 	2 2	2
+HCl Ba OH BaCl H O		 
+, pravilno postavljena hemijska jednačina…………… 1bod
+ 	 	2 2	2
+2HCl Ba OH BaCl 2H O		 		
+pravilno postavljena i izjednačena jednačina 1 bod
+Tačan odgovor 2 boda
+------------------------------------------------------------------------------------------------------------------------------
+15.
+Tačno izračunate relativne molekulske mase Mr(H2O) i Mr(NaOH),kao i odgovarajuće molarne
+mase………………………... 1bod
+
+-- 6 of 9 --
+
+7
+Tačno napisana formula n=m/M …….1 bod
+Tačno izračunat broj molova n(H2O ) i n(NaOH) …. 1bod
+Ukupno 3 boda
+Način1.
+ 	
+ 	 	  	 
+ 	
+2
+2
+2
+2
+m H O 1g
+Mr H O 2 Ar H Ar O 2 1 16 18
+g
+M 18 mol
+m
+n M
+1g
+n H O 0,055mol 5,5x10 mol
+g
+18 mol
+
+
+      
+
+
+  
+Način 2.
+ 	
+ 	 	  	  	 
+ 	 2
+m NaOH 1g
+Mr Ar Na Ar O Ar H 23 16 1 40
+g
+M 40 mol
+m
+n M
+1g
+n NaOH 0,025mol 2,5x10 mol
+g
+40
+NaO
+ol
+H
+m
+
+
+    
+
+ 
+ 
+
+
+ 	 	 		2	n H O n NaOH	
+
+-- 7 of 9 --
+
+8
+16.
+ 
+ 	
+  	 	
+ 
+ 
+2 3 2 3 2 3
+2
+2
+2
+2
+3 6
+3 6
+CH CH - CH H CH CH CH . 1 bod
+n H 1mol 1
+n 1mol
+n H n 0,25 mol
+g
+M H 2 mol
+g
+m H =n M= 0,25
+- -
+C H
+C H =
+mol 2 0,5g....
+mol
+   
+ 
+
+
+   ...........................1bod
+Tačno urađen zadatak 2 boda
+
+-- 8 of 9 --
+
+9
+
+-- 9 of 9 --
+

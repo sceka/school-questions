@@ -1,0 +1,310 @@
+UPUTSTVO
+VRIJEME RJEŠAVANJA TESTA: 70 MINUTA
+Pribor: grafitna olovka i gumica, hemijska olovka, geometrijski pribor.
+Upotreba digitrona i korektora nije dozvoljena.
+Pažljivo pročitajte uputstvo.
+Ne okrećite stranice i ne rješavajte zadatke dok to ne dozvoli dežurni nastavnik.
+Test sadrži 15 zadataka.
+Tokom rada možete koristiti formule koje su date na stranama 4 i 5.
+Pažljivo pročitajte zadatke i razmislite prije rješavanja. Ako vam se čini da je zadatak
+pretežak, ne zadržavajte se predugo na njemu, već pokušajte da riješite sljedeći.
+Na neriješene zadatke se vratite kasnije.
+Test mora biti popunjen hemijskom olovkom,
+a grafitnu olovku možete koristiti za crtanje.
+Ukoliko pogriješite, prekrižite i rješavajte ponovo.
+Ako ste zadatak riješili na više načina, nedvosmisleno označite koje se rješenje boduje.
+Kad završite sa rješavanjem, provjerite svoje odgovore.
+Zadatak će se vrednovati sa 0 bodova ako je:
+►netačan
+►zaokruženo više ponuđenih odgovora
+►nečitko i nejasno napisan
+►rješenje napisano grafitnom olovkom
+Želimo vam puno uspjeha!
+APRIL, ŠKOLSKE 2022/2023. GODINE
+MATEMATIKA
+
+-- 1 of 20 --
+
+
+
+-- 2 of 20 --
+
+P R A Z N A 	S T R A N A
+
+-- 3 of 20 --
+
+4
+FORMULE
+ 	Kvadrat zbira: 2	2	2 2	)	( 	b	b	a	a	b	a 	+	+	=	+
+ 	Kvadrat razlike: 2	2	2 2	)	( 	b	b	a	a	b	a 	+	−	=	−
+ 	Razlika kvadrata: 	)	(	)	(2	2 b	a	b	a	b	a 	−	+	=	−
+ 	Množenje stepena jednakih osnova: n	m	n	m a	a	a +
+=	⋅
+ 	Dijeljenje stepena jednakih osnova: n	m	n	m a	a	a −
+=	:
+ 	Korijen proizvoda: 	b	a	b	a 	⋅	=
+ 	Korijen količnika: 	b	a	b	a 	:	: 	=
+ 	Pitagorina teorema: 2	2	2 b	a	c 	+	=
+(c – dužina hipotenuze, a i b – dužine kateta)
+ 	Površina trougla: 2	2	2
+c	b	a 	h	c	h	b	h	a
+P 	=	=	=
+(a, b i c – dužine stranica, 	b	a h	h , 	i 	c	h – dužine odgovarajućih visina)
+ 	Površina i visina jednakostraničnog trougla: 4
+32
+a
+P = 	, 2
+3	a
+h =
+(a – dužina stranice)
+ 	Površina paralelograma: 	b	a 	h	b	h	a	P 	⋅	=	⋅	=
+(a i b – dužine stranica, 	a	h 	i 	b	h – dužine visina)
+ 	Površina romba: 2
+2	1 d	d
+P ⋅
+=
+(d 1 i d2 – dužine dijagonala)
+ 	Površina trapeza: 	h
+b	a
+P 	⋅
++
+= 2
+(a i b – dužine osnovica, h – dužina visine)
+ 	Obim kružnice: O = 2rπ, Površina kruga: P = r2π
+(r – dužina poluprečnika)
+FORMULE
+
+-- 4 of 20 --
+
+5
+ 	Površina kocke: 2
+6a	P =
+(a – dužina ivice)
+ 	Zapremina kocke: 3
+a	V =
+(a – dužina ivice)
+ 	Površina kvadra: 	)	(	2 	c	b	c	a	b	a	P 	+	+	=
+(a, b i c – dužine ivica)
+ 	Zapremina kvadra: 	c	b	a	V =
+(a, b i c – dužine ivica)
+Oznake: B – površina baze, M – površina omotača i H – dužina visine
+ 	Površina prizme: 	M	B	P 	+	= 2
+ 	Zapremina prizme: 	H	B	V 	⋅	=
+ 	Površina piramide: 	M	B	P 	+	=
+ 	Zapremina piramide : 	H	B	V 	⋅	= 3
+1
+ 	Površina valjka: P = 2B + M = 2rπ(r+H)
+(r – dužina poluprečnika osnove)
+ 	Zapremina valjka: V = B · H = r 2πH
+(r – dužina poluprečnika osnove)
+ 	Površina kupe: P = B + M = rπ(r+s)
+(r – dužina poluprečnika osnove i s – dužina izvodnice)
+ 	Zapremina kupe: V = 3
+1 B · H = 3
+1 r 2πH
+(r – dužina poluprečnika osnove)
+FORMULE
+
+-- 5 of 20 --
+
+6
+U sljedećim zadacima zaokružite slovo ispred tačnog odgovora.
+1. 	Cijeli broj i njemu suprotan su predstavljeni na brojevnoj pravoj sa dvije tačke koje su
+međusobno udaljene 12 jediničnih duži. Koji su to brojevi?
+A. 	–12 i 12
+B. 	–6 i 6
+C. 	0 i 12
+D. 	–12 i 0
+1 bod
+2. 	Između koja dva prirodna broja se nalazi 	241 ?
+A. 	14 i 15
+B. 	15 i 16
+C. 	120 i 121
+D. 	121 i 122
+1 bod
+3. 	Šta se dobija sređivanjem izraza 	( 	) 	( 	)	2 	2 	2 	3	x 	x	+ 	− 	+ 	?
+A. 	–5
+B. 	–1
+C. 	1
+D. 	5
+1 bod
+4. 	Tabelom ispod su dati podaci o troškovima i zaradi knjižare tokom perioda od tri mjeseca.
+Mjesec 	Troškovi 	Zarada
+Septembar 	17 000€ 	4 300€
+Oktobar 	0€ 	8 500€
+Novembar 	5 100€ 	2 200€
+Šta se može zaključiti o poslovanju knjižare za data tri mjeseca?
+Da li su ostvareni troškovi ili zarada i koliki?
+A. 	7 100€ troškova
+B. 	9 200€ zarade
+C. 	1 500€ zarade
+D. 	22 100€ troškova
+1 bod
+
+-- 6 of 20 --
+
+7
+5. 	Koja linearna funkcija je data grafikom ispod?
+A. 	3	y 	x	=− 	−
+B. 	3	y 	x	=− 	+
+C. 	3	y 	x	= 	+
+D. 	3	y 	x	= 	−
+1 bod
+6. 	Na slici su dva kruga sa centrima u tački O. Tačke A, B, O, C i D pripadaju istoj duži.
+Prečnik većeg kruga je 18mm. Koliki je poluprečnik manjeg kruga?
+A 	C	O
+3mm 	3mm
+B 	D
+A. 	15 mm
+B. 	12 mm
+C. 	9 mm
+D. 	6 mm
+1 bod
+
+-- 7 of 20 --
+
+8
+Zadatke koji slijede rješavajte postupno. Bodovi se dodjeljuju na osnovu tačne
+postavke, postupka rješavanja i rezultata koji slijedi iz korektnog rada.
+7. 	Izračunajte vrijednost izraza.
+Napomena: biće priznata samo rješenja sa postupkom rada.
+a) 2 3 	4 	6 	5 0, 2	⋅ 	+ 	⋅ − 	− 	⋅ 	=
+Rješenje:
+1 bod
+b) 36 9
+4 − 	=
+−
+Rješenje:
+1 bod
+c) ( 	) 	( 	)
+3 	2
+2 	3	− 	⋅ − 	=
+Rješenje:
+1 bod
+
+-- 8 of 20 --
+
+9
+8. 	Anika je kupila dva sendviča po 1,8 € svaki, sok za 0,75 € i čokoladu za 1,25 €.
+Koliki kusur će dobiti Anika ako je platila novčanicom od 10 €?
+Rješenje:
+2 boda
+
+-- 9 of 20 --
+
+10
+9. 	Riješite jednačinu 1 	3
+2 	0,5 	1
+2 	2
+x 	x
+ 	
+− 	= 	− 	−	 	
+ 	 .
+Rješenje:
+2 boda
+
+-- 10 of 20 --
+
+11
+10. 	Riješite nejednačinu 2 	7
+4 	3
+3
+x
+x +
+− 	< 	+ 	i skup rješenja prikažite na brojevnoj pravoj.
+Rješenje:
+3 boda
+
+-- 11 of 20 --
+
+12
+11. 	Nakon takmičenja iz matematike 6 nastavnika može da pregleda sve testove za 5h.
+Za koje vrijeme bi 8 nastavnika pregledala isti broj testova?
+Rješenje:
+2 boda
+
+-- 12 of 20 --
+
+13
+12. 	Stubasti dijagram ispod sadrži podatke o Markovim primanjima u 2022. godini,
+izraženim u eurima.
+0
+100
+200
+300
+400
+500
+600
+700
+800
+M J E S E C
+P L A T A
+JANUAR
+	FEBRUAR
+	MART
+APRIL
+MAJ
+JUN
+	JUL
+	AVGUST
+	SEPTEMBAR
+	OKTOBAR
+	NOVEMBAR
+	DECEMBAR
+a) Ako je Markova prosječna plata u 2022. godini bila 586,6 eura, kada mu je u prvih šest
+mjeseci, plata bila ispod godišnjeg prosjeka?
+Odgovor: __________________________________________________
+1 bod
+b) Popunite tabelu podacima za tri mjeseca kada je plata bila najveća.
+mjesec
+isnos plate u €
+1 bod
+
+-- 13 of 20 --
+
+14
+13. 	Na slici je pravougaonik ABCD čije su stranice dužina 11 cm i 4 cm, a EB je dužine 5 cm.
+Izračunajte površinu osjenčenog dijela figure.
+E
+B	A
+C	D
+Rješenje:
+2 boda
+
+-- 14 of 20 --
+
+15
+14. 	Unutrašnji ugao 	ACB pri vrhu jednakokrakog trougla ▲ABC, jednak je četvrtini njemu
+susjednog spoljašnjeg ugla.
+a) Odredite mjeru ugla 	ACB
+2 boda
+b) Izračunajte mjeru uglova na osnovici.
+1 bod
+Rješenje:
+
+-- 15 of 20 --
+
+16
+15. 	Izračunajte površinu pravilne šestostrane prizme ako je površina omotača 168 cm2,
+a dužina visine je 7 cm.
+Rješenje:
+2 boda
+
+-- 16 of 20 --
+
+17
+
+-- 17 of 20 --
+
+
+
+-- 18 of 20 --
+
+
+
+-- 19 of 20 --
+
+
+
+-- 20 of 20 --
+

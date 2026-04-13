@@ -1,0 +1,331 @@
+MAJ, ŠKOLSKE 2024/2025. GODINE
+FIZIKA
+UPUTSTVO
+VRIJEME RJEŠAVANJA TESTA: 60 MINUTA
+Ne otvarajte test dok vam test-administrator ne kaže da možete početi sa radom.
+Učenikov rad mora biti napisan hemijskom olovkom. Samo skice i grafici mogu biti
+nacrtani grafitnom olovkom. Tokom ispita dopuštena je upotreba digitrona
+(džepnog kalkulatora).
+Pažljivo pročitajte svaki zadatak.
+Pažljivo pročitajte uputstva koja su napisana ispred svake grupe zadataka.
+U zadacima od 1 do 3 zaokružite slovo ispred tačnog odgovora. Prilikom rješavanja
+zadataka 4, 5 i 6 pažljivo popunite tabelu. U zadacima od 7 do 15 rješenja jasno i precizno
+napišite na za to predviđeno mjesto. Zadatke rješavajte postupno, pravilno zapišite jedinice
+mjere a brojne vrijednosti zaokružite na dvije decimale. Ako zadatak rješavate na više
+načina, nedvosmisleno označite koje rješenje da ocjenjivač boduje.
+Zadatak će se vrednovati sa 0 bodova ako je:
+ 	netačan
+ 	zaokruženo više ponuđenih odgovora
+ 	nečitko i nejasno napisano
+ 	koriščen pribor koji nije dozvoljen
+Ukoliko pogriješite, prekrižite i rješavajte ponovo. Nije dozvoljena upotreba korektora.
+Kao prilog testu date su osnovne formule, konstante i prefiksi koji vam mogu biti od
+pomoći prilikom rješavanja testa.
+Želimo vam puno uspjeha!
+
+-- 1 of 16 --
+
+2
+
+-- 2 of 16 --
+
+3
+P R A Z N A 	S T R A N A
+
+-- 3 of 16 --
+
+4
+OSNOVNE FORMULE
+OBLAST 	OSNOVNE FORMULE
+Fizičke veličine i
+mjerenje = 	± ∆	sr	x 	x 	x ,
+∆
+δ = 	ρ =	x
+s
+x 	m
+,
+x 	V
+Mehanika
+→ 	→ 	→ 	→
+∆ 	⋅
+= 	⋅ 	= 	= 	± 	⋅ 	= 	±
+∆
+⋅
+=± 	= ± 	= 	=
+⋅
+= 	⋅ 	= 	⋅ 	= 	μ 	= 	γ ⋅
+=	⋅ 	= 	= =	ρ 	=	ρ
+2
+s 	0 	0
+2 	2
+0 	0 	k 	p
+1 	2
+tr 	n 	2
+p
+v 	a t
+s 	v 	t, 	a 	, 	v 	v 	a t, 	s 	v t 	,
+t 	2
+g t 	mv
+v 	v 	gt, 	h 	v t 	, 	E 	, E 	mgh,
+2 	2
+m 	m
+F 	m a, 	Q 	m g, 	F 	F , F 	,
+r
+A 	F
+A 	F s, 	P 	, 	p 	, 	p 	gh, 	F 	gV
+t 	S
+= 	⋅ 	= 	ν =
+ 	
+= 	λ = 	⋅	 	
+ 	
+⋅
+= γ
+e
+1 	2
+g 	2
+t 	1
+F 	k x, 	T 	,
+n 	T
+1
+f 	, 	v T
+T
+m 	m
+F r
+Elektromagnetizam
+⋅
+=	⋅ 	=	⋅ 	=
+ε
+==	= = =	ρ 	=	⋅ +
+= 	⋅ 	= 	Φ = 	⋅
+
+e	1 	2
+e 	2
+2
+e
+F	q 	q
+q 	n e, 	F 	k 	, 	E 	,
+r 	q
+U 	q 	U
+E 	, 	I 	, I 	, I 	, 	R 	, 	A 	q U,
+d 	t 	R 	r 	R 	S
+P 	U I, 	Q 	I Rt, 	B S
+Geometrijska optika 	+ 	= 	= 	= 	ω =
+1 	1 	1 	L 	1
+, 	U 	,
+p 	f 	P 	p 	f
+
+
+Unutrašnja energija,
+temperatura i toplota 	= 	∆	Q 	mc T
+
+-- 4 of 16 --
+
+5
+OSNOVNE FIZIČKE KONSTANTE
+Gustina vode 	2	H 0 	3
+kg
+1000 m
+ρ 	=
+Ubrzanje slobodnog pada pri površini Zemlje  	
+= 	≈	 	
+ 	
+2 	2
+m 	m
+g 	9,81 	, 	g 	10
+s 	s
+Normalni atmosferski pritisak 	0	p 	100kPa	=
+Specifična toplota vode J
+c 	4200 kgK
+=
+Brzina svjetlosti u vakuumu 	= 	⋅ 8 m
+c 	3 10 s
+Brzina zvuka kroz vazduh 	= m
+u 	340 s
+Elementarna količina naelektrisanja 19
+e 	1,6 10 	C−
+= 	⋅
+Masa elektrona 31
+e	m 	9,1 10 	kg−
+= 	⋅
+Gravitaciona konstanta
+2
+11
+2
+Nm
+6,67 10 kg
+−
+γ = 	⋅
+Konstanta srazmjernosti kada se naelektrisana tijela nalaze u vakuumu
+2
+9
+0 	2
+Nm
+k 	9 10 C
+= 	⋅
+PREFIKSI
+NAZIV
+PREFIKSA OZNAKA 	VRIJEDNOST
+giga 	G 	109
+mega 	M 	106
+kilo 	k 	103
+hekto 	h 	10 2
+deka 	da 	101
+deci 	d 	10-1
+centi 	c 	10-2
+mili 	m 	10-3
+mikro 	μ 	10 -6
+nano 	n 	10-9
+piko 	p 	10-12
+
+-- 5 of 16 --
+
+6
+U zadacima od 1 do 3 zaokružite slovo ispred tačnog odgovora.
+1. 	Na tijelo djeluju dvije sile intenziteta F1 = 10 N i F2 = 15 N u horizontalnom
+pravcu, usmjerene ka istoku. Koliki je intenzitet rezultujuće sile koja djeluje
+na
+tijelo?
+A. 	1,5 N
+B. 	5 N
+C. 	25 N
+D. 	150 N
+2 boda
+2. 	Odredite rad koji je izvršila osoba mase 60 kg koja se popela uz stepenice na
+visinu h = 3 m.
+A. 	1,76 kJ
+B. 	0,18 kJ
+C. 	0,057 kJ
+D. 	0,063 kJ
+2 boda
+3. 	Na slici su prikazani otpornici različitih dužina i poprečnih presjeka.
+Zaokružite tačnu tvrdnju:
+A. 	Ra > Rb > Rc > Rd
+B. 	Rc > Ra > Rd > Rb
+C. 	Ra > Rc > Rd > Rb
+D. 	Rc > Rb > Ra > Rd
+2 boda
+
+-- 6 of 16 --
+
+7
+U zadacima od 4 do 6 pažljivo popunite tabelu.
+4. 	Oznaka osnovne jedinice u SI sistemu je:
+TVRDNJA 	TAČNO 	NETAČNO
+g
+l
+m
+Pa
+A
+2 boda
+5. 	Upišite X pored odgovarajuće tvrdnje (tačne ili netačne):
+TVRDNJA 	TAČNO 	NETAČNO
+Optički centar sočiva se nalazi na optičkoj osi.
+Kod rasipnog sočiva lik je uvijek realan.
+Kod sabirnog sočiva predmet je imaginaran.
+Dioptrija je jedinica za optičku jačinu sočiva.
+Kratkovidi ljudi slabije vide na blizinu.
+3 boda
+6. 	Poređajte od NAJMANJEG do NAJVEĆEG likove kod izdubljenog (konkavnog)
+ogledala ako su pozicije predmeta:
+1. f 	p 	2f	 	
+2. p 	2f	
+3. p 	3f	
+1 bod
+
+-- 7 of 16 --
+
+8
+U zadacima od 7 do 15 odgovore upišite na za to predviđena mjesta.
+7. 	Karakteristike interakcije tijela su da je ona uvijek:
+1. _________________________________________
+2. _________________________________________
+2 boda
+8. 	Upišite na odgovarajuće mjesto u tabeli, koristeći Arhimedov zakon, tačan
+naziv položaja tijela ako je:
+A 	B
+g 	p	F 	F	>
+g 	p	F 	F	
+g 	p	F 	F	<
+3 boda
+9. 	Na slici je prikazan mehanički talas.
+Vrijednost amplitude datog talasa je ____________, a talasne dužine je
+_____________.
+2 boda
+
+-- 8 of 16 --
+
+9
+10. 	Na slici je prikazano magnetno polje Zemlje.
+Upišite nazive magnetnih polova u datim pravougaonicima.
+1 bod
+11. Pri kojoj vrsti radioaktivnog zračenja se broj protona povećava za 1,
+a broj neutrona smanjuje za 1?
+Odgovor:_____________________________________
+1 bod
+
+-- 9 of 16 --
+
+10
+12. 	Gustina komada livenog željeza iznosi 3
+3
+kg
+7 10 m
+⋅ 	.
+Izračunajte masu ovog komada ako je on oblika kvadra, dužine 0,2 m, visine
+2 m i širine 2,5 m?
+(Prikazati postupak izrade zadatka)
+Rješenje:
+2 boda
+
+-- 10 of 16 --
+
+11
+13. 	Kretanje tijela je prikazano tabelom.
+t (s) m
+v ( 	)
+s
+0 	0
+1 	2
+2 	4
+3 	6
+4 	8
+a) Vrsta kretanja je ____________________________________________________________.
+b) Izračunajte brzinu tijela nakon 10 s kretanja.
+c) Izračunajte put koji tijelo pređe za tih 10 s kretanja.
+(Prikazati postupak izrade zadatka)
+Rješenje:
+3 boda
+
+-- 11 of 16 --
+
+12
+14. 	Potencijali električnog polja u tačkama A i C iznose 	A 	V	ϕ 	  	i 	C 	V	ϕ 	  	.
+Koliki je napon između tačaka A i B, a koliki između tačaka A i C?
+(Prikazati postupak izrade zadatka)
+Rješenje:
+2 boda
+
+-- 12 of 16 --
+
+13
+15. 	Nakon zagrijavanja temperatura vode je 302 K. Kolika je početna temperatura
+vode izražena u stepenima Celzijusa, ako znamo da je njena temperatura povećana
+za 8 K?
+(Prikazati postupak izrade zadatka)
+Rješenje:
+2 boda
+
+-- 13 of 16 --
+
+14
+
+-- 14 of 16 --
+
+15
+
+-- 15 of 16 --
+
+16
+
+-- 16 of 16 --
+

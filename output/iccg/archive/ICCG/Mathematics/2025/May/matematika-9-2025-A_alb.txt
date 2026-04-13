@@ -1,0 +1,305 @@
+MATEMATIKË
+UDHËZIM
+KOHA PËR ZGJIDHJEN E TESTIT: 70 MINUTA.
+Mjetet e punës: lapsi grafit dhe goma, stilolapsi, veglat gjeometrike.
+Nuk lejohet përdorimi i llogaritësit elektronik (digitronit) dhe korrektorit.
+Lexoni me kujdes udhëzimin.
+Mos e hapni testin dhe mos filloni me zgjidhjen e detyrave pa ju dhënë leje
+mësimdhënësi. Testi përmban 15 detyra.
+Gjatë punës mund të shfrytëzoni formulat që janë dhënë në faqen 4 dhe 5.
+Lexoni me kujdes detyrat dhe mendohuni para se t’i zgjidhni ato. Nëse detyra ju
+duket tepër e vështirë, mos humbni shumë kohë në të, por tentoni ta zgjidhni
+detyrën tjetër në vazhdim. Në detyrat e pazgjedhura kthehuni më vonë.
+Testi duhet të plotësohet me stilolaps, kurse lapsin e thjeshtë mund ta
+përdorni gjatë vizatimit të grafikëve dhe figurave gjeometrike.
+Nëse gaboni, vizojeni atë dhe punojeni përsëri. Nëse detyrën e keni punuar në më
+shumë mënyra, shënojeni të qartë versionin që duhet vlerësuar.
+Kur t’i kryeni zgjidhjet e detyrave, kontrolloni edhe një herë përgjigjet tuaja.
+Detyra do të vlerësohet me 0 pikë nëse:
+ 	nuk është zgjedhë ose është zgjedhë në mënyrë të pasaktë
+ 	janë rrethuar më shumë përgjigje të ofruara
+ 	është e palexueshme dhe nuk është e qartë
+Ju dëshirojmë sukses të plotë!
+MAJ, VITIT MËSIMOR 2024-2025
+
+-- 1 of 20 --
+
+
+
+-- 2 of 20 --
+
+F A Q J A 	E 	Z B R A Z Ë T
+
+-- 3 of 20 --
+
+4
+▪ 	Katrori i shumës: 2	2	2 2	)	( 	b	b	a	a	b	a 	+	+	=	+
+▪ 	Katrori i ndryshimit: 2	2	2 2	)	( 	b	b	a	a	b	a 	+	−	=	−
+▪ 	Ndryshimi i katrorëve: 	)	(	)	(2	2 b	a	b	a	b	a 	−	+	=	−
+▪ 	Shumëzimi i fuqive me baza të njëjta: n	m	n	m a	a	a +
+=	⋅
+▪ 	Pjesëtimi i fuqive me baza të njëjta: n	m	n	m a	a	a −
+=	:
+▪ 	Rrënja e prodhimit: 	b	a	b	a 	⋅	=
+▪ 	Rrënja e herësit: 	b	a	b	a 	:	: 	=
+▪ 	Teorema e Pitagorës: 2	2	2 b	a	c 	+	=
+(c – gjatësia e hipotenuzës, a i b – gjatësia e katetave)
+▪ 	Sipërfaqja e trekëndëshit: S 2	2	2
+c	b	a 	h	c	h	b	h	a
+P 	=	=	=
+(a, b dhe c – gjatësia e brinjëve, 	b	a h	h , 	dhe 	c	h – gjatësitë e lartësive përkatëse)
+▪ 	Sipërfaqja dhe lartësia e trekëndëshit barabrinjës 2 3
+4
+= a
+S 	, 2
+3	a
+h =
+(a – gjatësia e brinjës)
+▪ 	Sipërfaqja e paralelogramit: S 	b	a 	h	b	h	a	P 	⋅	=	⋅	=
+(a dhe b – gjatësitë e brinjëve, 	a	h 	dhe 	b	h – gjatësitë e lartësive)
+▪ 	Sipërfaqja e rombit: S 2
+2	1 d	d
+P ⋅
+=
+(d1 dhe d2 – gjatësitë e diagonaleve)
+▪ 	Sipërfaqja e trapezit: S 	h
+b	a
+P 	⋅
++
+= 2
+(a dhe b – gjatësitë e bazave, h – gjatësia e lartësisë)
+▪ 	Perimetri i rrethit: P = 2r�, Sipërfaqja e rrethit: S = r2�
+(r – gjatësia e rrezes)
+FORMULAT
+
+-- 4 of 20 --
+
+5
+▪ 	Sipërfaqja e kubit: S 2
+6a	P =
+(a – gjatësia e brinjës)
+▪ 	Vëllimi i kubit: 3
+a	V =
+(a – gjatësia e brinjës)
+▪ 	Sipërfaqja e kuadrit (kuboidit): S 	)	(	2 	c	b	c	a	b	a	P 	+	+	=
+(a, b dhe c – gjatësitë e brinjëve)
+▪ 	Vëllimi i kuadrit (kuboidit): 	c	b	a	V =
+(a, b dhe c – gjatësitë e brinjëve)
+Shenjat: B – sipërfaqja e bazës, M – sipërfaqja e mbështjellësit dhe H – gjatësia e
+lartësisë
+▪ 	Sipërfaqja e prizmit: S 	M	B	P 	+	= 2
+▪ 	Vëllimi prizmit: 	H	B	V 	⋅	=
+▪ 	Sipërfaqja piramidës: S 	M	B	P 	+	=
+▪ 	Vëllimi piramidës : 	H	B	V 	⋅	= 3
+1
+▪ 	Sipërfaqja cilindrit: S = 2B + M = 2r�(r+H)
+(r – gjatësia e rrezes së bazës)
+▪ 	Vëllimi cilindrit: V = B · H = r2�H
+(r – gjatësia e rrezes së bazës)
+▪ 	Sipërfaqja konit: S = B + M = r�(r+s)
+(r – gjatësia e rrezes së bazës dhe s – gjatësia e përftueses-gjeneratrisës)
+▪ 	Vëllimi konit: V = 3
+1 B · H = 3
+1 r 2�H
+(r – gjatësia e rrezes së bazës)
+FORMULAT
+
+-- 5 of 20 --
+
+6
+Në detyrat në vijim rrethoni shkronjën para përgjigjes së saktë.
+1. 	Cili nga numrat e dhëna duhet shkruar në katrorin e vogël ashtu që barazimi të jetë i saktë?
+24 = 4
+A. 	1
+B. 	2
+C. 	3
+D. 	4
+1 pikë
+2. 	Çmimi grumbullues i kërpudhave përcaktohet në bazë të masës së tyre (m). Më të
+shtrenjtat janë ato të klasës së parë dhe për masën e tyre vlen 0,55 	0, 7	kg 	m 	kg	≤ 	< 	.
+Lorena i ka mbledhur katër kërpudha, masat e të cilave janë dhënë më poshtë.
+Cila nga ato mund të shitet si kërpudhë e klasës së parë?
+A. 	Kërpudha I – 0, 45 kg
+B. 	Kërpudha II – 0,50 kg
+C. 	Kërpudha III – 0, 61kg
+D. 	Kërpudha IV – 0, 72 kg
+1 pikë
+3. 	Duke shitur akullore, Dritoni fiton 9,5 euro në ditë. Sa ditë, më së pakti, i nevojitet të
+punojë nëse ka planifikuar që nga paratë e fituara të blejë telefonin që kushton 300
+euro?
+A. 	30
+B. 	31
+C. 	32
+D. 	40
+1 pikë
+
+-- 6 of 20 --
+
+7
+4. 	Sa është 3 	4	p 	q	− 	, nëse 	5	p = − 	dhe 	2	q = − ?
+A. 	22	−
+B. 	7	−
+C. 	7
+D. 	22
+1 pikë
+5. 	Nëse pika e dhënë A do të lëvizej për 3 njësi djathtas (në drejtim pozitiv të boshtit Ox), cilat
+do të ishin koordinatat e saj?
+A. 	( 	)	2, 	4	−
+B. 	( 	)	1,3	−
+C. 	( 	)	4, 2	−
+D. 	( 	)	4, 	4	− 	−
+1 pikë
+6. 	Cili nga katërkëndëshat e dhënë ka diagonale të barabarta dhe reciprokisht normale
+(pingule)?
+A. 	Drejtkëndëshi
+B. 	Rombi
+C. 	Trapezi
+D. 	Katrori
+1 pikë
+
+-- 7 of 20 --
+
+8
+Detyrat në vijim të zgjidhen me ecuri. Pikët grumbullohen në bazë të
+formulimit të saktë, ecurisë së zgjidhjes dhe rezultatit, që rrjedh nga
+puna korrekte.
+7. 	Llogaritni.
+Vërejtje: do të pranohen vetëm zgjidhjet që rrjedhin nga puna me ecuri.
+a) 	( 	)2
+100 	12 	8	− − 	+
+1 pikë
+b) 	( 	)
+3 	1
+1 	2
+4 	4
+− 	⋅ −
+1 pikë
+c) ( 	)	1142 	524 	0,5	− 	⋅
+1 pikë
+
+-- 8 of 20 --
+
+9
+8. 	Thjeshtoni shprehjen ( 	) 	( 	)( 	)
+2
+1 	1 	1	x 	x 	x	+ 	+ 	− 	+ 	.
+3 pikë
+
+-- 9 of 20 --
+
+10
+9. 	Zgjidhni ekuacionin 	( 	)	3 	12 	2 	6	x 	x 	x	− 	+ 	= + 	.
+Zgjidhje:
+2 pikë
+
+-- 10 of 20 --
+
+11
+10. 	Altina ka vendosur që për panairin e sipërmarrjes të qepë çanta prej pëlhure.
+Nga 860 cm2 pëlhurë mund të qepë 10 çanta të mëdha dhe 6 të vogla, ndërsa nga 800 cm2
+pëlhurë, 8 të mëdha dhe 16 të vogla. Sa centimetër katrorë pëlhurë janë të nevojshme
+për një çantë të madhe, e sa për një çantë të vogël?
+Zgjidhje:
+3 pikë
+
+-- 11 of 20 --
+
+12
+11. 	Majlindi ka harxhuar 74 % të pagës së tij mujore, ndërsa ka kursyer pjesën tjetër të
+pagës, 221 euro. Llogaritni pagën e Majlindit.
+Zgjidhje:
+2 pikë
+
+-- 12 of 20 --
+
+13
+12. 	Banorët e një komune janë anketuar për mënyrën se si ata dëshirojnë të rregullojnë
+një pjesë të hapësirës në komunë. Rezultatet e anketës janë paraqitur me diagram.
+0
+20
+40
+60
+80
+120
+100
+140
+180
+160
+NËN 18 VJEÇ 	MBI 18 VJEÇ
+N U M R I
+ 
+I T Ë
+ 
+A N K E T U A R V E
+FUSHAT
+E TENISIT FUSHAT
+E BASKETBOLLIT FUSHAT E LOJËRAVE
+PËR FËMIJË PARK
+73
+86
+114
+95
+173
+57 48
+139
+A N K E T A 	P Ë R 	R R E G U L L I M I N 	E 	H A P Ë S I R Ë S
+a) Çka dëshirojnë më së shumtit banorët mbi 18 vjeç?
+Përgjigje: ____________________________________________
+1 pikë
+b) Sa banorë gjithsej kanë votuar për fushë tenisi?
+Përgjigje: ____________________________________________
+1 pikë
+c) Për cilën zgjidhje kanë votuar më së shumti banorët e anketuar?
+Përgjigje: ____________________________________________
+1 pikë
+
+-- 13 of 20 --
+
+14
+13. 	Shkronja C ndodhet në qendër të bazës së banesës në formë të katrorit dhe paraqet
+vendin ku është vendosur ruteri për rrjetin e internetit (WI FI ). Në fotografinë më
+poshtë, rrethi paraqet sipërfaqen e mbuluar me sinjal. Llogaritni distancën x nga
+qendra e banesës deri tek muri, nëse diametri i rrethit është 12 m.
+Vërejtje: Skica nuk është në proporcion.
+GSEducationalVersion
+X
+C
+Zgjidhje:
+3 pikë
+
+-- 14 of 20 --
+
+15
+14. 	Duke shfrytëzuar të dhënat nga vizatimi, të llogariten masat e këndeve:
+a) 	?	ADC =	 	b) 	?	ABC =	
+1 pikë
+	1 pikë
+Zgjidhje:
+
+-- 15 of 20 --
+
+16
+15. 	Llogaritni vëllimin e prizmit të rregullt trefaqësh, nëse syprina e bazës është 2
+4 	3 cm ,
+ndërsa lartësia e prizmit është dy herë më e madhe se gjatësia e brinjës së bazës
+Zgjidhje:
+2 pikë
+
+-- 16 of 20 --
+
+17
+
+-- 17 of 20 --
+
+18
+
+-- 18 of 20 --
+
+
+
+-- 19 of 20 --
+
+
+
+-- 20 of 20 --
+

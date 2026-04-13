@@ -1,0 +1,314 @@
+MATEMATIKA
+UPUTSTVO
+VRIJEME RJEŠAVANJA TESTA: 70 MINUTA
+Pribor: grafitna olovka i gumica, hemijska olovka, geometrijski pribor.
+Upotreba digitrona i korektora nije dozvoljena.
+Pažljivo pročitajte uputstvo.
+Ne okrećite stranice i ne rješavajte zadatke dok to ne dozvoli dežurni nastavnik.
+Test sadrži 15 zadataka.
+Tokom rada možete koristiti formule koje su date na stranama 4 i 5.
+Pažljivo pročitajte zadatke i razmislite prije rješavanja. Ako vam se čini da
+je zadatak pretežak, ne zadržavajte se predugo na njemu, već pokušajte da
+riješite sljedeći. Na neriješene zadatke se vratite kasnije. Očekuje se da su
+svi zadaci od sedmog do petnaestog detaljno riješeni. Rješenja treba da
+sadrže sve korake koji vode do rezultata.
+Test mora biti popunjen hemijskom olovkom,
+a grafitnu olovku možete koristiti za crtanje.
+Ukoliko pogriješite, prekrižite i rješavajte ponovo.
+Ako ste zadatak riješili na više načina, nedvosmisleno označite koje se
+rješenje boduje. Kad završite sa rješavanjem, provjerite svoje odgovore.
+Zadatak će se vrednovati sa 0 bodova ako je:
+ 	netačan
+ 	zaokruženo više ponuđenih odgovora
+ 	nečitko i nejasno napisan
+Želimo vam puno uspjeha!
+APRIL, ŠKOLSKE 2023/2024. GODINE
+
+-- 1 of 20 --
+
+
+
+-- 2 of 20 --
+
+P R A Z N A 	S T R A N A
+
+-- 3 of 20 --
+
+4
+ 	Kvadrat zbira: 2	2	2 2	)	( 	b	b	a	a	b	a 	+	+	=	+
+ 	Kvadrat razlike: 2	2	2 2	)	( 	b	b	a	a	b	a 	+	−	=	−
+ 	Razlika kvadrata: 	)	(	)	(2	2 b	a	b	a	b	a 	−	+	=	−
+ 	Množenje stepena jednakih osnova: n	m	n	m a	a	a +
+=	⋅
+ 	Dijeljenje stepena jednakih osnova: n	m	n	m a	a	a −
+=	:
+ 	Korijen proizvoda: 	b	a	b	a 	⋅	=
+ 	Korijen količnika: 	b	a	b	a 	:	: 	=
+ 	Pitagorina teorema: 2	2	2 b	a	c 	+	=
+(c – dužina hipotenuze, a i b – dužine kateta)
+ 	Površina trougla: 2	2	2
+c	b	a 	h	c	h	b	h	a
+P 	=	=	=
+(a, b i c – dužine stranica, 	b	a h	h , 	i 	c	h – dužine odgovarajućih visina)
+ 	Površina i visina jednakostraničnog trougla: 4
+32
+a
+P = 	, 2
+3	a
+h =
+(a – dužina stranice)
+ 	Površina paralelograma: 	b	a 	h	b	h	a	P 	⋅	=	⋅	=
+(a i b – dužine stranica, 	a	h 	i 	b	h – dužine visina)
+ 	Površina romba: 2
+2	1 d	d
+P ⋅
+=
+(d 1 i d2 – dužine dijagonala)
+ 	Površina trapeza: 	h
+b	a
+P 	⋅
++
+= 2
+(a i b – dužine osnovica, h – dužina visine)
+ 	Obim kružnice: O = 2rπ, Površina kruga: P = r2π
+(r – dužina poluprečnika)
+FORMULE
+
+-- 4 of 20 --
+
+5
+ 	Površina kocke: 2
+6a	P =
+(a – dužina ivice)
+ 	Zapremina kocke: 3
+a	V =
+(a – dužina ivice)
+ 	Površina kvadra: 	)	(	2 	c	b	c	a	b	a	P 	+	+	=
+(a, b i c – dužine ivica)
+ 	Zapremina kvadra: 	c	b	a	V =
+(a, b i c – dužine ivica)
+Oznake: B – površina baze, M – površina omotača i H – dužina visine
+ 	Površina prizme: 	M	B	P 	+	= 2
+ 	Zapremina prizme: 	H	B	V 	⋅	=
+ 	Površina piramide: 	M	B	P 	+	=
+ 	Zapremina piramide : 	H	B	V 	⋅	= 3
+1
+ 	Površina valjka: P = 2B + M = 2rπ(r+H)
+(r – dužina poluprečnika osnove)
+ 	Zapremina valjka: V = B · H = r 2πH
+(r – dužina poluprečnika osnove)
+ 	Površina kupe: P = B + M = rπ(r+s)
+(r – dužina poluprečnika osnove i s – dužina izvodnice)
+ 	Zapremina kupe: V = 3
+1 B · H = 3
+1 r 2πH
+(r – dužina poluprečnika osnove)
+FORMULE
+
+-- 5 of 20 --
+
+6
+U sljedećim zadacima zaokružite slovo ispred tačnog odgovora.
+1. 	Čemu je jednako 6
+3
+4, 7 10
+10
+⋅ ?
+A. 	0,047
+B. 	0,47
+C. 	470
+D. 	4700
+1 bod
+2. 	Koji od ponuđenih brojeva je djeljiv brojem 9?
+A. 	5919
+B. 	8754
+C. 	12345
+D. 	98991
+1 bod
+3. 	Pripremljeno je 3
+3 4 kg jednog kolača. Treba ga podijeliti na četiri jednaka dijela i
+smjestiti u kutije. Koliko će biti kilograma kolača u jednoj kutiji?
+A. 9
+16
+B. 15
+16
+C. 16
+15
+D. 16
+9
+1 bod
+
+-- 6 of 20 --
+
+7
+4. 	Dino je zamislio broj i uvećao ga 2,5 puta. Zatim je od tako dobijenog proizvoda
+oduzeo 9,8 i dobio broj 7,7.
+Pomoću koje jednačine se može izračunati zamišljeni broj?
+A. 	( 	)	2,5 	9,8 	7, 7	x + 	− 	=
+B. 	9,8 	2,5 	7, 7	x	− 	⋅ 	=
+C. 	2,5 	9,8 	7, 7	x ⋅ 	− 	=
+D. 	( 	)	9,8 	2,5 	7, 7	x	− 	+ 	=
+1 bod
+5. 	Ako je uređeni par ( 	)	0 	0	,	x 	y 	rješenje sistema jednačina 5
+2 	1
+x 	y
+x 	y
++ 	=	
+ − 	=	 , koju vrijednost ima 	0	x ?
+A. 	–2
+B. 	–1
+C. 	2
+D. 	3
+1 bod
+6. 	Koji od navedenih četvorouglova je pravilan četvorougao?
+A. 	Kvadrat
+B. 	Pravougaonik
+C. 	Romb
+D. 	Trapez
+1 bod
+
+-- 7 of 20 --
+
+8
+Zadatke koji slijede rješavajte postupno. Bodovi se dodjeljuju na
+osnovu tačne postavke, postupka rješavanja i rezultata koji slijedi iz
+konkretnog rada.
+7. 	Izračunajte:
+Napomena: biće priznata samo rješenja sa postupkom rada.
+a) razliku brojeva –14 i –12;
+1 bod
+b) 7 	14
+:
+5 	15
+ 	
+− 	− 	=	 	
+ 	
+1 bod
+c) 	( 	) 3
+9 	49 	3 	4	− 	+ 	=
+1 bod
+
+-- 8 of 20 --
+
+9
+8. 	Firma koja se bavi iznajmljivanjem automobila, naplaćuje svoje usluge u zavisnosti
+od marke automobila, na sledeći način:
+Reno Megane – 35€ po danu
+Reno Clio – 30€ po danu
+Golf VII – 38€ po danu
+WV Tiguan – 40€ po danu
+Firma nudi i dodatne usluge po sledećim cijenama:
+ 	dostava ili preuzimanje vozila na lokaciji do 20 km od poslovnice u toku radnog vremena: 15€
+ 	dostava ili preuzimanje vozila na lokaciji do 20 km od poslovnice van radnog vremena: 20€
+ 	Wi-fi uređaj: 4€ dnevno
+ 	dječije sjedište: 7€ dnevno
+a) Na koliko najviše dana se može iznajmiti reno Clio za 200€ sa dječijim sjedištem?
+Rješenje:
+1 bod
+b) Koliko bi koštalo iznajmljivanje najskupljeg auta na tri dana sa Wi-fi uređajem, dječijim
+sjedištem i jednom dostavom na lokaciji do 20 km od poslovnice u toku radnog vremena?
+Rješenje:
+2 boda
+
+-- 9 of 20 --
+
+10
+9. 	Riješite nejednačinu 	( 	) 	( 	)	4 3 	2 	2 2 	3 	6	x 	x 	x	− 	− 	− 	< 	.
+Rješenje:
+2 boda
+
+-- 10 of 20 --
+
+11
+10. 	Za 100 dolara može se kupiti 94 eura. Izračunajte koliko eura se može kupiti za 75
+dolara.
+Rješenje:
+2 boda
+
+-- 11 of 20 --
+
+12
+11. 	U koordinatnim sistemu ispod je dat grafik linearne funkcije.
+a) Napiši nulu date funkcije.
+Odgovor:
+1 bod
+b) Zapišite formulom funkciju koja odgovara grafiku.
+Rješenje:
+2 boda
+
+-- 12 of 20 --
+
+13
+12. 	Učenici jednog odjeljenja devetog razreda istraživali su koliko je učenika rođeno kog
+dana u nedjelji. Rezultati su prikazani dijagramom.
+0
+2
+4
+6
+8
+10
+D a n 	r o đ e n j a 	u 	n e d e l j i
+B r o j
+ 
+u č e n i k a
+ponedeljak utorak 	srijeda 	četvrtak 	petak 	subota 	nedelja
+a) Podatke sa dijagrama prenesite u tabelu.
+DAN ROĐENJA U NEDJELJI 	BROJ UČENIKA
+Ponedjeljak
+Utorak
+Srijeda
+Četvrtak
+Petak
+Subota
+Nedjelja
+1 bod
+b) Koliki je procenat učenika tog odjeljenja koji su rođeni u ponedjeljak?
+Rješenje:
+1 bod
+
+-- 13 of 20 --
+
+14
+13. 	Figura ispod je sastavljena od 6 podudarnih jednakokrako pravouglih trouglova.
+Izračunajte površinu figure ako je hipotenuza trougla dužine 8 cm.
+Rješenje:
+2 boda
+
+-- 14 of 20 --
+
+15
+14. 	Sportska hala oblika kvadra ima dimenzije 51 m, 20 m i 5 m. Koliko klima uređaja treba
+kupiti za halu, ako je za 100 m3 potreban jedan uređaj?
+Rješenje:
+2 boda
+
+-- 15 of 20 --
+
+16
+15. 	Površina valjka je 2
+84 	cm	
+π 	, a površina njegovog omotača je 2
+48 	cm	
+π 	.
+Izračunajte dužinu poluprečnika osnove.
+Rješenje:
+2 boda
+
+-- 16 of 20 --
+
+17
+
+-- 17 of 20 --
+
+18
+
+-- 18 of 20 --
+
+
+
+-- 19 of 20 --
+
+
+
+-- 20 of 20 --
+

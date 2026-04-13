@@ -1,0 +1,682 @@
+šifra učenika
+MATEMATIKA
+U P U T S T V O
+VriJeMe rJešaVanJa TeSTa: 70 MinuTa
+Pribor: grafitna olovka i gumica, hemijska olovka, geometrijski pribor.
+Upotreba digitrona i korektora nije dozvoljena.
+Pažljivo pročitajte uputstvo.
+Ne okrećite stranice i ne rješavajte zadatke dok to ne dozvoli dežurni nastavnik.
+Test sadrži 15 zadataka.
+Tokom rada možete koristiti formule koje su date na stranama 4 i 5.
+Pažljivo pročitajte zadatke i razmislite prije rješavanja. Ako vam se čini da je zadatak pretežak, ne zadržavajte
+se predugo na njemu, već pokušajte da riješite sljedeći. Na neriješene zadatke se vratite kasnije.
+Test mora biti popunjen hemijskom olovkom, a grafitnu olovku možete koristiti za crtanje i tokom rada.
+Ukoliko pogriješite, prekrižite i rješavajte ponovo. Ako ste zadatak riješili na više načina, nedvosmisleno
+označite koje se rješenje boduje.
+Kad završite sa rješavanjem, provjerite svoje odgovore.
+Zadatak će se vrednovati sa 0 bodova ako je:
+ 	netačan
+ 	zaokruženo više ponuđenih odgovora
+ 	nečitko i nejasno napisan
+ 	rješenje napisano grafitnom olovkom
+Želimo vam puno uspjeha!
+e k S T e r n a P r o VJ e r a Z n a n J a u č e n i k a
+n a k r a J u i i i c i k l u S a o S n o V n e š ko l e
+Jun, školSke 2014/2015. godine
+
+-- 1 of 20 --
+
+E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+
+-- 2 of 20 --
+
+│3│
+PRAZNA STRANA
+
+-- 3 of 20 --
+
+forMule
+ 	Kvadrat zbira: 2	2	2 2	)	( 	b	b	a	a	b	a 	+	+	=	+
+ 	Kvadrat razlike: 2	2	2 2	)	( 	b	b	a	a	b	a 	+	−	=	−
+ 	Razlika kvadrata: 	)	(	)	(2	2 b	a	b	a	b	a 	−	+	=	−
+ 	Množenje stepena jednakih osnova: n	m	n	m a	a	a +
+=	⋅
+ 	Dijeljenje stepena jednakih osnova: n	m	n	m a	a	a −
+=	:
+ 	Korijen proizvoda: 	b	a	b	a 	⋅	=
+ 	Korijen količnika: 	b	a	b	a 	:	: 	=
+ 	Pitagorina teorema: 2	2	2 b	a	c 	+	=
+(c – dužina hipotenuze, a i b – dužine kateta)
+ 	Površina trougla: 2	2	2
+c	b	a 	h	c	h	b	h	a
+P 	=	=	=
+(a, b i c – dužine stranica, 	b	a h	h , 	i 	c	h – dužine odgovarajućih visina)
+ 	Površina i visina jednakostraničnog trougla: 4
+32
+a
+P = 	, 2
+3	a
+h =
+(a – dužina stranice)
+ 	Površina paralelograma: 	b	a 	h	b	h	a	P 	⋅	=	⋅	=
+(a i b – dužine stranica, 	a	h i 	b	h – dužine visina)
+ 	Površina romba: 2
+2	1 d	d
+P ⋅
+=
+(d1 i d2 – dužine dijagonala)
+ 	Površina trapeza: 	h
+b	a
+P 	⋅
++
+= 2
+(a i b – dužine osnovica, h – dužina visine)
+ 	Obim kružnice: O = 2r�, Površina kruga: P = r2�
+(r – dužina poluprečnika)
+� 4�
+
+-- 4 of 20 --
+
+ 	Površina kocke: 2
+6a	P =
+(a – dužina ivice)
+ 	Zapremina kocke: 3
+a	V =
+(a – dužina ivice)
+ 	Površina kvadra: 	)	(	2 	c	b	c	a	b	a	P 	+	+	=
+(a, b i c – dužine ivica)
+ 	Zapremina kvadra: 	c	b	a	V =
+(a, b i c – dužine ivica)
+oznake: B – površina baze, M – površina omotača i H – dužina visine
+ 	Površina prizme: 	M	B	P 	+	= 2
+ 	Zapremina prizme: 	H	B	V 	⋅	=
+ 	Površina piramide: 	M	B	P 	+	=
+ 	Zapremina piramide : 	H	B	V 	⋅	= 3
+1
+ 	Površina valjka: P = 2B + M = 2r�(r+H)
+(r – dužina poluprečnika osnove)
+ 	Zapremina valjka: V = B · H = r2�H
+(r – dužina poluprečnika osnove)
+ 	Površina kupe: P = B + M = r�(r+s)
+(r – dužina poluprečnika osnove i s – dužina izvodnice)
+ 	Zapremina kupe: V = 3
+1 B · H = 3
+1 r 2�H
+(r – dužina poluprečnika osnove)
+� 5�
+
+-- 5 of 20 --
+
+u sljedećim zadacima zaokružite slovo ispred tačnog odgovora.
+1. 	1,7 · 1000 =
+a. 	1,7000
+B. 	17
+c. 	170
+d. 	1700
+1 bod
+2. 	u kom primjeru važi znak jednakosti?
+a. 	4(3 	5 ) 	12 	5	a 	b 	a 	b	− 	= 	−
+B. 	5 	4 	9	a 	b 	ab	+ 	=
+c. 	7 	13 	13 	7	a 	b 	b 	a	− 	= 	−
+d. 	2( 	)	a 	b 	b 	a 	b 	a	+ 	+ 	+ 	= 	+
+1 bod
+3. 	koji je od zapisa tačan?
+a. 2 	2
+160 	2 	5 	4	= 	⋅ 	⋅
+B. 3 	2
+180 	2 	3 	5	= 	⋅ 	⋅
+c. 2
+220 	2 	5 11	= 	⋅ 	⋅
+d. 2
+250 	2 3 5	= 	⋅ 	⋅
+�6�
+
+-- 6 of 20 --
+
+4. 	koji od sljedećih grafika je grafik linearne funkcije y=x+3?
+x
+y
+0
+1
+1
+–1
+–1	–3	–4
+–2
+2
+2 	3 	4
+3
+4
+–2 	x
+y
+0
+1
+1
+–1
+–1	–3	–4
+–2
+2
+2 	3 	4
+3
+4
+–2
+x
+y
+0
+1
+1
+–1
+–1
+–3
+–3
+–4
+–4
+–2
+2
+2 	3 	4
+3
+4
+–2 	x
+y
+0
+1
+1
+–1
+–1
+–3
+–3
+–4
+–4
+–2
+2
+2 	3 	4
+3
+4
+–2
+A. 	B.
+C. 	D.
+1 bod
+� 7�
+
+-- 7 of 20 --
+
+5.
+64 m2
+A
+B
+36 m2
+na osnovu podataka sa skice može se zaključiti da je rastojanje između tačaka a i B:
+a. 	8 m
+B. 	10 m
+c. 	14 m
+d. 	100 m
+1 bod
+6. 	dati su primjeri za računanje površine 4 pravougaonika različitih dimenzija, a
+jednakih površina. koje dimenzije treba izabrati da bi se dobio pravougaonik
+najvećeg obima?
+a. 	20 	6	P 	m 	m	= 	⋅
+B. 	60 	2	P 	m 	m	= 	⋅
+c. 	30 	4	P 	m 	m	= 	⋅
+d. 	40 	3	P 	m 	m	= 	⋅
+1 bod
+�8�
+
+-- 8 of 20 --
+
+Zadatke koji slijede rješavajte postupno. Bodovi se dodjeljuju na osnovu tačne postavke,
+postupka rješavanja i rezultata koji slijedi iz korektnog rada.
+7. 	izračunajte.
+Napomena: biće priznata samo rješenja sa postupkom rada.
+a) 1 	1
+6 	4
+2 	3
+− 	=
+1 bod
+b) 18
+9 	3
+− =
+− 	+
+1 bod
+�9�
+
+-- 9 of 20 --
+
+8. 	izračunajte.
+Napomena: biće priznata samo rješenja sa postupkom rada.
+a)
+2 	2
+2 	2
+2,5 	1,5
+2,5 	2 2,5 1,5 	1,5
+− =
+− 	⋅ 	⋅ 	+
+2 boda
+b) 	izračunati 1
+4 	5 3
+x 	x	+ 	− 	ako je 	9	x = 	.
+1 bod
+� 10�
+
+-- 10 of 20 --
+
+9. 	riješiti jednačinu 9 	2 1 	5
+3
+x x
++ − 	= 	+ 	.
+2 boda
+� 11�
+
+-- 11 of 20 --
+
+10. 	u garaži se nalazi ukupno 55 bicikala i automobila. ako su u garaži ukupno 152
+točka, koliko ima bicikala, a koliko automobila?
+Zadatak riješite pomoću sistema jednačina.
+rješenje:
+3 boda
+� 12�
+
+-- 12 of 20 --
+
+11. 	na izlogu jedne prodavnice piše:
+TOTALNA RASPRODAJA
+POPUST 75%
+ako je za jedan artikal na sniženju plaćeno 35€, koliki je popust u eurima?
+rješenje:
+3 boda
+� 13�
+
+-- 13 of 20 --
+
+12. 	dijagramom je prikazan uspjeh 30 učenika nekog odeljenja.
+broj učenika
+uspjeh
+a) 	koji uspjeh je postigao najmanji broj učenika?
+odgovor:
+1 bod
+b) 	napišite razmjeru broja vrlodobrih i ukupnog broja učenika.
+1 bod
+� 14�
+
+-- 14 of 20 --
+
+13. 	izračunajte površinu trougla aBc sa crteža koji je sastavljen od četiri
+jednakostranična trougla.
+A 	B
+C
+6 cm
+rješenje:
+2 boda
+� 15�
+
+-- 15 of 20 --
+
+14. 	iz centra kružnice povučena je normala na jednu njenu tetivu. dokazati da
+normala dijeli tetivu na dvije jednake duži.
+Napomena: Nacrtati skicu koja odgovara tekstu zadatka.
+rješenje:
+3 boda
+� 16�
+
+-- 16 of 20 --
+
+15. 	Posuda u obliku kupe, prečnika osnove 20cm, i dubine 18cm, maksimalno je
+napunjena vodom. ako sav sadržaj posude prespemo u lonac oblika valjka
+prečnika osnove 10cm, do koje će visine dospjeti voda u loncu?
+Napomena: Nacrtajte skicu koja odgovara tekstu zadatka.
+rješenje:
+3 boda
+� 17�
+
+-- 17 of 20 --
+
+
+
+-- 18 of 20 --
+
+E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+G O D I N A E K S T E R N A P R O V J E R A Z N A N J A U Č E N I K A N A K R A J U I I I C I K L U S A O S N O V N E Š K O L E Š K O L S K A 2 0 1 4 / 2 0 1 5 .
+
+-- 19 of 20 --
+
+PoPunJaVa koMiSiJa Za ocJenJiVanJe
+Ukupan broj osvojenih bodova na testu: ______________
+Ocjena: _________________
+koMiSiJa:
+____________________________________
+____________________________________
+glaVni ocJenJiVač: _________________________________
+Dana _________________________ 2015. godine
+
+-- 20 of 20 --
+

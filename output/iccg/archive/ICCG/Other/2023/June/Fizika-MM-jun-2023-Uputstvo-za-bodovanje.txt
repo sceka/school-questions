@@ -1,0 +1,217 @@
+FIZIKA
+EKSTERNA PROVJERA ZNANJA NA KRAJU III CIKLUSA OSNOVNE ŠKOLE
+JUN, 2023.GOD.
+UPUTSTVO ZA BODOVANJE
+Napomene:
+ Pridržavajte se predloženog uputstva za bodovanje kako bi svi učenici bili na isti način
+ocijenjeni.
+ Ne ispravljajte i ne dopunjujte zadatke već bodujte samo ono što je napisano.
+ Zadatke otvorenog tipa učenici bi trebalo da rješavaju postupno, kao i da pravilno
+zapisuju jedinice mjere. Učenici mogu tokom rada brojne vrijednosti zaokružiti na
+dvije decimale pa to morate uzeti u ubzir prilikom ocjenjivanja.
+ Prilikom rješavanja zadataka, za vrijednost ubrzanje slobodnog pada pri površini
+Zemlje umjesto g= 9,81 m/s2 učenici često koriste g= 10 m/s2, pa time prave grešku u
+izračunavanju brojne vrijednosti. Ukoliko je postupak rješavanja tačan može se i
+brojna vrijednost dobijena na ovaj način način uzeti kao tačna.
+ Prilikom rješavanja zadataka otvorenog tipa, kada učenici treba da daju kratak
+odgovor, greške u pravopisu i gramatici treba zanemariti, osim ako su takve da utiču
+na tačno rješenje.
+ Ukoliko je učenik napisao tačno rješenje zadatka otvorenog tipa a ono ne slijedi iz
+tačnog postupka, rješenje se ne priznaje.
+ Ukoliko je učenik radio zadatak na neki drugi ispravan način koji nije predviđen
+datom shemom vrednujte ga sa maksimalnim brojem bodova.
+ Ukoliko je učenik rješevao zadatak otvorenog tipa na više mjesta i načina a nije
+nedvosmislemo označio koje rješenje ocjenjivač treba da boduje, tada bodujte prvo
+rješenje tj. prvi način.
+Učenikov rad mora biti napisan hemijskom olovkom. Samo skice i grafici mogu biti nacrtani
+grafitnom olovkom.
+Zadatak vrednujte sa nula bodova ako je:
+- netačan ili nije rađen
+- zaokruženo više ponuđenih odgovora
+- nečitko i nejasno napisan
+- rješenje napisano grafitnom olovkom
+Maksimalan broj bodova u ovom testu je 30.
+Netačno riješen zadatak ne donosi negativne bodove
+.
+
+-- 1 of 5 --
+
+2
+Rješenja sa uputstvom za bodovanjem
+1.
+C. 16m
+Tačan odgovor 2 boda______________________________________________________
+2.
+C.	 		1 2	A q	
+ 	  
+Tačan odgovor 2 boda______________________________________________________
+3.
+C. sjever
+Tačan odgovor 2 boda______________________________________________________
+4.
+B.8 m
+2 10 s
+
+Tačan odgovor 2 boda__________________________________________________________
+5.
+Fizička veličina Skalarna veličina Vektorska veličina
+Pređeni put X
+Ubrzanje X
+Brzina X
+Vrijeme X
+Tri tačna odgovora 1 bod
+Četiri tačna odgovora 2 boda______________________________________________________
+
+-- 2 of 5 --
+
+3
+6.
+Tri tačna odgovora 1 bod
+Četiri tačna odgovora 2 bod_______________________________________________
+7.
+Tri tačna odgovora 1 bod
+Četiri tačna odgovora 2 boda_______________________________________________
+8.
+na analogne i digitalne
+Tačan odgovor 1 bod_______________________________________________________
+9.
+0,1cm ili 1mm
+Tačan odgovor 1 bod_______________________________________________________
+10.
+0	tr	
+A 
+Tačan odgovor 1 bod_______________________________________________________
+Tvrdnja Tačna Netačna
+A. Molekuli gasa se uređeno kreću. X
+B. Prilikom sabijanja gasa smanjuje se rastojanje
+između njegovih molekula. X
+C. Gas zauzima cijelu raspoloživu zapreminu. X
+D. Rastojanje uzmeđu molekula gasa je manje od
+dimenzija molekula. X
+Stvaran (realan)
+Prividan (imaginaran) X
+Uspravan X
+Izvrnut
+Uvećan X
+Umanjen
+
+-- 3 of 5 --
+
+4
+11.
+prirodna radioaktivnost
+Tačan odgovor 1 bod_______________________________________________________
+12.
+period
+Tačan odgovor 1 bod_______________________________________________________
+13.
+A. 25 C = 298,15 K
+B. 14 C = 259,15 K
+C. 140K= -133,15 C
+
+Za dva tačna odgovora 1 bod
+Za tri tačna odgovora 2 boda_____________________________________________
+14.
+ 
+2
+0
+2
+2
+2
+....1bod
+2
+m
+9,81 2s
+m s15 2s 10,38m.....1bod
+s 2
+m
+0,3kg 9,81 10,38m 30,55J.....1 bod
+s
+p
+gt
+h v t
+h
+E mgh
+ 
+
+   
+    
+Ukupno 3 boda__________________________________________________________
+15.
+
+-- 4 of 5 --
+
+5
+4 3
+3 2
+3
+4 3
+2
+A.
+.....1bod
+.....1bod
+2N 2 10 m .....1bod
+kg m
+1000 9,81
+m s
+B.
+2 kg
+1019,36 ......1bod
+m m9,81 2 10 m
+s
+p v
+p uvazduhu u vodi
+uvazduhu u vodi
+vode
+vode
+F gV
+F Q Q
+Q Q Q
+Q gV
+Q
+V g
+V
+m Q N
+V gV
+
+
+
+
+
+
+
+ 
+ 
+
+
+  
+
+   
+ 
+Ukupno 3 boda__________________________________________________________
+16.
+2 1
+2
+2
+1
+1
+1
+1
+100V.......1 bod
+2,5A.......1 bod
+4,8 .......1 bod
+U U U
+U
+I R
+U
+I R
+U
+R I
+  
+ 
+
+  
+Ukupno 3 boda___________________________________________________________
+
+-- 5 of 5 --
+

@@ -1,0 +1,1624 @@
+{
+  "subjects": [
+    {
+      "code": "NATIVE_LANGUAGE",
+      "name": "Crnogorski / srpski / bosanski / hrvatski jezik i književnost",
+      "shortLabel": "CSBH"
+    },
+    {
+      "code": "MATHEMATICS",
+      "name": "Matematika",
+      "shortLabel": "Mat"
+    },
+    {
+      "code": "ENGLISH",
+      "name": "Engleski jezik",
+      "shortLabel": "Eng"
+    }
+  ],
+  "topics": [
+    {
+      "subject": "MATHEMATICS",
+      "slug": "mathematics",
+      "name": "Mathematics",
+      "gradeTags": [
+        9
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "slug": "algebra-and-arithmetic",
+      "name": "Algebra and Arithmetic",
+      "gradeTags": [
+        9
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "slug": "functions",
+      "name": "Functions",
+      "gradeTags": [
+        9
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "slug": "geometry",
+      "name": "Geometry",
+      "gradeTags": [
+        9
+      ]
+    }
+  ],
+  "exams": [
+    {
+      "key": "mathematics_2025_june_b",
+      "subject": "MATHEMATICS",
+      "title": "Matematika · June 2025",
+      "year": 2025,
+      "season": "June"
+    },
+    {
+      "key": "mathematics_2025_may_a",
+      "subject": "MATHEMATICS",
+      "title": "Matematika · May 2025",
+      "year": 2025,
+      "season": "May"
+    },
+    {
+      "key": "mathematics_2024_june_main",
+      "subject": "MATHEMATICS",
+      "title": "Matematika · June 2024",
+      "year": 2024,
+      "season": "June"
+    },
+    {
+      "key": "mathematics_2023_june_d",
+      "subject": "MATHEMATICS",
+      "title": "Matematika · June 2023",
+      "year": 2023,
+      "season": "June"
+    },
+    {
+      "key": "mathematics_2022_june_main",
+      "subject": "MATHEMATICS",
+      "title": "Matematika · June 2022",
+      "year": 2022,
+      "season": "June"
+    },
+    {
+      "key": "mathematics_2022_april_a",
+      "subject": "MATHEMATICS",
+      "title": "Matematika · April 2022",
+      "year": 2022,
+      "season": "April"
+    },
+    {
+      "key": "mathematics_2021_june_b",
+      "subject": "MATHEMATICS",
+      "title": "Matematika · June 2021",
+      "year": 2021,
+      "season": "June"
+    }
+  ],
+  "questions": [
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "mathematics",
+      "sourceExamKey": "mathematics_2025_june_b",
+      "sourceQuestionNumber": "1",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "1. Koji od datih brojeva pripada intervalu 3 1 , 4 3   − −     ?",
+      "normalizedPrompt": "1. Koji od datih brojeva pripada intervalu 3 1 , 4 3   − −     ?",
+      "canonicalAnswer": "B",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "1 4 −",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "1 2 −",
+          "isCorrect": true
+        },
+        {
+          "key": "C",
+          "text": "4 5 −",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "5 6 −",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "algebra-and-arithmetic",
+      "sourceExamKey": "mathematics_2025_june_b",
+      "sourceQuestionNumber": "2",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "2. Koja operacija teba da se izvrši poslednja da bi vrijednost izraza ( ) 2 132 93 507 : ( 13) ⋅ − + − bila tačno izračunata?",
+      "normalizedPrompt": "2. Koja operacija teba da se izvrši poslednja da bi vrijednost izraza ( ) 2 132 93 507 : ( 13) ⋅ − + − bila tačno izračunata?",
+      "canonicalAnswer": "A",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "sabiranje",
+          "isCorrect": true
+        },
+        {
+          "key": "B",
+          "text": "oduzimanje",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "množenje",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "dijeljenje",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "mathematics",
+      "sourceExamKey": "mathematics_2025_june_b",
+      "sourceQuestionNumber": "3",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "3. Janko je platio sendvič 8 € i sok 1 €. Mladen je za isti iznos kupio salatu i sladoled. Salata je dva puta skuplja od sladoleda. Koliko eura je koštala Mladenova salata?",
+      "normalizedPrompt": "3. Janko je platio sendvič 8 € i sok 1 €. Mladen je za isti iznos kupio salatu i sladoled. Salata je dva puta skuplja od sladoleda. Koliko eura je koštala Mladenova salata?",
+      "canonicalAnswer": "D",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "3",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "4",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "5",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "6 7",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "algebra-and-arithmetic",
+      "sourceExamKey": "mathematics_2025_june_b",
+      "sourceQuestionNumber": "4",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "MEDIUM",
+      "gradeFoundation": 9,
+      "originalText": "4. U zoološkom vrtu živi 1 000 životinja i mogu se podijeliti u četiri grupe. Procentualna zastupljenost za svaku od četiri grupe, data je kružnim dijagramom. 40% 15% 17% 28% gmizavci ribe ptice sisari GRUPE ŽIVOTINJA U ZOOLOŠKOM VRTU Kojom tabelom su tačno predstavljeni podaci iz kružnog dijagrama?",
+      "normalizedPrompt": "4. U zoološkom vrtu živi 1 000 životinja i mogu se podijeliti u četiri grupe. Procentualna zastupljenost za svaku od četiri grupe, data je kružnim dijagramom. 40% 15% 17% 28% gmizavci ribe ptice sisari GRUPE ŽIVOTINJA U ZOOLOŠKOM VRTU Kojom tabelom su tačno predstavljeni podaci iz kružnog dijagrama?",
+      "canonicalAnswer": "A",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "Grupa životinja gmizavci ribe ptice sisari Broj životinja 150 170 280 400",
+          "isCorrect": true
+        },
+        {
+          "key": "B",
+          "text": "Grupa životinja gmizavci ribe ptice sisari Broj životinja 400 280 170 150",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "Grupa životinja gmizavci ribe ptice sisari Broj životinja 150 400 170 280",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "Grupa životinja gmizavci ribe ptice sisari Broj životinja 400 150 280 170 8",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "functions",
+      "sourceExamKey": "mathematics_2025_june_b",
+      "sourceQuestionNumber": "5",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "MEDIUM",
+      "gradeFoundation": 9,
+      "originalText": "5. Za koju funkciju su tačni podaci iz tabele? x 1 2 3 ( ) f x 1 5 9",
+      "normalizedPrompt": "5. Za koju funkciju su tačni podaci iz tabele? x 1 2 3 ( ) f x 1 5 9",
+      "canonicalAnswer": "C",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "( ) 3 1 f x x = −",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "( ) 9 3 f x x = −",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "( ) 4 3 f x x = −",
+          "isCorrect": true
+        },
+        {
+          "key": "D",
+          "text": "( ) 7 2 f x x = −",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "geometry",
+      "sourceExamKey": "mathematics_2025_june_b",
+      "sourceQuestionNumber": "6",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "6. Na skici ispod je trougao ABC ∆ sa unutrašnjim uglovima α = 55°, β = 75° i γ = 50°. U kom odnosu su stranice datog trougla?",
+      "normalizedPrompt": "6. Na skici ispod je trougao ABC ∆ sa unutrašnjim uglovima α = 55°, β = 75° i γ = 50°. U kom odnosu su stranice datog trougla?",
+      "canonicalAnswer": "D",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "a b c < <",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "b c a < <",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "b a c < <",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "c a b < < 9 Zadatke koji slijede rješavajte postupno. Bodovi se dodjeljuju na osnovu tačne postavke, postupka rješavanja i rezultata koji slijedi iz konkretnog rada.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "mathematics",
+      "sourceExamKey": "mathematics_2025_may_a",
+      "sourceQuestionNumber": "1",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "1. Koji od datih brojeva treba upisati u kvadratić da bi jednakost bila tačna? 24 = 4",
+      "normalizedPrompt": "1. Koji od datih brojeva treba upisati u kvadratić da bi jednakost bila tačna? 24 = 4",
+      "canonicalAnswer": "B",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "1",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "2",
+          "isCorrect": true
+        },
+        {
+          "key": "C",
+          "text": "3",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "4",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "mathematics",
+      "sourceExamKey": "mathematics_2025_may_a",
+      "sourceQuestionNumber": "2",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "2. Otkupna cijena pečurki se određuje u odnosu na njihovu masu (m). Najskuplje su iz prve klase, i za njihovu masu važi 0,55 0, 7 kg m kg ≤ < . Lorena je ubrala četiri pečurke čije su mase navedene ispod. Koja od njih se može prodati kao pečurka iz prve klase?",
+      "normalizedPrompt": "2. Otkupna cijena pečurki se određuje u odnosu na njihovu masu (m). Najskuplje su iz prve klase, i za njihovu masu važi 0,55 0, 7 kg m kg ≤ < . Lorena je ubrala četiri pečurke čije su mase navedene ispod. Koja od njih se može prodati kao pečurka iz prve klase?",
+      "canonicalAnswer": "C",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "I pečurka – 0, 45 kg",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "II pečurka – 0,50 kg",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "III pečurka – 0, 61kg",
+          "isCorrect": true
+        },
+        {
+          "key": "D",
+          "text": "IV pečurka – 0, 72 kg",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "mathematics",
+      "sourceExamKey": "mathematics_2025_may_a",
+      "sourceQuestionNumber": "3",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "3. Prodajući sladolede Danilo zaradi dnevno 9,5 eura. Koliko najmanje dana treba da radi ako je planirao da od zarađenog novca kupi telefon koji košta 300 eura?",
+      "normalizedPrompt": "3. Prodajući sladolede Danilo zaradi dnevno 9,5 eura. Koliko najmanje dana treba da radi ako je planirao da od zarađenog novca kupi telefon koji košta 300 eura?",
+      "canonicalAnswer": "C",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "30",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "31",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "32",
+          "isCorrect": true
+        },
+        {
+          "key": "D",
+          "text": "40 7",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "mathematics",
+      "sourceExamKey": "mathematics_2025_may_a",
+      "sourceQuestionNumber": "4",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "4. Koliko je 3 4 p q − , ako je 5 p = − i 2 q = − ?",
+      "normalizedPrompt": "4. Koliko je 3 4 p q − , ako je 5 p = − i 2 q = − ?",
+      "canonicalAnswer": "B",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "22 −",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "7 −",
+          "isCorrect": true
+        },
+        {
+          "key": "C",
+          "text": "7",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "22",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "functions",
+      "sourceExamKey": "mathematics_2025_may_a",
+      "sourceQuestionNumber": "5",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "5. Ako bi se data tačka A pomjerila za 3 jedinične duži udesno (u pozitivnom smjeru ose Ox), koje bi bile njene koordinate?",
+      "normalizedPrompt": "5. Ako bi se data tačka A pomjerila za 3 jedinične duži udesno (u pozitivnom smjeru ose Ox), koje bi bile njene koordinate?",
+      "canonicalAnswer": "A",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "( ) 2, 4 −",
+          "isCorrect": true
+        },
+        {
+          "key": "B",
+          "text": "( ) 1,3 −",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "( ) 4, 2 −",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "( ) 4, 4 − −",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "geometry",
+      "sourceExamKey": "mathematics_2025_may_a",
+      "sourceQuestionNumber": "6",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "6. Koji od datih četvorouglova ima osobinu da su mu dijagonale jednake i međusobno normalne?",
+      "normalizedPrompt": "6. Koji od datih četvorouglova ima osobinu da su mu dijagonale jednake i međusobno normalne?",
+      "canonicalAnswer": "D",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "Pravougaonik",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "Romb",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "Trapez",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "Kvadrat 8 Zadatke koji slijede rješavajte postupno. Bodovi se dodjeljuju na osnovu tačne postavke, postupka rješavanja i rezultata koji slijedi iz konkretnog rada.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "mathematics",
+      "sourceExamKey": "mathematics_2024_june_main",
+      "sourceQuestionNumber": "1",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "1. Koju vrijednost ima 16 100 + ?",
+      "normalizedPrompt": "1. Koju vrijednost ima 16 100 + ?",
+      "canonicalAnswer": "C",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "14",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "29 2",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "2 29",
+          "isCorrect": true
+        },
+        {
+          "key": "D",
+          "text": "18",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "mathematics",
+      "sourceExamKey": "mathematics_2024_june_main",
+      "sourceQuestionNumber": "2",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "2. Čemu je jednako ( ) 8 2 3 2 a b b − − ?",
+      "normalizedPrompt": "2. Čemu je jednako ( ) 8 2 3 2 a b b − − ?",
+      "canonicalAnswer": "C",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "16 5 a b −",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "16 24 a b −",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "16 26 a b −",
+          "isCorrect": true
+        },
+        {
+          "key": "D",
+          "text": "16 26 a b +",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "algebra-and-arithmetic",
+      "sourceExamKey": "mathematics_2024_june_main",
+      "sourceQuestionNumber": "3",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "3. Kada se razlomak 7 8 zapiše kao decimalan broj, dobija se:",
+      "normalizedPrompt": "3. Kada se razlomak 7 8 zapiše kao decimalan broj, dobija se:",
+      "canonicalAnswer": "B",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "Konačan decimalni broj sa dvije decimale",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "Konačan decimalni broj sa tri decimale",
+          "isCorrect": true
+        },
+        {
+          "key": "C",
+          "text": "Beskonačan i periodičan decimalni broj",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "Beskonačan i neperiodičan decimalni broj",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "algebra-and-arithmetic",
+      "sourceExamKey": "mathematics_2024_june_main",
+      "sourceQuestionNumber": "4",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "4. Koji broj NE PRIPADA skupu rješenje nejednačine 1 5 0 x − > ?",
+      "normalizedPrompt": "4. Koji broj NE PRIPADA skupu rješenje nejednačine 1 5 0 x − > ?",
+      "canonicalAnswer": "D",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "1 −",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "1 3 −",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "0",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "1 3 7",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "functions",
+      "sourceExamKey": "mathematics_2024_june_main",
+      "sourceQuestionNumber": "5",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "MEDIUM",
+      "gradeFoundation": 9,
+      "originalText": "5. Koja od datih formula odgovara grafiku funkcije sa slike?",
+      "normalizedPrompt": "5. Koja od datih formula odgovara grafiku funkcije sa slike?",
+      "canonicalAnswer": "A",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "6 2 y x = − +",
+          "isCorrect": true
+        },
+        {
+          "key": "B",
+          "text": "6 2 y x = −",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "6 2 x y = − +",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "6 2 x y = −",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "geometry",
+      "sourceExamKey": "mathematics_2024_june_main",
+      "sourceQuestionNumber": "6",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "6. Kolika je površina neosjenčenog dijela pravougaonika sa slike? 7 cm 4 cm 3 cm 5 cm",
+      "normalizedPrompt": "6. Kolika je površina neosjenčenog dijela pravougaonika sa slike? 7 cm 4 cm 3 cm 5 cm",
+      "canonicalAnswer": "C",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "12 cm2",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "23 cm2",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "29 cm2",
+          "isCorrect": true
+        },
+        {
+          "key": "D",
+          "text": "35 cm2 8 Zadatke koji slijede rješavajte postupno. Bodovi se dodjeljuju na osnovu tačne postavke, postupka rješavanja i rezultata koji slijedi iz konkretnog rada.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "mathematics",
+      "sourceExamKey": "mathematics_2023_june_d",
+      "sourceQuestionNumber": "1",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "1. Koji od datih brojeva je najveći zajednički djelilac za 42, 126 i 210?",
+      "normalizedPrompt": "1. Koji od datih brojeva je najveći zajednički djelilac za 42, 126 i 210?",
+      "canonicalAnswer": "C",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "2",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "3",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "6",
+          "isCorrect": true
+        },
+        {
+          "key": "D",
+          "text": "9",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "mathematics",
+      "sourceExamKey": "mathematics_2023_june_d",
+      "sourceQuestionNumber": "2",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "2. Koliko puta je broj 77,77 veći od broja 7,7?",
+      "normalizedPrompt": "2. Koliko puta je broj 77,77 veći od broja 7,7?",
+      "canonicalAnswer": "B",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "10,1",
+          "isCorrect": true
+        },
+        {
+          "key": "C",
+          "text": "11",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "70,07",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "mathematics",
+      "sourceExamKey": "mathematics_2023_june_d",
+      "sourceQuestionNumber": "3",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "3. Mario je tokom sezone izdavao suncobrane na plaži. Ispod su podaci za četiri dana o tome koliko je izdato suncobrana, u odnosu na ukupan broj suncobrana. Ponedjeljak: 2 3 izdatih Utorak: 1 2 izdatih Srijeda: 3 4 neizdatih Četvrtak: 2 5 neizdatih U kom danu je izdato najviše suncobrana?",
+      "normalizedPrompt": "3. Mario je tokom sezone izdavao suncobrane na plaži. Ispod su podaci za četiri dana o tome koliko je izdato suncobrana, u odnosu na ukupan broj suncobrana. Ponedjeljak: 2 3 izdatih Utorak: 1 2 izdatih Srijeda: 3 4 neizdatih Četvrtak: 2 5 neizdatih U kom danu je izdato najviše suncobrana?",
+      "canonicalAnswer": "A",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "Ponedjeljak",
+          "isCorrect": true
+        },
+        {
+          "key": "B",
+          "text": "Utorak",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "Srijeda",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "Četvrtak 7",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "mathematics",
+      "sourceExamKey": "mathematics_2023_june_d",
+      "sourceQuestionNumber": "4",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "4. Koji od zapisa je tačan?",
+      "normalizedPrompt": "4. Koji od zapisa je tačan?",
+      "canonicalAnswer": "D",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "( )3 0, 2 0, 06 =",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "( )3 0,3 0, 27 =",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "( )2 1, 2 2, 40 =",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "( )2 2,5 6, 25 =",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "functions",
+      "sourceExamKey": "mathematics_2023_june_d",
+      "sourceQuestionNumber": "5",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "5. Kojem od datih grafika pripada tačka A(2, 5)?",
+      "normalizedPrompt": "5. Kojem od datih grafika pripada tačka A(2, 5)?",
+      "canonicalAnswer": "A",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "y1",
+          "isCorrect": true
+        },
+        {
+          "key": "B",
+          "text": "y2",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "y3",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "y4 8",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "mathematics",
+      "sourceExamKey": "mathematics_2023_june_d",
+      "sourceQuestionNumber": "6",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "6. Koja je duž hipotenuza pravouglog trougla DAC?",
+      "normalizedPrompt": "6. Koja je duž hipotenuza pravouglog trougla DAC?",
+      "canonicalAnswer": "C",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "AD",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "AC",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "CD",
+          "isCorrect": true
+        },
+        {
+          "key": "D",
+          "text": "AM 9 Zadatke koji slijede rješavajte postupno. Bodovi se dodjeljuju na osnovu tačne postavke, postupka rješavanja i rezultata koji slijedi iz korektnog rada.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "mathematics",
+      "sourceExamKey": "mathematics_2022_june_main",
+      "sourceQuestionNumber": "1",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "1. Čemu je jednako 36 25 25 16 − ?",
+      "normalizedPrompt": "1. Čemu je jednako 36 25 25 16 − ?",
+      "canonicalAnswer": "B",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "11 9 −",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "1 20 −",
+          "isCorrect": true
+        },
+        {
+          "key": "C",
+          "text": "1 20",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "11 9",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "mathematics",
+      "sourceExamKey": "mathematics_2022_june_main",
+      "sourceQuestionNumber": "2",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "2. Koji od sljedećih brojeva je najveći?",
+      "normalizedPrompt": "2. Koji od sljedećih brojeva je najveći?",
+      "canonicalAnswer": "D",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "3 7 7 3 − + −",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "3 7 7 3 − − + +",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "3 7 −",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "3 7 − −",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "mathematics",
+      "sourceExamKey": "mathematics_2022_june_main",
+      "sourceQuestionNumber": "3",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "3. Data je formula F = 2x ─ 7,5. Ako se x smanji za 2, za koliko će se smanjiti F?",
+      "normalizedPrompt": "3. Data je formula F = 2x ─ 7,5. Ako se x smanji za 2, za koliko će se smanjiti F?",
+      "canonicalAnswer": "B",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "2",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "4",
+          "isCorrect": true
+        },
+        {
+          "key": "C",
+          "text": "7,5",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "11,5",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "mathematics",
+      "sourceExamKey": "mathematics_2022_june_main",
+      "sourceQuestionNumber": "4",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "4. Za prijavljenih 30 osoba, turistička agencija je ponudila 10% popusta na organizaciju izleta čija je ukupna cijena 400 �. Kolika je cijena za jednu osobu?",
+      "normalizedPrompt": "4. Za prijavljenih 30 osoba, turistička agencija je ponudila 10% popusta na organizaciju izleta čija je ukupna cijena 400 �. Kolika je cijena za jednu osobu?",
+      "canonicalAnswer": "A",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "12 �",
+          "isCorrect": true
+        },
+        {
+          "key": "B",
+          "text": "12,8 �",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "13 �",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "13,3 � 6",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "functions",
+      "sourceExamKey": "mathematics_2022_june_main",
+      "sourceQuestionNumber": "5",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "MEDIUM",
+      "gradeFoundation": 9,
+      "originalText": "5. U kojoj od datih tačaka, grafik funkcije siječe x-osu? x y 0 1 1 –1 –1 –3 –4 –2 2 2 3 4 3 4 –2",
+      "normalizedPrompt": "5. U kojoj od datih tačaka, grafik funkcije siječe x-osu? x y 0 1 1 –1 –1 –3 –4 –2 2 2 3 4 3 4 –2",
+      "canonicalAnswer": "A",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "( ) 2, 0 A −",
+          "isCorrect": true
+        },
+        {
+          "key": "B",
+          "text": "( ) 0, 2 B −",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "( ) 0, 2 C",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "( ) 2, 2 D −",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "mathematics",
+      "sourceExamKey": "mathematics_2022_june_main",
+      "sourceQuestionNumber": "6",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "6. Kolika je mjera ugla x sa skice? A E 40˚ B x C D",
+      "normalizedPrompt": "6. Kolika je mjera ugla x sa skice? A E 40˚ B x C D",
+      "canonicalAnswer": "C",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "220°",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "210°",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "200°",
+          "isCorrect": true
+        },
+        {
+          "key": "D",
+          "text": "190° 7 Zadatke koji slijede rješavajte postupno. Bodovi se dodjeljuju na osnovu tačne postavke, postupka rješavanja i rezultata koji slijedi iz korektnog rada.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "algebra-and-arithmetic",
+      "sourceExamKey": "mathematics_2022_april_a",
+      "sourceQuestionNumber": "1",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "1. Koji od datih izraza ima najveću vrijednost?",
+      "normalizedPrompt": "1. Koji od datih izraza ima najveću vrijednost?",
+      "canonicalAnswer": "B",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "1 8 8 6 ⋅ + ⋅",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "1 8 8 6 + ⋅ +",
+          "isCorrect": true
+        },
+        {
+          "key": "C",
+          "text": "1 8 8 6 ⋅ + +",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "1 8 8 6 + + ⋅",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "mathematics",
+      "sourceExamKey": "mathematics_2022_april_a",
+      "sourceQuestionNumber": "2",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "2. Kolika je dužina duži AB sa slike? x y 1 0 1 A B 2 3 4 5",
+      "normalizedPrompt": "2. Kolika je dužina duži AB sa slike? x y 1 0 1 A B 2 3 4 5",
+      "canonicalAnswer": "C",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "5,2",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "4,8",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "4,4",
+          "isCorrect": true
+        },
+        {
+          "key": "D",
+          "text": "4,2",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "mathematics",
+      "sourceExamKey": "mathematics_2022_april_a",
+      "sourceQuestionNumber": "3",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "3. Na Zemlji trenutno živi oko 7,5 milijardi ljudi. Približno tri petine svjetske populacije živi u Aziji. Koliko je to stanovnika?",
+      "normalizedPrompt": "3. Na Zemlji trenutno živi oko 7,5 milijardi ljudi. Približno tri petine svjetske populacije živi u Aziji. Koliko je to stanovnika?",
+      "canonicalAnswer": "D",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "3 milijarde",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "3,5 milijardi",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "4 milijarde",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "4,5 milijardi 6",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "mathematics",
+      "sourceExamKey": "mathematics_2022_april_a",
+      "sourceQuestionNumber": "5",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "5. U kom redu je tačno zapisana sljedeća rečenica? Koji broj treba oduzeti od zbira brojeva –7 i –5 da dobijena vrijednost bude jednaka –2?",
+      "normalizedPrompt": "5. U kom redu je tačno zapisana sljedeća rečenica? Koji broj treba oduzeti od zbira brojeva –7 i –5 da dobijena vrijednost bude jednaka –2?",
+      "canonicalAnswer": "B",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "( ) 7 5 2 x − + − =−",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "( ) 7 5 2 x − − − =−",
+          "isCorrect": true
+        },
+        {
+          "key": "C",
+          "text": "( ) 7 5 2 x − − − =−",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "( ) 7 5 2 x − − + =− 7 hrčak 15% mačka 30% riba 5% pas 50% hrčak 20% riba 10% pas 40% mačka 30% hrčak 20% riba 5% pas 40% mačka 35% hrčak 15% riba 10% pas 45% mačka 30%",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "geometry",
+      "sourceExamKey": "mathematics_2022_april_a",
+      "sourceQuestionNumber": "6",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "6. U parku oblika pravougaonika napravljene su dvije iste polukružne staze kao na slici. Kolika je ukupna dužina staze u parku? 40 m",
+      "normalizedPrompt": "6. U parku oblika pravougaonika napravljene su dvije iste polukružne staze kao na slici. Kolika je ukupna dužina staze u parku? 40 m",
+      "canonicalAnswer": "A",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "40 m π",
+          "isCorrect": true
+        },
+        {
+          "key": "B",
+          "text": "80 m π",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "400 m π",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "800 m π Zadatke koji slijede rješavajte postupno. Bodovi se dodjeljuju na osnovu tačne postavke, postupka rješavanja i rezultata koji slijedi iz korektnog rada.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "mathematics",
+      "sourceExamKey": "mathematics_2021_june_b",
+      "sourceQuestionNumber": "1",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "1. Torta je izrezana na četvrtine, a zatim je svaka četvtina podijeljena na trećine. Koliko sada ima parčadi torte?",
+      "normalizedPrompt": "1. Torta je izrezana na četvrtine, a zatim je svaka četvtina podijeljena na trećine. Koliko sada ima parčadi torte?",
+      "canonicalAnswer": "D",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "3",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "4",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "7",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "12",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "algebra-and-arithmetic",
+      "sourceExamKey": "mathematics_2021_june_b",
+      "sourceQuestionNumber": "2",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "2. Koji od datih brojeva može da se upiše u □ tako da se dobije razlomak za koji važi 3< □–6 <4?",
+      "normalizedPrompt": "2. Koji od datih brojeva može da se upiše u □ tako da se dobije razlomak za koji važi 3< □–6 <4?",
+      "canonicalAnswer": "C",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "15",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "17",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "21",
+          "isCorrect": true
+        },
+        {
+          "key": "D",
+          "text": "25",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "algebra-and-arithmetic",
+      "sourceExamKey": "mathematics_2021_june_b",
+      "sourceQuestionNumber": "3",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "3. Koja od datih nejednačina je ekvivalentna sa x > 5?",
+      "normalizedPrompt": "3. Koja od datih nejednačina je ekvivalentna sa x > 5?",
+      "canonicalAnswer": "A",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "4 1 x − > −",
+          "isCorrect": true
+        },
+        {
+          "key": "B",
+          "text": "3 7 8 x − <",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "1 5 x < −",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "2 10 x − > 6",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "geometry",
+      "sourceExamKey": "mathematics_2021_june_b",
+      "sourceQuestionNumber": "4",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "MEDIUM",
+      "gradeFoundation": 9,
+      "originalText": "4. Koje od datih tvrđenja je POGREŠNO za linearnu funkciju prikazanu grafikom ispod? x y 0 1 1 –1 –1 –3 –3 –4 –2 2 2 3 4 3 4 –2 5 6",
+      "normalizedPrompt": "4. Koje od datih tvrđenja je POGREŠNO za linearnu funkciju prikazanu grafikom ispod? x y 0 1 1 –1 –1 –3 –3 –4 –2 2 2 3 4 3 4 –2 5 6",
+      "canonicalAnswer": "D",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "Funkcija je rastuća",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "Grafik prolazi kroz tačku (2,6)",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "Grafik sa pozitivnim pravcem x-ose gradi oštar ugao",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "Nula funkcije je x=3",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "mathematics",
+      "sourceExamKey": "mathematics_2021_june_b",
+      "sourceQuestionNumber": "5",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "5. Danilo je pet dana upisivao u tabelu koliko uzima novca od svoje ušteđevine, ili koliko vraća nazad. Uzimanje novca je označavao sa – (minus), a vraćanje novca sa + (plus). Za četvrtak je zaboravio da popuni tabelu. DAN IZNOS (u eurima) Ponedjeljak + 9 Utorak – 7 Srijeda – 12 Četvrtak ? Petak + 5 Ukupno – 1 Ako je na kraju petog dana imao 1 euro ušteđevine manje, šta od datog može da se unese za četvrtak?",
+      "normalizedPrompt": "5. Danilo je pet dana upisivao u tabelu koliko uzima novca od svoje ušteđevine, ili koliko vraća nazad. Uzimanje novca je označavao sa – (minus), a vraćanje novca sa + (plus). Za četvrtak je zaboravio da popuni tabelu. DAN IZNOS (u eurima) Ponedjeljak + 9 Utorak – 7 Srijeda – 12 Četvrtak ? Petak + 5 Ukupno – 1 Ako je na kraju petog dana imao 1 euro ušteđevine manje, šta od datog može da se unese za četvrtak?",
+      "canonicalAnswer": "D",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "– 4",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "– 3",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "+ 3",
+          "isCorrect": false
+        },
+        {
+          "key": "D",
+          "text": "+ 4 7",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "mathematics",
+      "sourceExamKey": "mathematics_2021_june_b",
+      "sourceQuestionNumber": "6",
+      "taskType": "MULTIPLE_CHOICE",
+      "answerFormat": "SINGLE_OPTION",
+      "cognitiveLevel": "APPLY",
+      "difficulty": "EASY",
+      "gradeFoundation": 9,
+      "originalText": "6. Koliko cm2 je površina osjenčenog dijela na datoj skici? Napomena: Skica nije u srazmjeri. 3 cm 2 cm",
+      "normalizedPrompt": "6. Koliko cm2 je površina osjenčenog dijela na datoj skici? Napomena: Skica nije u srazmjeri. 3 cm 2 cm",
+      "canonicalAnswer": "C",
+      "points": 1,
+      "options": [
+        {
+          "key": "A",
+          "text": "π",
+          "isCorrect": false
+        },
+        {
+          "key": "B",
+          "text": "2π",
+          "isCorrect": false
+        },
+        {
+          "key": "C",
+          "text": "5π",
+          "isCorrect": true
+        },
+        {
+          "key": "D",
+          "text": "7π Zadatke koji slijede rješavajte postupno. Bodovi se dodjeljuju na osnovu tačne postavke, postupka rješavanja i rezultata koji slijedi iz korektnog rada.",
+          "isCorrect": false
+        }
+      ]
+    }
+  ],
+  "explanations": []
+}

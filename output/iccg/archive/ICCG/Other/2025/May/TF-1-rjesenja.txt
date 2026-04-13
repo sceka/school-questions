@@ -1,0 +1,204 @@
+FIZIKA
+EKSTERNA PROVJERA ZNANJA NA KRAJU III CIKLUSA OSNOVNE ŠKOLE
+MAJ, 2025.GOD.
+UPUTSTVO ZA BODOVANJE
+Napomene:
+ Pridržavajte se predloženog uputstva za bodovanje kako bi svi učenici
+bili na isti način ocijenjeni.
+ Ne ispravljajte i ne dopunjujte zadatke već bodujte samo ono što je
+napisano.
+ Zadatke otvorenog tipa učenici bi trebalo da rješavaju postupno, kao i da
+pravilno zapisuju jedinice mjere. Učenici mogu tokom rada brojne
+vrijednosti zaokružiti na dvije decimale pa to morate uzeti u obzir prilikom
+ocjenjivanja.
+ Prilikom rješavanja zadataka, za vrijednost ubrzanje slobodnog pada pri
+površini Zemlje umjesto	2
+m
+g s učenici često koriste	2
+m
+g 10 s , pa time
+prave grešku u izračunavanju brojne vrijednosti. Ukoliko je postupak
+rješavanja tačan može se i brojna vrijednost dobijena na ovaj način način
+uzeti kao tačna.
+ Prilikom rješavanja zadataka otvorenog tipa, kada učenici treba da daju
+kratak odgovor, greške u pravopisu i gramatici treba zanemariti, osim
+ako su takve da utiču na tačno rješenje.
+ Ukoliko je učenik napisao tačno rješenje zadatka otvorenog tipa a ono
+ne slijedi iz tačnog postupka, rješenje se ne priznaje.
+ Ukoliko je učenik radio zadatak na neki drugi ispravan način koji nije
+predviđen datom shemom vrednujte ga sa maksimalnim brojem bodova.
+ Ukoliko je učenik rješevao zadatak otvorenog tipa na više mjesta i
+načina a nije nedvosmisleno označio koje rješenje ocjenjivač treba da
+boduje, tada bodujte prvo rješenje tj. prvi način.
+Učenikov rad mora biti napisan hemijskom olovkom. Samo skice i grafici mogu
+biti nacrtani grafitnom olovkom.
+Zadatak vrednujte sa nula bodova ako je:
+- netačan ili nije rađen
+- zaokruženo više ponuđenih odgovora
+- nečitko i nejasno napisan
+- rješenje napisano grafitnom olovkom.
+Maksimalan broj bodova u ovom testu je 30.
+Netačno riješen zadatak ne donosi negativne bodove.
+
+-- 1 of 5 --
+
+Rješenja sa uputstvom za bodovanje
+1.
+C.25 N
+Tačan odgovor 2 boda_____________________________________________________
+2.
+A.1, 76 kJ
+Tačan odgovor 2 boda_____________________________________________________
+3.
+B. 𝑅𝑐 > 𝑅𝑎 > 𝑅𝑑 > 𝑅𝑏
+Tačan odgovor 2 boda_____________________________________________________
+4.
+Tvrdnja Tačna Netačna
+g
+X
+X
+m
+X
+Pa
+X
+A
+X
+Za 4 tačna odgovora 1 bod
+Za 5 tačnih odgovora 2 boda________________________________________________
+5.
+Tvrdnja Tačna Netačna
+Optički centar sočiva se nalazi na optičkoj osi. X
+Kod rasipnog sočiva lik je uvijek realan. X
+Kod sabirnog sočiva predmet je imaginaran. X
+Dioptrija je jedinica za optičku jačinu sočiva. X
+Kratkovidi ljudi slabije vide na blizinu. X
+Tri tačna odgovora 1 bod
+Četiri tačna odgovora 2 boda
+Pet tačnih odgovora 3 boda_______________________________________________
+
+-- 2 of 5 --
+
+6.
+3 2 1
+Tačno ređanje 1 bod______________________________________________________
+7.
+1. Istovremena 1 bod
+2. Uzajamna (obostrana) 1 bod
+Ukupno 2 boda__________________________________________________________
+8.
+A B
+Fg>Fp Tijelo tone
+Fg=Fp Tijelo lebdi
+Fg<Fp Tijelo pliva
+Za svaki tačan odgovor po 1 bod
+Ukupno 3 boda___________________________________________________________
+9.
+Amplituda datog talasa je 5 cm, talasna dužina je 10 cm.
+Za svaki tačan odgovor po 1 bod.
+Napomena: U odgovoru mora biti navedena jedinica mjere.
+Ukupno 2 boda______________________________________________________________
+10.
+Napomena: Priznaje se i ako učenik napiše N i S na odgovarajuća mjesta.
+Ukupno 1 bod___________________________________________________________
+
+-- 3 of 5 --
+
+11. Tačan odgovor: β¯ raspad.
+Ukupno 1 bod___________________________________________________________
+12.
+m
+V
+m V.........1bod
+
+  
+3
+3
+3
+3
+V a b c
+V 0, 2m 2m 2, 5m
+V 1m
+kg
+m 7000 1m
+m
+m 7000kg 7 10 kg 7t........1bod
+  
+  
+
+ 
+   
+Ili,
+3
+3
+3
+m=ρ a b c
+kg
+m=7 10 0,2m 2m 2,5m
+m
+m=7 10 kg=7000kg=7t........1bod
+  
+   
+
+Ukupno 2 boda___________________________________________________________
+13. a) ravnomjerno ubrzano kretanje bez početne brzine......1 bod
+b)
+0
+2
+v 0
+v a t
+m
+v 2 10s
+s
+m
+v 20 ........1bod
+s
+
+ 
+ 
+
+c)
+2
+2
+2
+a t
+s 2
+m
+2 (10s)
+ss 2
+200m
+s 2
+s 100m........1bod
+
+
+
+
+
+
+Ukupno 3 boda__________________________________________________________
+
+-- 4 of 5 --
+
+14.
+Potencijali tačaka A i B su	A 30 V	 	 ;	B 30 V	 
+AB A B	U 0........1bod	    
+Napon između tačaka A i C je:
+AC A C	U 30 V 10 V 20 V........1bod	      
+Ukupno 2 boda___________________________________________________________
+15.
+p k
+p
+p
+T 8 K
+T t 8 C
+T T T 302 K 8 K 294 K........1bod
+T
+t ( 273) C =21 C........1bod
+K
+ 
+   
+     
+ 
+Ukupno 2 boda__________________________________________________________
+
+-- 5 of 5 --
+

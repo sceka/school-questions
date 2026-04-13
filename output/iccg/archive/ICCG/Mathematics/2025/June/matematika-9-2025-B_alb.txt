@@ -1,0 +1,341 @@
+MATEMATIKË
+UDHËZIM
+KOHA PËR ZGJIDHJEN E TESTIT: 70 MINUTA.
+Mjetet e punës: lapsi grafit dhe goma, stilolapsi, veglat gjeometrike.
+Nuk lejohet përdorimi i llogaritësit elektronik (digitronit) dhe korrektorit.
+Lexoni me kujdes udhëzimin.
+Mos e hapni testin dhe mos filloni me zgjidhjen e detyrave pa ju dhënë leje
+mësimdhënësi. Testi përmban 15 detyra.
+Gjatë punës mund të shfrytëzoni formulat që janë dhënë në faqen 4 dhe 5.
+Lexoni me kujdes detyrat dhe mendohuni para se t’i zgjidhni ato. Nëse detyra ju
+duket tepër e vështirë, mos humbni shumë kohë në të, por tentoni ta zgjidhni
+detyrën tjetër në vazhdim. Në detyrat e pazgjedhura kthehuni më vonë.
+Testi duhet të plotësohet me stilolaps, kurse lapsin e thjeshtë mund ta
+përdorni gjatë vizatimit të grafikëve dhe figurave gjeometrike.
+Nëse gaboni, vizojeni atë dhe punojeni përsëri. Nëse detyrën e keni punuar në më
+shumë mënyra, shënojeni të qartë versionin që duhet vlerësuar.
+Kur t’i kryeni zgjidhjet e detyrave, kontrolloni edhe një herë përgjigjet tuaja.
+Detyra do të vlerësohet me 0 pikë nëse:
+ 	nuk është zgjedhë ose është zgjedhë në mënyrë të pasaktë
+ 	janë rrethuar më shumë përgjigje të ofruara
+ 	është e palexueshme dhe nuk është e qartë
+Ju dëshirojmë sukses të plotë!
+QERSHOR, VITIT MËSIMOR 2024-2025
+
+-- 1 of 20 --
+
+
+
+-- 2 of 20 --
+
+F A Q J A 	E 	Z B R A Z Ë T
+
+-- 3 of 20 --
+
+4
+▪ 	Katrori i shumës: 2	2	2 2	)	( 	b	b	a	a	b	a 	+	+	=	+
+▪ 	Katrori i ndryshimit: 2	2	2 2	)	( 	b	b	a	a	b	a 	+	−	=	−
+▪ 	Ndryshimi i katrorëve: 	)	(	)	(2	2 b	a	b	a	b	a 	−	+	=	−
+▪ 	Shumëzimi i fuqive me baza të njëjta: n	m	n	m a	a	a +
+=	⋅
+▪ 	Pjesëtimi i fuqive me baza të njëjta: n	m	n	m a	a	a −
+=	:
+▪ 	Rrënja e prodhimit: 	b	a	b	a 	⋅	=
+▪ 	Rrënja e herësit: 	b	a	b	a 	:	: 	=
+▪ 	Teorema e Pitagorës: 2	2	2 b	a	c 	+	=
+(c – gjatësia e hipotenuzës, a i b – gjatësia e katetave)
+▪ 	Sipërfaqja e trekëndëshit: S 2	2	2
+c	b	a 	h	c	h	b	h	a
+P 	=	=	=
+(a, b dhe c – gjatësia e brinjëve, 	b	a h	h , 	dhe 	c	h – gjatësitë e lartësive përkatëse)
+▪ 	Sipërfaqja dhe lartësia e trekëndëshit barabrinjës 2 3
+4
+= a
+S 	, 2
+3	a
+h =
+(a – gjatësia e brinjës)
+▪ 	Sipërfaqja e paralelogramit: S 	b	a 	h	b	h	a	P 	⋅	=	⋅	=
+(a dhe b – gjatësitë e brinjëve, 	a	h 	dhe 	b	h – gjatësitë e lartësive)
+▪ 	Sipërfaqja e rombit: S 2
+2	1 d	d
+P ⋅
+=
+(d1 dhe d2 – gjatësitë e diagonaleve)
+▪ 	Sipërfaqja e trapezit: S 	h
+b	a
+P 	⋅
++
+= 2
+(a dhe b – gjatësitë e bazave, h – gjatësia e lartësisë)
+▪ 	Perimetri i rrethit: P = 2r�, Sipërfaqja e rrethit: S = r2�
+(r – gjatësia e rrezes)
+FORMULAT
+
+-- 4 of 20 --
+
+5
+▪ 	Sipërfaqja e kubit: S 2
+6a	P =
+(a – gjatësia e brinjës)
+▪ 	Vëllimi i kubit: 3
+a	V =
+(a – gjatësia e brinjës)
+▪ 	Sipërfaqja e kuadrit (kuboidit): S 	)	(	2 	c	b	c	a	b	a	P 	+	+	=
+(a, b dhe c – gjatësitë e brinjëve)
+▪ 	Vëllimi i kuadrit (kuboidit): 	c	b	a	V =
+(a, b dhe c – gjatësitë e brinjëve)
+Shenjat: B – sipërfaqja e bazës, M – sipërfaqja e mbështjellësit dhe H – gjatësia e
+lartësisë
+▪ 	Sipërfaqja e prizmit: S 	M	B	P 	+	= 2
+▪ 	Vëllimi prizmit: 	H	B	V 	⋅	=
+▪ 	Sipërfaqja piramidës: S 	M	B	P 	+	=
+▪ 	Vëllimi piramidës : 	H	B	V 	⋅	= 3
+1
+▪ 	Sipërfaqja cilindrit: S = 2B + M = 2r�(r+H)
+(r – gjatësia e rrezes së bazës)
+▪ 	Vëllimi cilindrit: V = B · H = r2�H
+(r – gjatësia e rrezes së bazës)
+▪ 	Sipërfaqja konit: S = B + M = r�(r+s)
+(r – gjatësia e rrezes së bazës dhe s – gjatësia e përftueses-gjeneratrisës)
+▪ 	Vëllimi konit: V = 3
+1 B · H = 3
+1 r 2�H
+(r – gjatësia e rrezes së bazës)
+FORMULAT
+
+-- 5 of 20 --
+
+6
+Në detyrat në vijim rrethoni shkronjën para përgjigjes së saktë.
+1. 	Cili nga numrat e dhënë i përket intervalit 3 	1
+,
+4 	3
+ 	
+− 	−	 	
+ 	 ?
+A. 1
+4
+−
+B. 1
+2
+−
+C. 4
+5
+−
+D. 5
+6
+− 
+1 pikë
+2. 	Cili operacion duhet të kryhet i fundit ashtu që vlera e shprehjes
+( 	)	2 	132 	93 	507 : ( 13)	⋅ 	− 	+ 	− 	të llogaritet saktë?
+A. 	mbledhja
+B. 	zbritja
+C. 	shumëzimi
+D. 	pjesëtimi
+1 pikë
+3. 	Joni ka paguar sandviçin 8 € dhe lëngun 1 €. Mirani për të njëjtin çmim bleu sallatën
+dhe akulloren. Sallata është dy herë më e shtrenjtë se akullorja.
+Sa euro kushtoi sallata e Miranit?
+A. 	3
+B. 	4
+C. 	5
+D. 	6
+1 pikë
+
+-- 6 of 20 --
+
+7
+4. 	Në kopshtin zoologjik jetojnë 1 000 kafshë dhe mund të ndahen në katër grupe.
+Përfaqësimi në përqindje për secilën prej katër grupeve, është dhënë me diagram rrethor.
+40%
+15%
+17%
+28%
+zvarranikët
+peshqit
+zogjtë
+gjitarët
+GRUPET E KAFSHËVE NË KOPSHTIN ZOOLOGJIK
+Me cilën tabelë janë paraqitur saktë të dhënat nga diagrami rrethor?
+A.
+Grupi i kafshëve 	zvarranikët 	peshqit 	zogjtë 	gjitarët
+Numri i kafshëve 	150 	170 	280 	400
+B.
+Grupi i kafshëve 	zvarranikët 	peshqit 	zogjtë 	gjitarët
+Numri i kafshëve 	400 	280 	170 	150
+C.
+Grupi i kafshëve 	zvarranikët 	peshqit 	zogjtë 	gjitarët
+Numri i kafshëve 	150 	400 	170 	280
+D.
+Grupi i kafshëve 	zvarranikët 	peshqit 	zogjtë 	gjitarët
+Numri i kafshëve 	400 	150 	280 	170
+1 pikë
+
+-- 7 of 20 --
+
+8
+5. 	Për cilin funksion janë të sakta të dhënat nga tabela?
+x 	1 	2 	3
+( 	)	f 	x 	1 	5 	9
+A. 	( 	) 	3 	1	f 	x 	x	= 	−
+B. 	( 	) 	9 	3	f 	x 	x	= 	−
+C. 	( 	) 	4 	3	f 	x 	x	= 	−
+D. 	( 	) 	7 	2	f 	x 	x	= 	−
+1 pikë
+6. 	Në skicën e mëposhtme është dhënë trekëndëshi 	ABC	∆ 	me këndet e brendshme α = 55°,
+β = 75° dhe γ = 50°.
+Në cilin raport janë brinjët e trekëndëshit të dhënë
+A. 	a 	b 	c	< 	<
+B. 	b 	c 	a	< 	<
+C. 	b 	a 	c	< 	<
+D. 	c 	a 	b	< 	<
+1 pikë
+
+-- 8 of 20 --
+
+9
+Detyrat në vijim të zgjidhen me ecuri. Pikët grumbullohen në bazë të
+formulimit të saktë, ecurisë së zgjidhjes dhe rezultatit, që rrjedh nga
+puna korrekte.
+7. 	Llogaritni:
+Vërejtje: do të pranohen vetëm zgjidhjet që rrjedhin nga puna me ecuri.
+a) 9
+4 	1 16
+⋅ 	+ 	=
+1 pikë
+b) Më poshtë janë çmimet e tre artikujve në shitore.
+0,9 € 	0,58 € 	1,4 €
+Jetoni ka blerë dy bukë, një jogurt dhe banane. Sa është fatura e tij?
+Zgjidhje:
+2 pikë
+
+-- 9 of 20 --
+
+10
+8. 	Nga stacioni i autobusëve në Budva nisen autobusët për Tivar çdo 20 minutë. Autobusi
+për Igallo niset çdo 16 minutë. Autobusi për Tivar dhe autobusi për Igallo nisen nga
+stacioni i autobusëve çdo mëngjes në orën 6. Në sa ora, më së pari, sërish do të nisen
+njëkohësisht autobusët për këto dy qytete?
+Zgjidhje:
+2 pikë
+
+-- 10 of 20 --
+
+11
+9. 	a) Zbritni polinomet ( 	) 	( 	)2 	2
+3 	4 	7 	5	x 	x 	x 	x	− 	+ 	− 	− 	+ 	− 	.
+Zgjidhje:
+1 pikë
+b) Llogaritni katrorin e binomit ( 	)2
+3 	4	a − 	.
+Zgjidhje:
+1 pikë
+
+-- 11 of 20 --
+
+12
+10. 	Zgjidhni:
+a) 	5 	7
+4
+x − 	=
+Zgjidhje:
+1 pikë
+b) 8 	5 	12	x 	x	+ 	≤
+Zgjidhje:
+2 pikë
+
+-- 12 of 20 --
+
+13
+11. 	Qëllimi i Jehonës është të kursejë 1 200 euro. Ka vendosur që çdo muaj të kursejë nga
+30 % nga paga e saj që është 690 euro. Llogaritni për sa muaj do të arrijë Jehona tek
+qëllimi.
+Zgjidhje:
+2 pikë
+
+-- 13 of 20 --
+
+14
+12. 	Me diagram janë paraqitur temperaturat në dy qytete, të matura në orën 14, gjatë pesë
+ditëve të njëpasnjëshme në janar të vitit 2025.
+Në bazë të diagrameve të dhëna përgjigjuni në pyetje.
+-3
+0
+-1
+-4
+-2
+-7
+-5
+-8
+-9
+-6
+1
+3
+2
+E HËNË 	E MARTË 	E MËRKURË 	E ENJTE 	E PREMTE
+-3
+0
+-1
+-4
+-2
+-5
+-6
+1
+3
+4
+2
+TEMPERATURA (°C) NË ZHABJAK
+NË JANAR TË VITIT 2025
+TEMPERATURA (°C) NË CETINË
+NË JANAR TË VITIT 2025
+a) Në cilin qytet dhe cilën ditë është matur temperatura më e ultë ?
+Përgjigje: ____________________________________________
+1 pikë
+b) Sa është dallimi në mes të temperaturës më të madhe dhe më të vogël në Cetinë në
+periudhën e vëzhguar?
+Përgjigje: ____________________________________________
+1 pikë
+
+-- 14 of 20 --
+
+15
+13. 	Duke shfrytëzuar të dhënat nga figura, përcaktoni gjatësinë e lartësisë CC1 të
+trekëndëshit të dhënë, nëse është dhënë brinja AB = 10 cm?
+Zgjidhje:
+2 pikë
+
+-- 15 of 20 --
+
+16
+14. 	Rruga e përditshme e Davidit nga shtëpia te shkolla është dhënë me hartë.
+Llogaritni gjatësinë e rrugës që Davidi kalon nga shtëpia te shkolla?
+Zgjidhje:
+2 pikë
+SHKOLLA
+SHTËPIA
+
+-- 16 of 20 --
+
+17
+15. 	Prizmi i drejtë dhe i rregullt gjashtëfaqësh, i ndërtuar nga druri, me brinjë të bazës 2 cm
+dhe lartësi 8 cm, është prerë në dy gjysma identike, siç është paraqitur me vija të
+ndërprera në figurën më poshtë. Llogaritni ndryshimin në mes të syprinës së prizmit
+fillestar dhe syprinës së njërës prej prizmave të fituar.
+Zgjidhje:
+3 pikë
+
+-- 17 of 20 --
+
+18
+
+-- 18 of 20 --
+
+
+
+-- 19 of 20 --
+
+
+
+-- 20 of 20 --
+

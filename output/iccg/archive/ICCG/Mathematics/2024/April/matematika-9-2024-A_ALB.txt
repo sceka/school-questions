@@ -1,0 +1,314 @@
+PRILL, VITIT MËSIMOR 2023-2024
+UDHËZIM
+KOHA PËR ZGJIDHJEN E TESTIT: 70 MINUTA
+Mjetet e punës: lapsi grafit dhe goma, lapsi kimik, veglat gjeometrike.
+Nuk lejohet përdorimi i llogaritësit elektronik (digitronit) dhe korrektorit.
+Me kujdes lexoni udhëzimin.
+Mos e hapni testin dhe mos filloni me zgjidhjen e detyrave pa ju dhënë leje mësimdhënësi
+kujdestar. Testi përmban 15 detyra. Gjatë punës mund të shfrytëzoni formulat që janë dhënë
+në faqen 4 dhe 5. Lexoni me kujdes detyrat dhe mendoni para se t’i zgjedhni atë. Nëse detyra
+ju duket tepër e vështirë, mos humbni shumë kohë në të, por tentoni ta zgjidhni detyrën tjetër
+vijuese. Në detyrat e pazgjedhura kthehuni më vonë.
+Testi duhet të plotësohet me lapsin kimik, kurse lapsin e thjeshtë mund ta përdorni gjatë
+vizatimit dhe gjatë punës. Nëse gaboni, vizojeni atë dhe punojeni përsëri. Nëse detyrën e keni
+punuar në më shumë mënyra, shënojeni të qartë versionin që duhet vlerësuar.
+Kur t’i kryeni zgjidhjet, vërtetoni përgjigjet tuaja.
+Detyra do të vlerësohet me 0 pikë nëse:
+►është e pasaktë
+►janë rrethuar më shumë përgjigje të ofruara
+►është e palexueshme dhe nuk është e qartë
+►zgjidhja është shkruar me laps të thjeshtë
+Ju dëshirojmë sukses të plotë!
+MATEMATIKË
+
+-- 1 of 20 --
+
+
+
+-- 2 of 20 --
+
+F A Q J A 	E 	Z B R A Z Ë T
+
+-- 3 of 20 --
+
+4
+▪ 	Katrori i shumës: 2	2	2 2	)	( 	b	b	a	a	b	a 	+	+	=	+
+▪ 	Katrori i ndryshimit: 2	2	2 2	)	( 	b	b	a	a	b	a 	+	−	=	−
+▪ 	Ndryshimi i katrorëve: 	)	(	)	(2	2 b	a	b	a	b	a 	−	+	=	−
+▪ 	Shumëzimi i fuqive me baza të njëjta: n	m	n	m a	a	a +
+=	⋅
+▪ 	Pjesëtimi i fuqive me baza të njëjta: n	m	n	m a	a	a −
+=	:
+▪ 	Rrënja e prodhimit: 	b	a	b	a 	⋅	=
+▪ 	Rrënja e herësit: 	b	a	b	a 	:	: 	=
+▪ 	Teorema e Pitagorës: 2	2	2 b	a	c 	+	=
+(c – gjatësia e hipotenuzës, a i b – gjatësia e katetave)
+▪ 	Sipërfaqja e trekëndëshit: S 2	2	2
+c	b	a 	h	c	h	b	h	a
+P 	=	=	=
+(a, b dhe c – gjatësia e brinjëve, 	b	a h	h , 	dhe 	c	h – gjatësitë e lartësive përkatëse)
+▪ 	Sipërfaqja dhe lartësia e trekëndëshit barabrinjës 2 3
+4
+= a
+S 	, 2
+3	a
+h =
+(a – gjatësia e brinjës)
+▪ 	Sipërfaqja e paralelogramit: S 	b	a 	h	b	h	a	P 	⋅	=	⋅	=
+(a dhe b – gjatësitë e brinjëve, 	a	h 	dhe 	b	h – gjatësitë e lartësive)
+▪ 	Sipërfaqja e rombit: S 2
+2	1 d	d
+P ⋅
+=
+(d1 dhe d2 – gjatësitë e diagonaleve)
+▪ 	Sipërfaqja e trapezit: S 	h
+b	a
+P 	⋅
++
+= 2
+(a dhe b – gjatësitë e bazave, h – gjatësia e lartësisë)
+▪ 	Perimetri i rrethit: P = 2r�, Sipërfaqja e rrethit: S = r2�
+(r – gjatësia e rrezes)
+FORMULAT
+
+-- 4 of 20 --
+
+5
+▪ 	Sipërfaqja e kubit: S 2
+6a	P =
+(a – gjatësia e brinjës)
+▪ 	Vëllimi i kubit: 3
+a	V =
+(a – gjatësia e brinjës)
+▪ 	Sipërfaqja e kuadrit (kuboidit): S 	)	(	2 	c	b	c	a	b	a	P 	+	+	=
+(a, b dhe c – gjatësitë e brinjëve)
+▪ 	Vëllimi i kuadrit (kuboidit): 	c	b	a	V =
+(a, b dhe c – gjatësitë e brinjëve)
+Shenjat: B – sipërfaqja e bazës, M – sipërfaqja e mbështjellësit dhe H – gjatësia e
+lartësisë
+▪ 	Sipërfaqja e prizmit: S 	M	B	P 	+	= 2
+▪ 	Vëllimi prizmit: 	H	B	V 	⋅	=
+▪ 	Sipërfaqja piramidës: S 	M	B	P 	+	=
+▪ 	Vëllimi piramidës : 	H	B	V 	⋅	= 3
+1
+▪ 	Sipërfaqja cilindrit: S = 2B + M = 2r�(r+H)
+(r – gjatësia e rrezes së bazës)
+▪ 	Vëllimi cilindrit: V = B · H = r2�H
+(r – gjatësia e rrezes së bazës)
+▪ 	Sipërfaqja konit: S = B + M = r�(r+s)
+(r – gjatësia e rrezes së bazës dhe s – gjatësia e përftueses-gjeneratrisës)
+▪ 	Vëllimi konit: V = 3
+1 B · H = 3
+1 r 2�H
+(r – gjatësia e rrezes së bazës)
+FORMULAT
+
+-- 5 of 20 --
+
+6
+Në detyrat në vijim rrethoni shkronjën para përgjigjes së saktë.
+1. 	Me çka është e barabartë 6
+3
+4, 7 10
+10
+⋅ ?
+A. 	0,047
+B. 	0,47
+C. 	470
+D. 	4700
+1 pikë
+2. 	Cili nga numrat e dhënë është i pjesëtueshëm me numrin 9?
+A. 	5919
+B. 	8754
+C. 	12345
+D. 	98991
+1 pikë
+3. 	Janë përgatitur 3
+3 4 kg të një torte. Torta duhet të ndahet në katër pjesë të barabarta
+dhe të vendoset në kuti. Sa kilogramë tortë do të ketë në një kuti?
+A. 9
+16
+B. 15
+16
+C. 16
+15
+D. 16
+9
+1 pikë
+
+-- 6 of 20 --
+
+7
+4. 	Dini ka menduar një numër dhe e ka zmadhuar 2,5 herë. Pastaj nga prodhimi i fituar
+ka zbritur 9,8 dhe ka fituar numrin 7,7.
+Përmes cilit ekuacion mund të llogaritet numri i menduar?
+A. 	( 	)	2,5 	9,8 	7, 7	x + 	− 	=
+B. 	9,8 	2,5 	7, 7	x	− 	⋅ 	=
+C. 	2,5 	9,8 	7, 7	x ⋅ 	− 	=
+D. 	( 	)	9,8 	2,5 	7, 7	x	− 	+ 	=
+1 pikë
+5. 	Nëse çifti i renditur ( 	)	0 	0	,	x 	y 	është zgjidhje e sistemit të ekuacioneve 5
+2 	1
+x 	y
+x 	y
++ 	=	
+ − 	=	 ,
+cilën vlerë ka 0	x ?
+A. 	–2
+B. 	–1
+C. 	2
+D. 	3
+1 pikë
+6. 	Cili nga katërkëndëshat e dhënë është katërkëndësh i rregullt?
+A. 	Katrori
+B. 	Drejtkëndëshi
+C. 	Rombi
+D. 	Trapezi
+1 pikë
+
+-- 7 of 20 --
+
+8
+Detyrat në vijim të zgjidhen me ecuri. Pikët grumbullohen në bazë të
+formulimit të saktë, ecurisë së zgjidhjes dhe rezultatit, që rrjedh nga
+puna korrekte.
+7. 	Llogaritni:
+Vërejtje: do të pranohen vetëm zgjidhjet që rrjedhin nga puna me ecuri.
+a) ndryshimin e numrave –14 dhe –12;
+1 pikë
+b) 7 	14
+:
+5 	15
+ 	
+− 	− 	=	 	
+ 	
+1 pikë
+c) 	( 	) 3
+9 	49 	3 	4	− 	+ 	=
+1 pikë
+
+-- 8 of 20 --
+
+9
+8. 	Një firmë që merret me dhënien me qira të automjeteve, bën pagesën për shërbimet e
+veta në varësi të tipit të automjetit, si në vijim:
+Reno Megane – 35€ në ditë
+Reno Clio – 30€ në ditë
+Golf VII – 38€ në ditë
+WV Tiguan – 40€ në ditë
+Firma ofron edhe shërbime shtesë me çmimet si në vijim:
+ dorëzimi ose marrja e automjetit në lokacion deri në 20 km nga zyra e firmës gjatë orarit të punës: 15€
+ dorëzimi ose marrja e automjetit në lokacion deri në 20 km nga zyra e firmës jashtë orarit të punës: 20€
+ pajisja me Wi-fi: 4€ në ditë
+ ndenjëse për fëmijë: 7€ në ditë
+a) Në sa ditë mund të merret me qira reno Clio për 200€ me ndenjëse për fëmijë?
+Zgjidhje:
+1 pikë
+b) Sa do të kushtonte marrja me qira e automjetit më të shtrenjtë për tri ditë, me pajisje Wi-fi,
+me ndenjëse për fëmijë dhe me një dorëzim në lokacion deri në 20 km nga zyra e firmës gjatë
+orarit të punës?
+Zgjidhje:
+2 pikë
+
+-- 9 of 20 --
+
+10
+9. 	Zgjidhni inekuacionin 	( 	) 	( 	)	4 3 	2 	2 2 	3 	6	x 	x 	x	− 	− 	− 	< 	.
+Zgjidhje:
+2 pikë
+
+-- 10 of 20 --
+
+11
+10. 	Për 100 dollarë mund të merren 94 euro. Llogaritni sa euro mund të merren për 75 dollarë.
+Zgjidhje:
+2 pikë
+
+-- 11 of 20 --
+
+12
+11. 	Në sistemin koordinativ më poshtë është dhënë grafiku i funksionit linear.
+a) Shkruaj zeron e funksionit të dhënë.
+Përgjigje:
+1 pikë
+b) Shkruani me formulë funksionin që i përgjigjet grafikut.
+Zgjidhje:
+2 pikë
+
+-- 12 of 20 --
+
+13
+12. 	Nxënësit e një paraleleje të klasës së nëntë kanë hulumtuar sa nxënës kanë lindur çdo
+ditë të javës. Rezultatet janë paraqitur me diagram.
+0
+2
+4
+6
+8
+10
+D i t a 	e 	l i n d j e s 	n ë 	j a v ë
+N u m r i
+ 
+i n x ë n ë s v e
+E hënë 	E martë 	E mërkurë 	E enjte 	E premte 	E shtunë 	E diel
+a) Të dhënat nga diagrami kaloni në tabelë.
+Dita e lindjes në javë 	Numri i nxënësve
+E hënë
+E martë
+E mërkurë
+E enjte
+E premte
+E shtunë
+E diel
+1 pikë
+b) Sa është përqindja e nxënësve të asaj paralele që kanë lindur të hënën?
+Zgjidhje:
+1 pikë
+
+-- 13 of 20 --
+
+14
+13. 	Figura më poshtë është e formuar nga 6 trekëndësha të dybrinjënjëshëm kënddrejtë të
+përputhshëm (kongruentë). Llogaritni sipërfaqen e figurës nëse hipotenuza e trekëndëshit
+ka gjatësinë 8 cm.
+Zgjidhje:
+2 pikë
+
+-- 14 of 20 --
+
+15
+14. 	Salla sportive e formës së kuadrit ka dimensionet 51m, 20m dhe 5m . Sa kondicioner duhet
+blerë për sallë, nëse për nevojitet një kondicioner?
+Zgjidhje:
+2 pikë
+
+-- 15 of 20 --
+
+16
+15. 	Sipërfaqja e cilindrit është 2
+84 	cm	
+π 	, ndërsa sipërfaqja e mbështjellësit të tij është 2
+48 	cm	
+π 	.
+Llogaritni gjatësinë e rrezes së bazës.
+Zgjidhje:
+2 pikë
+
+-- 16 of 20 --
+
+17
+
+-- 17 of 20 --
+
+18
+
+-- 18 of 20 --
+
+
+
+-- 19 of 20 --
+
+
+
+-- 20 of 20 --
+

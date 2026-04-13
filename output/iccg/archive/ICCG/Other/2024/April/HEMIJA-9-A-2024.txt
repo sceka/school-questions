@@ -1,0 +1,198 @@
+1
+UPUTSTVO
+VRIJEME RJEŠAVANJA TESTA: 60 MINUTA
+Ne otvarajte test dok vam test-administrator ne kaže da možete početi sa radom.
+Dozvoljen pribor: grafitna olovka, gumica i hemijska olovka. Učenikov rad mora biti
+napisan hemijskom olovkom. Samo skice i grafici mogu biti nacrtani grafitnom olovkom.
+Tokom ispita dopuštena je upotreba digitrona (džepnog kalkulatora).
+Pažljivo pročitajte svaki zadatak. Pažljivo pročitajte uputstva koja su napisana
+ispred svake grupe zadataka.
+U zadacima od 1 do 3 zaokružite slovo ispred tačnog odgovora.
+Prilikom rješavanja zadataka od 4 do 7 pažljivo popunite tabelu. U zadacima od 8 do 15 jasno i
+precizno napišite rješenja na za to predviđeno mjesto.
+Zadatke rješavajte postupno, pravilno zapišite jedinice mjere a brojne vrijednosti zaokružite na
+dvije decimale.Ako zadatak rješavate na više načina, nedvosmisleno označite koje rješenje da
+ocjenjivač boduje.
+Zadatak će se vrednovati sa 0 bodova ako je:
+ netačan
+ zaokruženo više ponuđenih odgovora
+ nečitko i nejasno napisan
+ rješenje napisano grafitnom olovkom
+Ukoliko pogriješite, prekrižite i rješavajte ponovo. Nije dozvoljena upotreba korektora.
+Kao prilog testu dat je Periodni sistem elemenata.
+Želimo vam puno uspjeha!
+HEMIJA
+APRIL, ŠKOLSKE 2023/2024. GODINE
+
+-- 1 of 16 --
+
+2
+
+-- 2 of 16 --
+
+3
+
+-- 3 of 16 --
+
+4
+U zadacima od 1 do 3 zaokružite slovo ispred tačnog odgovora.
+1. 	Jedinjenje čiji je naziv etil-propanoat je:
+A. 	estar
+B. 	karboksilna kiselina
+C. 	so
+D. 	ugljeni hidrat
+2 boda
+2. 	U odnocu na C-atom za koji je vezana hidroksilna grupa primarni alkohol je:
+A. 	2-metil-2-propanol
+B. 	2-butanol
+C. 	2-metil-1-propanol
+D. 	3-metil-2-propanol
+2 boda
+3. 	Prisustvo peptidnih veza kod proteina se dokazuje sa:
+A. 	3	HNO
+B. 	2	I
+C. 	4	NaOH, CuSO
+D. 	( 	)	3 	2	
+NaOH, Pb CH COO
+2 boda
+
+-- 4 of 16 --
+
+5
+U zadacima od 4 do 7 pažljivo popunite tabele.
+4. 	Upišite X na odgovarajuća mjesta u tabeli, tako da povežete energetske nivoe
+atoma sa najvećim broj elektrona koji se u njemu mogu naći:
+A. M 	1. dva
+B. K 	2. četiri
+C. L 	3. osamnaest
+4. osam
+Broj
+elektrona
+Nivo
+1. 	2. 	3. 	4.
+A.
+B.
+C.
+2 boda
+5. 	Upišite X pored odgovarajuće tvrdnje (tačne ili netačne).
+TVRDNJA 	TAČNA 	NETAČNA
+A. Ugljenik(IV)-oksid je neprijatnog mirisa i otrovan.
+B. Ugljenik(IV)-oksid ima veću gustinu od vazduha.
+C. Ugljenik(II)-oksid na vazduhu sagorijeva plavičastim plamenom.
+D. Ugljenik(II) -oksid u reakciji sa vodom gradi karbonatnu kiselinu.
+2 boda
+6. 	Upišite X u tabelu tako da razvrstate date okside na bazne i kisele.
+OKSIDI 	BAZNI 	KISELI
+Na2
+O
+N2
+O3
+P4O 10
+Fe2
+O3
+CO2
+CuO
+CaO
+2 boda
+
+-- 5 of 16 --
+
+6
+7. 	Popunite tabelu brojevima tako da poređate navedene kiseline prema
+PORASTU valence kiselinskog ostatka:
+1. 	fosfatna
+2. 	nitratna
+3. 	sulfatna
+1 bod
+U zadacima od 8 do 15 upišite rješenje na za to predviđeno mjesto.
+8. 	Kako su naelektrisane čestice nastale kada atom:
+A. otpusti dva elektrona;
+B. primi jedan elektron?
+Odgovor:
+A. ___________________________________
+B. ___________________________________
+2 boda
+9. 	Dovršite hemijsku jednačinu i sredite koeficijente u sljedećoj reakciji:
+2	K 	H O	+ 	→
+Odgovor:
+2	K 	H O	+ 	→
+1 bod
+
+-- 6 of 16 --
+
+7
+10. 	Napišite:
+A. 	hemijsku formulu
+B. 	hemijski naziv
+C. 	uobičajeni naziv
+jedinjenja hlora koje je najrasprostranjenije u prirodi i moguće ga je naći u svakom
+domaćinstvu.
+Odgovor:
+A. ___________________________________
+B. ___________________________________
+C. ___________________________________
+2 boda
+
+-- 7 of 16 --
+
+8
+11. 	Izračunajte maseni udio kiseonika u kalcijum-hidroksidu i izrazite ga u procentima.
+Prikazati postupak izrade zadatka.
+Rješenje:
+3 boda
+
+-- 8 of 16 --
+
+9
+12. 	Koliko grama soli nastaje u reakciji 11,2 g kalijum-hidroksida sa hloridnom
+kiselinom?
+Ar(K)=39,1; 	Ar(N)=14; 	Ar(O)=16; 	Ar(H)=1; 	Ar(Cl)=35,5.
+Napisati hemijsku jednačinu reakcije i prikazati postupak izrade zadatka.
+Rješenje:
+3 boda
+
+-- 9 of 16 --
+
+10
+13. 	Sagorijevanjem 1 mola nekog alkana nastaje 3 mola CO2.
+A. Koji alkan je u pitanju?
+B. Napišite sređenu hemijsku jednačinu sagorijevanja tog alkana.
+Prikazati postupak izrade zadatka.
+Rješenje:
+3 boda
+
+-- 10 of 16 --
+
+11
+14. 	Napišite naziv karboksilne kiseline koja ima tri karboksilne grupe.
+Odgovor: ___________________________________
+1 bod
+15. 	Napišite racionalne strukturne formule jedinjenja u započetom nizu reakcija:
+O	O
+3 	2 	2	C H 	CH 	CH 	OH 	_____________________ 	________________________
+ 		 	 	 		 	
+− 	− 	− 	→	→
+2 boda
+
+-- 11 of 16 --
+
+12
+
+-- 12 of 16 --
+
+13
+
+-- 13 of 16 --
+
+14
+
+-- 14 of 16 --
+
+
+
+-- 15 of 16 --
+
+
+
+-- 16 of 16 --
+

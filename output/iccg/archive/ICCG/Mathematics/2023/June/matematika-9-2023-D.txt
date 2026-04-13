@@ -1,0 +1,306 @@
+UPUTSTVO
+VRIJEME RJEŠAVANJA TESTA: 70 MINUTA
+Pribor: grafitna olovka i gumica, hemijska olovka, geometrijski pribor.
+Upotreba digitrona i korektora nije dozvoljena.
+Pažljivo pročitajte uputstvo.
+Ne okrećite stranice i ne rješavajte zadatke dok to ne dozvoli dežurni nastavnik.
+Test sadrži 15 zadataka.
+Tokom rada možete koristiti formule koje su date na stranama 4 i 5.
+Pažljivo pročitajte zadatke i razmislite prije rješavanja. Ako vam se čini da je zadatak
+pretežak, ne zadržavajte se predugo na njemu, već pokušajte da riješite sljedeći.
+Na neriješene zadatke se vratite kasnije.
+Test mora biti popunjen hemijskom olovkom,
+a grafitnu olovku možete koristiti za crtanje.
+Ukoliko pogriješite, prekrižite i rješavajte ponovo.
+Ako ste zadatak riješili na više načina, nedvosmisleno označite koje se rješenje boduje.
+Kad završite sa rješavanjem, provjerite svoje odgovore.
+Zadatak će se vrednovati sa 0 bodova ako je:
+►netačan
+►zaokruženo više ponuđenih odgovora
+►nečitko i nejasno napisan
+►rješenje napisano grafitnom olovkom
+Želimo vam puno uspjeha!
+JUN, ŠKOLSKE 2022/2023. GODINE
+MATEMATIKA
+
+-- 1 of 20 --
+
+
+
+-- 2 of 20 --
+
+P R A Z N A 	S T R A N A
+
+-- 3 of 20 --
+
+4
+FORMULE
+ 	Kvadrat zbira: 2	2	2 2	)	( 	b	b	a	a	b	a 	+	+	=	+
+ 	Kvadrat razlike: 2	2	2 2	)	( 	b	b	a	a	b	a 	+	−	=	−
+ 	Razlika kvadrata: 	)	(	)	(2	2 b	a	b	a	b	a 	−	+	=	−
+ 	Množenje stepena jednakih osnova: n	m	n	m a	a	a +
+=	⋅
+ 	Dijeljenje stepena jednakih osnova: n	m	n	m a	a	a −
+=	:
+ 	Korijen proizvoda: 	b	a	b	a 	⋅	=
+ 	Korijen količnika: 	b	a	b	a 	:	: 	=
+ 	Pitagorina teorema: 2	2	2 b	a	c 	+	=
+(c – dužina hipotenuze, a i b – dužine kateta)
+ 	Površina trougla: 2	2	2
+c	b	a 	h	c	h	b	h	a
+P 	=	=	=
+(a, b i c – dužine stranica, 	b	a h	h , 	i 	c	h – dužine odgovarajućih visina)
+ 	Površina i visina jednakostraničnog trougla: 4
+32
+a
+P = 	, 2
+3	a
+h =
+(a – dužina stranice)
+ 	Površina paralelograma: 	b	a 	h	b	h	a	P 	⋅	=	⋅	=
+(a i b – dužine stranica, 	a	h 	i 	b	h – dužine visina)
+ 	Površina romba: 2
+2	1 d	d
+P ⋅
+=
+(d1 i d2 – dužine dijagonala)
+ 	Površina trapeza: 	h
+b	a
+P 	⋅
++
+= 2
+(a i b – dužine osnovica, h – dužina visine)
+ 	Obim kružnice: O = 2rπ, Površina kruga: P = r2π
+(r – dužina poluprečnika)
+FORMULE
+
+-- 4 of 20 --
+
+5
+ 	Površina kocke: 2
+6a	P =
+(a – dužina ivice)
+ 	Zapremina kocke: 3
+a	V =
+(a – dužina ivice)
+ 	Površina kvadra: 	)	(	2 	c	b	c	a	b	a	P 	+	+	=
+(a, b i c – dužine ivica)
+ 	Zapremina kvadra: 	c	b	a	V =
+(a, b i c – dužine ivica)
+Oznake: B – površina baze, M – površina omotača i H – dužina visine
+ 	Površina prizme: 	M	B	P 	+	= 2
+ 	Zapremina prizme: 	H	B	V 	⋅	=
+ 	Površina piramide: 	M	B	P 	+	=
+ 	Zapremina piramide : 	H	B	V 	⋅	= 3
+1
+ 	Površina valjka: P = 2B + M = 2rπ(r+H)
+(r – dužina poluprečnika osnove)
+ 	Zapremina valjka: V = B · H = r2πH
+(r – dužina poluprečnika osnove)
+ 	Površina kupe: P = B + M = rπ(r+s)
+(r – dužina poluprečnika osnove i s – dužina izvodnice)
+ 	Zapremina kupe: V = 3
+1 B · H = 3
+1 r2πH
+(r – dužina poluprečnika osnove)
+FORMULE
+
+-- 5 of 20 --
+
+6
+U sljedećim zadacima zaokružite slovo ispred tačnog odgovora.
+1. 	Koji od datih brojeva je najveći zajednički djelilac za 42, 126 i 210?
+A. 	2
+B. 	3
+C. 	6
+D. 	9
+1 bod
+2. 	Koliko puta je broj 77,77 veći od broja 7,7?
+A. 	10
+B. 	10,1
+C. 	11
+D. 	70,07
+1 bod
+3. 	Mario je tokom sezone izdavao suncobrane na plaži. Ispod su podaci za četiri dana o
+tome koliko je izdato suncobrana, u odnosu na ukupan broj suncobrana.
+Ponedjeljak: 2
+3 izdatih
+Utorak: 1
+2 izdatih
+Srijeda: 3
+4 neizdatih
+Četvrtak: 2
+5 neizdatih
+U kom danu je izdato najviše suncobrana?
+A. 	Ponedjeljak
+B. 	Utorak
+C. 	Srijeda
+D. 	Četvrtak
+1 bod
+
+-- 6 of 20 --
+
+7
+4. 	Koji od zapisa je tačan?
+A. 	( 	)3
+0, 2 	0, 06	=
+B. 	( 	)3
+0,3 	0, 27	=
+C. 	( 	)2
+1, 2 	2, 40	=
+D. 	( 	)2
+2,5 	6, 25	=
+1 bod
+5. 	Kojem od datih grafika pripada tačka A(2, 5)?
+A. 	y1
+B. 	y2
+C. 	y3
+D. 	y4
+1 bod
+
+-- 7 of 20 --
+
+8
+6. 	Koja je duž hipotenuza pravouglog trougla DAC?
+A. 	AD
+B. 	AC
+C. 	CD
+D. 	AM
+1 bod
+
+-- 8 of 20 --
+
+9
+Zadatke koji slijede rješavajte postupno. Bodovi se dodjeljuju na osnovu tačne
+postavke, postupka rješavanja i rezultata koji slijedi iz korektnog rada.
+7. 	Izračunajte vrijednost izraza.
+Napomena: biće priznata samo rješenja sa postupkom rada.
+a) 1 	1
+5 	2
+2 	4
+− 	=
+Rješenje:
+1 bod
+b) 5 	7
+2 	8
+− 	− =
+− 	+
+Rješenje:
+1 bod
+c) ( 	)	288 	300 :12	− 	=
+Rješenje:
+1 bod
+
+-- 9 of 20 --
+
+10
+8. 	Uprostite izraz ( 	)( 	) 	( 	)2
+3 	3 	3	a 	a 	a	− 	+ 	+ 	− 	.
+Rješenje:
+2 boda
+
+-- 10 of 20 --
+
+11
+9. 	Karta za koncert je 60 eura. Organizator nudi popust od 25%, ako se karta kupi
+mjesec dana ranije i 10% popusta za kupovinu nedjelju dana prije. Ana je kupila
+kartu mjesec dana ranije, Jagoš nedelju dana prije, a Milica na dan koncerta.
+Koliko novca su njih troje dali za karte?
+Rješenje:
+3 boda
+
+-- 11 of 20 --
+
+12
+10. 	Riješite nejednačinu 1 1
+4
+x x
+− − 	< 	.
+Rješenje:
+3 boda
+
+-- 12 of 20 --
+
+13
+11. 	Lorena je u prodavnici suvenira kupila 4 magneta i 2 šolje za ukupno 40 eura.
+Šolja je 3 puta skuplja od magneta.
+Koliko košta šolja, a koliko magnet.
+Rješenje:
+3 boda
+
+-- 13 of 20 --
+
+14
+12. 	U jednom istraživanju, ispitanici su odgovarali na pitanje šta rade u slobodno vrijeme.
+Birali su samo jednu aktivnost, a njihovi odgovori prikazani su ispod, stubastim
+dijagramom.
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+100
+Broj odgovora
+I z a b r a n i 	o d g o v o r i
+Čitam
+knjige
+Treniram 	Gledam TV 	Pratim
+društvene
+mreže
+Boravim
+u prirodi
+R e z u l t a t i 	i s t r a ž i v a n j a
+a) Koliko je ljudi učestvovalo u istraživanju?
+Odgovor: __________________________________________________
+1 bod
+b) Upišite u tabelu dvije najmanje birane aktivnosti i koliko ih je ispitanika biralo.
+Izabrani odgovori 	Broj odgovora 
+1 bod
+
+-- 14 of 20 --
+
+15
+13. 	Koristeći podatke sa skice, izračunajte površinu date figure.
+5 cm
+10 cm
+6 cm
+3 cm
+15 cm
+Rješenje:
+3 boda
+
+-- 15 of 20 --
+
+16
+14. 	Izračunajte površinu prave pravilne trostrane piramide kod koje je osnovna ivica dužine
+10 cm, a visina bočnih strana je dužine 12 cm.
+2 boda
+Rješenje:
+
+-- 16 of 20 --
+
+17
+15. 	Obim osnove valjka je 16πcm2, a visina je za 4 cm veća od poluprečnika osnove.
+Izračunajte njegovu zapreminu.
+Rješenje:
+3 boda
+
+-- 17 of 20 --
+
+18
+
+-- 18 of 20 --
+
+
+
+-- 19 of 20 --
+
+
+
+-- 20 of 20 --
+

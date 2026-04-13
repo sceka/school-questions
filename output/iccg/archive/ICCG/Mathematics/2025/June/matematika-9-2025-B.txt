@@ -1,0 +1,335 @@
+MATEMATIKA
+UPUTSTVO
+VRIJEME RJEŠAVANJA TESTA: 70 MINUTA
+Pribor: grafitna olovka i gumica, hemijska olovka, geometrijski pribor.
+Upotreba digitrona i korektora nije dozvoljena.
+Pažljivo pročitajte uputstvo.
+Ne okrećite stranice i ne rješavajte zadatke dok to ne dozvoli dežurni nastavnik.
+Test sadrži 15 zadataka. Tokom rada možete koristiti formule koje su date na
+stranama 4 i 5.
+Pažljivo pročitajte zadatke i razmislite prije rješavanja. Ako vam se čini da je
+zadatak pretežak, ne zadržavajte se predugo na njemu, već pokušajte da riješite
+sljedeći. Na neriješene zadatke se vratite kasnije.
+Test mora biti popunjen hemijskom olovkom, a grafitnu olovku možete
+koristiti za crtanje grafika i geometrijskih slika.
+Ukoliko pogriješite, prekrižite i rješavajte ponovo. Ako ste zadatak riješili na
+više načina, nedvosmisleno označite koje se rješenje boduje. Kad završite sa
+rješavanjem, provjerite svoje odgovore.
+Zadatak će se vrednovati sa 0 bodova ako je:
+ 	neriješen ili netačno riješen
+ 	zaokruženo više ponuđenih odgovora
+ 	nečitko i nejasno napisan
+Želimo vam puno uspjeha!
+JUN, ŠKOLSKE 2024/2025. GODINE
+
+-- 1 of 20 --
+
+
+
+-- 2 of 20 --
+
+P R A Z N A 	S T R A N A
+
+-- 3 of 20 --
+
+4
+ 	Kvadrat zbira: 2	2	2 2	)	( 	b	b	a	a	b	a 	+	+	=	+
+ 	Kvadrat razlike: 2	2	2 2	)	( 	b	b	a	a	b	a 	+	−	=	−
+ 	Razlika kvadrata: 	)	(	)	(2	2 b	a	b	a	b	a 	−	+	=	−
+ 	Množenje stepena jednakih osnova: n	m	n	m a	a	a +
+=	⋅
+ 	Dijeljenje stepena jednakih osnova: n	m	n	m a	a	a −
+=	:
+ 	Korijen proizvoda: 	b	a	b	a 	⋅	=
+ 	Korijen količnika: 	b	a	b	a 	:	: 	=
+ 	Pitagorina teorema: 2	2	2 b	a	c 	+	=
+(c – dužina hipotenuze, a i b – dužine kateta)
+ 	Površina trougla: 2	2	2
+c	b	a 	h	c	h	b	h	a
+P 	=	=	=
+(a, b i c – dužine stranica, 	b	a h	h , 	i 	c	h – dužine odgovarajućih visina)
+ 	Površina i visina jednakostraničnog trougla: 4
+32
+a
+P = 	, 2
+3	a
+h =
+(a – dužina stranice)
+ 	Površina paralelograma: 	b	a 	h	b	h	a	P 	⋅	=	⋅	=
+(a i b – dužine stranica, 	a	h 	i 	b	h – dužine visina)
+ 	Površina romba: 2
+2	1 d	d
+P ⋅
+=
+(d 1 i d2 – dužine dijagonala)
+ 	Površina trapeza: 	h
+b	a
+P 	⋅
++
+= 2
+(a i b – dužine osnovica, h – dužina visine)
+ 	Obim kružnice: O = 2rπ, Površina kruga: P = r2π
+(r – dužina poluprečnika)
+FORMULE
+
+-- 4 of 20 --
+
+5
+ 	Površina kocke: 2
+6a	P =
+(a – dužina ivice)
+ 	Zapremina kocke: 3
+a	V =
+(a – dužina ivice)
+ 	Površina kvadra: 	)	(	2 	c	b	c	a	b	a	P 	+	+	=
+(a, b i c – dužine ivica)
+ 	Zapremina kvadra: 	c	b	a	V =
+(a, b i c – dužine ivica)
+Oznake: B – površina baze, M – površina omotača i H – dužina visine
+ 	Površina prizme: 	M	B	P 	+	= 2
+ 	Zapremina prizme: 	H	B	V 	⋅	=
+ 	Površina piramide: 	M	B	P 	+	=
+ 	Zapremina piramide : 	H	B	V 	⋅	= 3
+1
+ 	Površina valjka: P = 2B + M = 2rπ(r+H)
+(r – dužina poluprečnika osnove)
+ 	Zapremina valjka: V = B · H = r 2πH
+(r – dužina poluprečnika osnove)
+ 	Površina kupe: P = B + M = rπ(r+s)
+(r – dužina poluprečnika osnove i s – dužina izvodnice)
+ 	Zapremina kupe: V = 3
+1 B · H = 3
+1 r 2πH
+(r – dužina poluprečnika osnove)
+FORMULE
+
+-- 5 of 20 --
+
+6
+U sljedećim zadacima zaokružite slovo ispred tačnog odgovora.
+1. 	Koji od datih brojeva pripada intervalu 3 	1
+,
+4 	3
+ 	
+− 	−	 	
+ 	 ?
+A. 1
+4
+−
+B. 1
+2
+−
+C. 4
+5
+−
+D. 5
+6
+− 
+1 bod
+2. 	Koja operacija teba da se izvrši poslednja da bi vrijednost izraza
+( 	)	2 	132 	93 	507 : ( 13)	⋅ 	− 	+ 	− 	bila tačno izračunata?
+A. 	sabiranje
+B. 	oduzimanje
+C. 	množenje
+D. 	dijeljenje
+1 bod
+3. 	Janko je platio sendvič 8 € i sok 1 €. Mladen je za isti iznos kupio salatu i sladoled.
+Salata je dva puta skuplja od sladoleda.
+Koliko eura je koštala Mladenova salata?
+A. 	3
+B. 	4
+C. 	5
+D. 	6
+1 bod
+
+-- 6 of 20 --
+
+7
+4. 	U zoološkom vrtu živi 1 000 životinja i mogu se podijeliti u četiri grupe. Procentualna
+zastupljenost za svaku od četiri grupe, data je kružnim dijagramom.
+40%
+15%
+17%
+28%
+gmizavci
+ribe
+ptice
+sisari
+GRUPE ŽIVOTINJA U ZOOLOŠKOM VRTU
+Kojom tabelom su tačno predstavljeni podaci iz kružnog dijagrama?
+A.
+Grupa životinja 	gmizavci 	ribe 	ptice 	sisari
+Broj životinja 	150 	170 	280 	400
+B.
+Grupa životinja 	gmizavci 	ribe 	ptice 	sisari
+Broj životinja 	400 	280 	170 	150
+C.
+Grupa životinja 	gmizavci 	ribe 	ptice 	sisari
+Broj životinja 	150 	400 	170 	280
+D.
+Grupa životinja 	gmizavci 	ribe 	ptice 	sisari
+Broj životinja 	400 	150 	280 	170
+1 bod
+
+-- 7 of 20 --
+
+8
+5. 	Za koju funkciju su tačni podaci iz tabele?
+x 	1 	2 	3
+( 	)	f 	x 	1 	5 	9
+A. 	( 	) 	3 	1	f 	x 	x	= 	−
+B. 	( 	) 	9 	3	f 	x 	x	= 	−
+C. 	( 	) 	4 	3	f 	x 	x	= 	−
+D. 	( 	) 	7 	2	f 	x 	x	= 	−
+1 bod
+6. 	Na skici ispod je trougao 	ABC	∆ 	sa unutrašnjim uglovima α = 55°, β = 75° i γ = 50°.
+U kom odnosu su stranice datog trougla?
+A. 	a 	b 	c	< 	<
+B. 	b 	c 	a	< 	<
+C. 	b 	a 	c	< 	<
+D. 	c 	a 	b	< 	<
+1 bod
+
+-- 8 of 20 --
+
+9
+Zadatke koji slijede rješavajte postupno. Bodovi se dodjeljuju na
+osnovu tačne postavke, postupka rješavanja i rezultata koji slijedi iz
+konkretnog rada.
+7. 	Izračunajte:
+Napomena: biće priznata samo rješenja sa postupkom rada.
+a) 9
+4 	1 16
+⋅ 	+ 	=
+1 bod
+b) Ispod su cijene za tri artikla u prodavnici.
+0,9 € 	0,58 € 	1,4 €
+Janko je kupio dva hleba, jogurt i banane. Koliki je njegov račun?
+Rješenje:
+2 boda
+
+-- 9 of 20 --
+
+10
+8. 	Sa autobuske stanice u Budvi kreću autobusi za Bar svakih 20 minuta. Autobusi za
+Igalo kreću svakih 16 minuta. Autobus za Bar i autobus za Igalo polaze sa autobuske
+stanice svako jutro u 6 h. U koliko sati će najranije, opet istovremeno krenuti autobusi
+za ova dva grada?
+2 boda
+
+-- 10 of 20 --
+
+11
+9. 	a) Oduzmite polinome ( 	) 	( 	)2 	2
+3 	4 	7 	5	x 	x 	x 	x	− 	+ 	− 	− 	+ 	− 	.
+Rješenje:
+1 bod
+b) Kvadrirajte binom ( 	)2
+3 	4	a − 	.
+Rješenje:
+1 bod
+
+-- 11 of 20 --
+
+12
+10. 	Riješite:
+a) 	5 	7
+4
+x − 	=
+Rješenje:
+1 bod
+b) 8 	5 	12	x 	x	+ 	≤
+Rješenje:
+2 boda
+
+-- 12 of 20 --
+
+13
+11. 	Janin cilj je da uštedi 1 200 eura. Odlučila je da svakog mjeseca štedi po 30% od svoje
+plate koja je 690 eura. Izračunajte za koliko će mjeseci Jana ostvariti svoj cilj.
+Rješenje:
+2 boda
+
+-- 13 of 20 --
+
+14
+12. 	Dijagramom su predstavljene temperature u dva grada, izmjerene u 14 h, tokom pet
+uzastopnih dana u januaru 2025. godine.
+Na osnovu datih dijagrama odgovorite na pitanja.
+-3
+0
+-1
+-4
+-2
+-7
+-5
+-8
+-9
+-6
+1
+3
+2
+PONEDJELJAK 	UTORAK 	SRIJEDA 	ČETVRTAK 	PETAK
+-3
+0
+-1
+-4
+-2
+-5
+-6
+1
+3
+4
+2
+TEMPERATURA (°C) NA ŽABLJAKU
+U JANUARU 2025. GODINE
+TEMPERATURA (°C) NA CETINJU
+U JANUARU 2025. GODINE
+a) U kom gradu i kog dana je izmjerena najniža temperatura?
+Odgovor: ____________________________________________
+1 bod
+b) Koja je razlika između najviše i najniže temperature na Cetinju u posmatranom
+periodu?
+Odgovor: ____________________________________________
+1 bod
+
+-- 14 of 20 --
+
+15
+13. 	Koristeći podatke sa crteža, odredite dužinu visine CC 1 datog trougla, ako je stranica
+AB =10 cm?
+Rješenje:
+2 boda
+
+-- 15 of 20 --
+
+16
+14. 	Davidov svakodnevni put od kuće do škole prikazan je mapom.
+Izračunajte dužinu puta koji David prođe od kuće do škole?
+Rješenje:
+2 boda
+
+-- 16 of 20 --
+
+17
+15. 	Prava pravilna šestostrana prizma, napravljena od drveta, osnovne ivice dužine 2 cm
+i visine 8 cm, je presječena na dvije identične polovine, kao što je prikazano
+isprekidanim linijama na skici ispod. Izračunajte razliku između površine početne
+prizme i površine jedne od novodobijenih prizmi.
+Rješenje:
+3 boda
+
+-- 17 of 20 --
+
+18
+
+-- 18 of 20 --
+
+
+
+-- 19 of 20 --
+
+
+
+-- 20 of 20 --
+

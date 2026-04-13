@@ -1,0 +1,209 @@
+FIZIKA
+EKSTERNA PROVJERA ZNANJA NA KRAJU III CIKLUSA OSNOVNE ŠKOLE
+APRIL, 2023.GOD.
+UPUTSTVO ZA BODOVANJE
+Napomene:
+ Pridržavajte se predloženog uputstva za bodovanje kako bi svi učenici bili na isti način
+ocijenjeni.
+ Ne ispravljajte i ne dopunjujte zadatke već bodujte samo ono što je napisano.
+ Zadatke otvorenog tipa učenici bi trebalo da rješavaju postupno, kao i da pravilno
+zapisuju jedinice mjere. Učenici mogu tokom rada brojne vrijednosti zaokružiti na
+dvije decimale pa to morate uzeti u ubzir prilikom ocjenjivanja.
+ Prilikom rješavanja zadataka, za vrijednost ubrzanje slobodnog pada pri površini
+Zemlje umjesto g= 9,81 m/s2 učenici često koriste g= 10 m/s2, pa time prave grešku u
+izračunavanju brojne vrijednosti. Ukoliko je postupak rješavanja tačan može se i
+brojna vrijednost dobijena na ovaj način način uzeti kao tačna.
+ Prilikom rješavanja zadataka otvorenog tipa, kada učenici treba da daju kratak
+odgovor, greške u pravopisu i gramatici treba zanemariti, osim ako su takve da utiču
+na tačno rješenje.
+ Ukoliko je učenik napisao tačno rješenje zadatka otvorenog tipa a ono ne slijedi iz
+tačnog postupka, rješenje se ne priznaje.
+ Ukoliko je učenik radio zadatak na neki drugi ispravan način koji nije predviđen
+datom shemom vrednujte ga sa maksimalnim brojem bodova.
+ Ukoliko je učenik rješevao zadatak otvorenog tipa na više mjesta i načina a nije
+nedvosmislemo označio koje rješenje ocjenjivač treba da boduje, tada bodujte prvo
+rješenje tj. prvi način.
+Učenikov rad mora biti napisan hemijskom olovkom. Samo skice i grafici mogu biti nacrtani
+grafitnom olovkom.
+Zadatak vrednujte sa nula bodova ako je:
+- netačan ili nije rađen
+- zaokruženo više ponuđenih odgovora
+- nečitko i nejasno napisan
+- rješenje napisano grafitnom olovkom
+Maksimalan broj bodova u ovom testu je 30.
+Netačno riješen zadatak ne donosi negativne bodove
+.
+
+-- 1 of 5 --
+
+2
+Rješenja sa uputstvom za bodovanjem
+1.
+D.100
+Tačan odgovor 2 boda
+2.
+C. manometrom
+Tačan odgovor 2 boda
+3.
+B. 0,06 kN
+Napomena!
+Zbog tehničke greške u postavci zadatka svim učenicima se priznaju 2 boda.
+Tačan odgovor 2 boda
+4.
+C. odbija
+Tačan odgovor 2 boda
+5.
+Tvrdnja Tačna Netačna
+Prirodni magnet je gvozdena ruda magnetit. X
+Polovi magneta su mjesta gdje je najjače magnetno polje. X
+Sjeverni magnetni pol jače privlači gvozdene predmete od južnog. X
+Magnetna influencija je pojava razmagnetisavanja gvozdenog predmeta. X
+Linije magnetnog polja su usmjerene od sjevrnog ka južnom polu magneta. X
+Tri tačna odgovora 1 bod
+Četiri tačna odgovora 2 boda
+Pet tačnih odgovora 3 boda________________________________________________________
+
+-- 2 of 5 --
+
+3
+6.
+Tvrdnja Tačna Netačna
+0 C 273,15 K		
+X
+10 K 263 C		
+X
+13 C 260 K		
+X
+100 K 173 C	 	
+X
+Tri tačna odgovora 1 bod
+Četiri tačna odgovora 2 bod_______________________________________________
+7.
+Tvrdnja Tačna Netačna
+Proton i elektron imaju približno iste mase. X
+Neutralni atomi imaju isti broj protona i neutrona. X
+Isti elementi mogu imati različit broj neutron. X
+Broj protona u jezgru određuje atomski broj elementa. X
+Tri tačna odgovora 1 bod
+Četiri tačna odgovora 2 bod_______________________________________________
+8.
+2
+m
+1N 1kg s
+	
+ili2
+2
+m
+N kg iliN kgms
+s
+
+ 
+Tačan odgovor 1 bod_______________________________________________________
+9.
+A. Ravnomjerno ubrzano pravolinjisko kretanje sa početnom brzinom (ili samo
+ravnomjerno ubrzano pravolinjisko kretanje)
+B. Vektori brzine i ubrzanja su istog pravca i smjera
+Za svaki tačan odgovor po 1 bod
+Ukupno 2 boda_____________________________________________________________
+
+-- 3 of 5 --
+
+4
+10.
+Talas koji nastaje tako što se čestice sredine pomjeraju u pravcu prostiranja talasa je
+longitudinalni ili uzdužni talas.
+Tačan odgovor 1 bod_______________________________________________________
+11.
+kod konveksnog ili ispupčenog ogledala
+Tačan odgovor 1 bod_______________________________________________________
+12.
+A. Toplotna razmjena koj anastaje tokom protoka gasa ili tečnosti jeste konvekcija ili strujanje
+B. Odgovor: zračenje
+Za svaki tačan odgovor po 1 bod
+Ukupno 2 boda_____________________________________________________________
+13.
+0
+2
+0
+2
+2
+k
+p 2
+u k p
+v=v gt
+m
+v=10 s
+gt
+h=v t h=15m.......................1bod
+2
+m
+0,1kg 10
+mv s
+E = = =5J..................1bod
+2 2
+m
+E =mgh=0,1kg10 15m=15J................1bod
+s
+E =E +E =20J.................1bod
+
+ 
+ 
+ 
+—
+—
+Ukupno 4 boda__________________________________________________________
+
+-- 4 of 5 --
+
+5
+14.
+ 	
+1 2	2
+1 1
+8 -2 2
+2
+9
+2
+-5
+q q
+k
+F Er	r	E= = q= ......1bod
+q q k
+N
+4,5 10 1 10 m
+Cq= Nm
+9 10 C
+q=0,5 10 C=5μC......1 bod
+
+
+  
+
+
+Ukupno 2 boda__________________________________________________________
+15.
+1 2 n
+e
+e 1 n
+e
+e
+R R R R 2
+R 0,5
+1 1 1
+...
+R R R
+1 n .......1bod
+R R
+R 2
+n 4.........1bod
+R 0,5
+      
+ 
+
+
+
+  
+
+Ukupno 2 boda___________________________________________________________
+
+-- 5 of 5 --
+

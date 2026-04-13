@@ -1,0 +1,272 @@
+PRILL, VITIT MËSIMOR 2023-2024
+UDHËZIM
+KOHA PËR ZGJIDHJEN E TESTIT: 70 MINUTA
+Mjetet e punës: lapsi grafit dhe goma, lapsi kimik, veglat gjeometrike.
+Nuk lejohet përdorimi i llogaritësit elektronik (digitronit) dhe korrektorit.
+Me kujdes lexoni udhëzimin.
+Mos e hapni testin dhe mos filloni me zgjidhjen e detyrave pa ju dhënë leje mësimdhënësi
+kujdestar. Testi përmban 15 detyra. Gjatë punës mund të shfrytëzoni formulat që janë dhënë
+në faqen 4 dhe 5. Lexoni me kujdes detyrat dhe mendoni para se t’i zgjedhni atë. Nëse detyra
+ju duket tepër e vështirë, mos humbni shumë kohë në të, por tentoni ta zgjidhni detyrën tjetër
+vijuese. Në detyrat e pazgjedhura kthehuni më vonë.
+Testi duhet të plotësohet me lapsin kimik, kurse lapsin e thjeshtë mund ta përdorni gjatë
+vizatimit dhe gjatë punës. Nëse gaboni, vizojeni atë dhe punojeni përsëri. Nëse detyrën e keni
+punuar në më shumë mënyra, shënojeni të qartë versionin që duhet vlerësuar.
+Kur t’i kryeni zgjidhjet, vërtetoni përgjigjet tuaja.
+Detyra do të vlerësohet me 0 pikë nëse:
+►është e pasaktë
+►janë rrethuar më shumë përgjigje të ofruara
+►është e palexueshme dhe nuk është e qartë
+►zgjidhja është shkruar me laps të thjeshtë
+Ju dëshirojmë sukses të plotë!
+MATEMATIKË
+
+-- 1 of 20 --
+
+
+
+-- 2 of 20 --
+
+F A Q J A 	E 	Z B R A Z Ë T
+
+-- 3 of 20 --
+
+4
+▪ 	Katrori i shumës: 2	2	2 2	)	( 	b	b	a	a	b	a 	+	+	=	+
+▪ 	Katrori i ndryshimit: 2	2	2 2	)	( 	b	b	a	a	b	a 	+	−	=	−
+▪ 	Ndryshimi i katrorëve: 	)	(	)	(2	2 b	a	b	a	b	a 	−	+	=	−
+▪ 	Shumëzimi i fuqive me baza të njëjta: n	m	n	m a	a	a +
+=	⋅
+▪ 	Pjesëtimi i fuqive me baza të njëjta: n	m	n	m a	a	a −
+=	:
+▪ 	Rrënja e prodhimit: 	b	a	b	a 	⋅	=
+▪ 	Rrënja e herësit: 	b	a	b	a 	:	: 	=
+▪ 	Teorema e Pitagorës: 2	2	2 b	a	c 	+	=
+(c – gjatësia e hipotenuzës, a i b – gjatësia e katetave)
+▪ 	Sipërfaqja e trekëndëshit: S 2	2	2
+c	b	a 	h	c	h	b	h	a
+P 	=	=	=
+(a, b dhe c – gjatësia e brinjëve, 	b	a h	h , 	dhe 	c	h – gjatësitë e lartësive përkatëse)
+▪ 	Sipërfaqja dhe lartësia e trekëndëshit barabrinjës 2 3
+4
+= a
+S 	, 2
+3	a
+h =
+(a – gjatësia e brinjës)
+▪ 	Sipërfaqja e paralelogramit: S 	b	a 	h	b	h	a	P 	⋅	=	⋅	=
+(a dhe b – gjatësitë e brinjëve, 	a	h 	dhe 	b	h – gjatësitë e lartësive)
+▪ 	Sipërfaqja e rombit: S 2
+2	1 d	d
+P ⋅
+=
+(d1 dhe d2 – gjatësitë e diagonaleve)
+▪ 	Sipërfaqja e trapezit: S 	h
+b	a
+P 	⋅
++
+= 2
+(a dhe b – gjatësitë e bazave, h – gjatësia e lartësisë)
+▪ 	Perimetri i rrethit: P = 2r�, Sipërfaqja e rrethit: S = r2�
+(r – gjatësia e rrezes)
+FORMULAT
+
+-- 4 of 20 --
+
+5
+▪ 	Sipërfaqja e kubit: S 2
+6a	P =
+(a – gjatësia e brinjës)
+▪ 	Vëllimi i kubit: 3
+a	V =
+(a – gjatësia e brinjës)
+▪ 	Sipërfaqja e kuadrit (kuboidit): S 	)	(	2 	c	b	c	a	b	a	P 	+	+	=
+(a, b dhe c – gjatësitë e brinjëve)
+▪ 	Vëllimi i kuadrit (kuboidit): 	c	b	a	V =
+(a, b dhe c – gjatësitë e brinjëve)
+Shenjat: B – sipërfaqja e bazës, M – sipërfaqja e mbështjellësit dhe H – gjatësia e
+lartësisë
+▪ 	Sipërfaqja e prizmit: S 	M	B	P 	+	= 2
+▪ 	Vëllimi prizmit: 	H	B	V 	⋅	=
+▪ 	Sipërfaqja piramidës: S 	M	B	P 	+	=
+▪ 	Vëllimi piramidës : 	H	B	V 	⋅	= 3
+1
+▪ 	Sipërfaqja cilindrit: S = 2B + M = 2r�(r+H)
+(r – gjatësia e rrezes së bazës)
+▪ 	Vëllimi cilindrit: V = B · H = r2�H
+(r – gjatësia e rrezes së bazës)
+▪ 	Sipërfaqja konit: S = B + M = r�(r+s)
+(r – gjatësia e rrezes së bazës dhe s – gjatësia e përftueses-gjeneratrisës)
+▪ 	Vëllimi konit: V = 3
+1 B · H = 3
+1 r 2�H
+(r – gjatësia e rrezes së bazës)
+FORMULAT
+
+-- 5 of 20 --
+
+6
+Në detyrat në vijim rrethoni shkronjën para përgjigjes së saktë.
+1. 	Cilën vlerë ka shprehja 	16 	100	+ 	?
+A. 	14
+B. 	29 	2
+C. 	2 	29
+D. 	18
+1 pikë
+2. 	Me çka është e barabartë 	( 	)	8 2 	3 	2	a 	b 	b	− 	− 	?
+A. 	16 	5	a 	b	−
+B. 	16 	24	a 	b	−
+C. 	16 	26	a 	b	−
+D. 	16 	26	a 	b	+
+1 pikë
+3. 	Kur thyesi 7
+8 shkruhet si numër dhjetor, fitohet:
+A. 	Numër decimal i fundmë me dy decimale
+B. 	Numër decimal i fundmë me tri decimale
+C. 	Numër decimal i pafundmë dhe periodik
+D. 	Numër decimal i pafundmë dhe jo periodik
+1 pikë
+4. 	Cili numër NUK I TAKON bashkësisë së zgjidhjeve të inekuacionit 1 	5 	0	x	− 	> 	?
+A. 	1	−
+B. 1
+3
+−
+C. 	0
+D. 1
+3
+1 pikë
+
+-- 6 of 20 --
+
+7
+5. 	Cila nga formulat e dhëna i përgjigjet grafikut të funksionit të dhënë në figurë?
+A. 	6 	2	y 	x	=	− 	+
+B. 	6 	2	y 	x	= 	−
+C. 	6 	2	x 	y	=	− 	+
+D. 	6 	2	x 	y	= 	−
+1 pikë
+6. 	Sa është sipërfaqja e pjesës së pa hijezuar të drejtkëndëshit në figurë?
+7 cm
+4 cm
+3 cm
+5 cm
+A. 	12 cm2
+B. 	23 cm2
+C. 	29 cm2
+D. 	35 cm2
+1 pikë
+
+-- 7 of 20 --
+
+8
+Detyrat në vijim të zgjidhen me ecuri. Pikët grumbullohen në bazë të
+formulimit të saktë, ecurisë së zgjidhjes dhe rezultatit, që rrjedh nga
+puna korrekte.
+7. 	Llogaritni:
+Vërejtje: do të pranohen vetëm zgjidhjet që rrjedhin nga puna me ecuri.
+a) 27 89	⋅ 	=
+1 pikë
+b) 1 	5
+: 1
+4 	6
+ 	
+− 	=	 	
+ 	
+1 pikë
+c) 	( 	)
+3
+1,5 	8 	2,9
+5
+− 	+ 	+ − 	+ 	=
+1 pikë
+
+-- 8 of 20 --
+
+9
+8. 	Marina me dy shoqe ka shkuar në kinema. Kanë pasur gjithsej 52,5 euro. Tri bileta
+kanë kushtuar 13,5 euro, e pastaj kanë blerë edhe tri pako të njëjta të pupagjelave. U
+kanë mbetur edhe 32,4 euro. Llogaritni sa kushton një pako e pupagjelave.
+Zgjidhje:
+2 pikë
+
+-- 9 of 20 --
+
+10
+9. 	Thjeshtoni shprehjen 	( 	)( 	) 2
+2 3 	1 	3 	1 	18	x 	x 	x	− 	− 	+ 	+ 	.
+Zgjidhje:
+2 pikë
+
+-- 10 of 20 --
+
+11
+10. 	Në oborrin e Afërditës jetojnë katër mace. Ajo u ka blerë ushqim që është i mjaftueshëm
+për 12 ditë, por kur ka ardhur nga shitorja ka vërejtur se vëllai i saj ka sjellë edhe dy
+mace. Për sa ditë do të ketë ushqim të mjaftueshëm nëse secilës mace i jep sasi të njëjtë
+ushqimi çdo ditë?
+Zgjidhje:
+3 pikë
+
+-- 11 of 20 --
+
+12
+11. 	Çmimi i kompjuterit është 1200 €. Për pagesë me para në dorë jepet zbritje prej 15%.
+Sa ka kushtuar kompjuteri i paguar me para në dorë?
+Zgjidhje:
+2 pikë
+
+-- 12 of 20 --
+
+13
+12. 	Zgjidhni ekuacionin 	( 	)	4 	5 	0, 2 100	x − 	= 	⋅ 	.
+Zgjidhje:
+2 pikë
+
+-- 13 of 20 --
+
+14
+13. 	Irena ka vendosur të mbjellë trëndafila në kopshtin e vet të formës së rrethit me rreze 10 m.
+Në çdo metër katrorë do të mbjellë dy fidanë. Sa fidanë i nevojitet të mbjellë?
+(Të merret se 	3,14	π = 	.)
+Zgjidhje:
+2 pikë
+
+-- 14 of 20 --
+
+15
+14. 	Llogaritni perimetrin e trapezit barakrahës nga figura.
+6 cm
+9 cm
+4 cm
+Zgjidhje:
+2 pikë
+
+-- 15 of 20 --
+
+16
+15. 	Në bazën e sipërme të kubit është vendosur piramida e rregullt katërfaqëshe, baza e
+të cilës përputhet me bazën e kubit. Duke përdorur të dhënat nga skica, llogaritni
+vëllimin e trupit të fituar.
+6 cm
+6 cm
+Zgjidhje:
+2 pikë
+
+-- 16 of 20 --
+
+17
+
+-- 17 of 20 --
+
+18
+
+-- 18 of 20 --
+
+
+
+-- 19 of 20 --
+
+
+
+-- 20 of 20 --
+

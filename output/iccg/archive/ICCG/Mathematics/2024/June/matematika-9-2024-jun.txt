@@ -1,0 +1,272 @@
+UPUTSTVO
+VRIJEME RJEŠAVANJA TESTA: 70 MINUTA
+Pribor: grafitna olovka i gumica, hemijska olovka, geometrijski pribor.
+Upotreba digitrona i korektora nije dozvoljena.
+Pažljivo pročitajte uputstvo.
+Ne okrećite stranice i ne rješavajte zadatke dok to ne dozvoli dežurni nastavnik.
+Test sadrži 15 zadataka.
+Tokom rada možete koristiti formule koje su date na stranama 4 i 5.
+Pažljivo pročitajte zadatke i razmislite prije rješavanja. Ako vam se čini da
+je zadatak pretežak, ne zadržavajte se predugo na njemu, već pokušajte da
+riješite sljedeći. Na neriješene zadatke se vratite kasnije. Očekuje se da su
+svi zadaci od sedmog do petnaestog detaljno riješeni. Rješenja treba da
+sadrže sve korake koji vode do rezultata.
+Test mora biti popunjen hemijskom olovkom,
+a grafitnu olovku možete koristiti za crtanje.
+Ukoliko pogriješite, prekrižite i rješavajte ponovo.
+Ako ste zadatak riješili na više načina, nedvosmisleno označite koje se
+rješenje boduje. Kad završite sa rješavanjem, provjerite svoje odgovore.
+Zadatak će se vrednovati sa 0 bodova ako je:
+ 	netačan
+ 	zaokruženo više ponuđenih odgovora
+ 	nečitko i nejasno napisan
+Želimo vam puno uspjeha!
+MAJ, ŠKOLSKE 2023/2024. GODINE
+MATEMATIKA
+
+-- 1 of 20 --
+
+
+
+-- 2 of 20 --
+
+P R A Z N A 	S T R A N A
+
+-- 3 of 20 --
+
+4
+ 	Kvadrat zbira: 2	2	2 2	)	( 	b	b	a	a	b	a 	+	+	=	+
+ 	Kvadrat razlike: 2	2	2 2	)	( 	b	b	a	a	b	a 	+	−	=	−
+ 	Razlika kvadrata: 	)	(	)	(2	2 b	a	b	a	b	a 	−	+	=	−
+ 	Množenje stepena jednakih osnova: n	m	n	m a	a	a +
+=	⋅
+ 	Dijeljenje stepena jednakih osnova: n	m	n	m a	a	a −
+=	:
+ 	Korijen proizvoda: 	b	a	b	a 	⋅	=
+ 	Korijen količnika: 	b	a	b	a 	:	: 	=
+ 	Pitagorina teorema: 2	2	2 b	a	c 	+	=
+(c – dužina hipotenuze, a i b – dužine kateta)
+ 	Površina trougla: 2	2	2
+c	b	a 	h	c	h	b	h	a
+P 	=	=	=
+(a, b i c – dužine stranica, 	b	a h	h , 	i 	c	h – dužine odgovarajućih visina)
+ 	Površina i visina jednakostraničnog trougla: 4
+32
+a
+P = 	, 2
+3	a
+h =
+(a – dužina stranice)
+ 	Površina paralelograma: 	b	a 	h	b	h	a	P 	⋅	=	⋅	=
+(a i b – dužine stranica, 	a	h 	i 	b	h – dužine visina)
+ 	Površina romba: 2
+2	1 d	d
+P ⋅
+=
+(d 1 i d2 – dužine dijagonala)
+ 	Površina trapeza: 	h
+b	a
+P 	⋅
++
+= 2
+(a i b – dužine osnovica, h – dužina visine)
+ 	Obim kružnice: O = 2rπ, Površina kruga: P = r2π
+(r – dužina poluprečnika)
+FORMULE
+
+-- 4 of 20 --
+
+5
+ 	Površina kocke: 2
+6a	P =
+(a – dužina ivice)
+ 	Zapremina kocke: 3
+a	V =
+(a – dužina ivice)
+ 	Površina kvadra: 	)	(	2 	c	b	c	a	b	a	P 	+	+	=
+(a, b i c – dužine ivica)
+ 	Zapremina kvadra: 	c	b	a	V =
+(a, b i c – dužine ivica)
+Oznake: B – površina baze, M – površina omotača i H – dužina visine
+ 	Površina prizme: 	M	B	P 	+	= 2
+ 	Zapremina prizme: 	H	B	V 	⋅	=
+ 	Površina piramide: 	M	B	P 	+	=
+ 	Zapremina piramide : 	H	B	V 	⋅	= 3
+1
+ 	Površina valjka: P = 2B + M = 2rπ(r+H)
+(r – dužina poluprečnika osnove)
+ 	Zapremina valjka: V = B · H = r 2πH
+(r – dužina poluprečnika osnove)
+ 	Površina kupe: P = B + M = rπ(r+s)
+(r – dužina poluprečnika osnove i s – dužina izvodnice)
+ 	Zapremina kupe: V = 3
+1 B · H = 3
+1 r 2πH
+(r – dužina poluprečnika osnove)
+FORMULE
+
+-- 5 of 20 --
+
+6
+U sljedećim zadacima zaokružite slovo ispred tačnog odgovora.
+1. 	Koju vrijednost ima 	16 	100	+ 	?
+A. 	14
+B. 	29 	2
+C. 	2 	29
+D. 	18
+1 bod
+2. 	Čemu je jednako 	( 	)	8 2 	3 	2	a 	b 	b	− 	− 	?
+A. 	16 	5	a 	b	−
+B. 	16 	24	a 	b	−
+C. 	16 	26	a 	b	−
+D. 	16 	26	a 	b	+
+1 bod
+3. 	Kada se razlomak 7
+8 zapiše kao decimalan broj, dobija se:
+A. 	Konačan decimalni broj sa dvije decimale
+B. 	Konačan decimalni broj sa tri decimale
+C. 	Beskonačan i periodičan decimalni broj
+D. 	Beskonačan i neperiodičan decimalni broj
+1 bod
+4. 	Koji broj NE PRIPADA skupu rješenje nejednačine 1 	5 	0	x	− 	> 	?
+A. 	1	−
+B. 1
+3
+−
+C. 	0
+D. 1
+3
+1 bod
+
+-- 6 of 20 --
+
+7
+5. 	Koja od datih formula odgovara grafiku funkcije sa slike?
+A. 	6 	2	y 	x	=	− 	+
+B. 	6 	2	y 	x	= 	−
+C. 	6 	2	x 	y	=	− 	+
+D. 	6 	2	x 	y	= 	−
+1 bod
+6. 	Kolika je površina neosjenčenog dijela pravougaonika sa slike?
+7 cm
+4 cm
+3 cm
+5 cm
+A. 	12 cm2
+B. 	23 cm2
+C. 	29 cm2
+D. 	35 cm2
+1 bod
+
+-- 7 of 20 --
+
+8
+Zadatke koji slijede rješavajte postupno. Bodovi se dodjeljuju na
+osnovu tačne postavke, postupka rješavanja i rezultata koji slijedi iz
+konkretnog rada.
+7. 	Izračunajte:
+Napomena: biće priznata samo rješenja sa postupkom rada.
+a) 27 89	⋅ 	=
+1 bod
+b) 1 	5
+: 1
+4 	6
+ 	
+− 	=	 	
+ 	
+1 bod
+c) 	( 	)
+3
+1,5 	8 	2,9
+5
+− 	+ 	+ − 	+ 	=
+1 bod
+
+-- 8 of 20 --
+
+9
+8. 	Marija je sa dvije prijateljice otišla u bioskop. Imale su ukupno 52,5 eura. Tri karte
+su plaćene 13,5 eura, a kupljena su i tri ista pakovanja kokica. Ostalo im je 32,4 eura.
+Izračunajte koliko košta jedno pakovanje kokica.
+Rješenje:
+2 boda
+
+-- 9 of 20 --
+
+10
+9. 	Uprostite izraz 	( 	)( 	) 2
+2 3 	1 	3 	1 	18	x 	x 	x	− 	− 	+ 	+ 	.
+Rješenje:
+2 boda
+
+-- 10 of 20 --
+
+11
+10. 	U Amelinom dvorištu žive četiri mačke. Kupila im je hranu koja je dovoljna za 12
+dana, a kad je došla iz prodavnice vidjela je da je njen brat donio još dvije mačke.
+Za koliko dana će imati hrane ako svakoj mački daje istu količinu svakog dana?
+Rješenje:
+3 boda
+
+-- 11 of 20 --
+
+12
+11. 	Cijena kompjutera je 1200 €. Za plaćanje gotovinom se odobrava popust od 15%.
+Koliko je koštao kompjuter plaćen gotovinom?
+Rješenje:
+2 boda
+
+-- 12 of 20 --
+
+13
+12. 	Riješite jednačinu 	( 	)	4 	5 	0, 2 100	x − 	= 	⋅ 	.
+Rješenje:
+2 boda
+
+-- 13 of 20 --
+
+14
+13. Iskra je odlučila da posadi ruže na svom travnjaku kružnog oblika poluprečnika 10 m.
+Na svaki kvadratni metar će posaditi dvije sadnice. Koliko joj je sadnica potrebno?
+(Računajte da je 	3,14	π = 	.)
+2 boda
+
+-- 14 of 20 --
+
+15
+14. 	Izračunajte obim jednakokrakog trapeza na slici.
+6 cm
+9 cm
+4 cm
+Rješenje:
+2 boda
+
+-- 15 of 20 --
+
+16
+15. 	Na gornju osnovu kocke je stavljena pravilna četvorostrana piramida čija je osnova
+podudarna osnovi kocke. Koristeći podatke sa skice, izračunajte zapreminu dobijenog
+tijela.
+6 cm
+6 cm
+Rješenje:
+2 boda
+
+-- 16 of 20 --
+
+17
+
+-- 17 of 20 --
+
+18
+
+-- 18 of 20 --
+
+
+
+-- 19 of 20 --
+
+
+
+-- 20 of 20 --
+

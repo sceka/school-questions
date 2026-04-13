@@ -1,0 +1,242 @@
+FIZIKA
+EKSTERNA PROVJERA ZNANJA NA KRAJU III CIKLUSA OSNOVNE ŠKOLE
+APRIL 2019.GOD.
+UPUTSTVO ZA BODOVANJE
+Napomene:
+ Pridržavajte se predloženog uputstva za bodovanje kako bi svi učenici bili na isti način
+ocijenjeni.
+ Ne ispravljajte i ne dopunjujte zadatke već bodujte samo ono što je napisano.
+ Zadatke otvorenog tipa učenici bi trebalo da rješavaju postupno, kao i da pravilno
+zapisuju jedinice mjere. Učenici mogu tokom rada brojne vrijednosti zaokružiti na dvije
+decimale pa to morate uzeti u ubzir prilikom ocjenjivanja.
+ Prilikom rješavanja zadataka, za vrijednost ubrzanje slobodnog pada pri površini
+Zemlje umjesto g= 9,81 m/s2 učenici često koriste g= 10 m/s2, pa time prave grešku u
+izračunavanju brojne vrijednosti. Ukoliko je postupak rješavanja tačan može se i brojna
+vrijednost dobijena na ovaj način način uzeti kao tačna.
+ Prilikom rješavanja zadataka otvorenog tipa, kada učenici treba da daju kratak
+odgovor, greške u pravopisu i gramatici treba zanemariti, osim ako su takve da utiču
+na tačno rješenje.
+ Ukoliko je učenik napisao tačno rješenje zadatka otvorenog tipa a ono ne slijedi iz
+tačnog postupka, rješenje se ne priznaje.
+ Ukoliko je učenik radio zadatak na neki drugi ispravan način koji nije predviđen
+datom shemom vrednujte ga sa maksimalnim brojem bodova.
+ Ukoliko je učenik rješevao zadatak otvorenog tipa na više mjesta i načina a nije
+nedvosmislemo označio koje rješenje ocjenjivač treba da boduje, tada bodujte prvo
+rješenje tj. prvi način.
+Učenikov rad mora biti napisan hemijskom olovkom. Samo skice i grafici mogu biti nacrtani
+grafitnom olovkom.
+Zadatak vrednujte sa nula bodova ako je:
+- netačan ili nije rađen
+- zaokruženo više ponuđenih odgovora
+- nečitko i nejasno napisan
+- rješenje napisano grafitnom olovkom
+Maksimalan broj bodova u ovom testu je 30.
+Netačno riješen zadatak ne donosi negativne bodove
+.
+
+-- 1 of 6 --
+
+2
+Rješenja sa uputstvom za bodovanjem
+1.
+C. 3,5m
+s
+Tačan odgovor 2 boda__________________________________________________________
+2.
+B. 0,9 N
+Tačan odgovor 2 boda____________________________________________________________
+3.
+D.	1 2μC	q 	 ,	2 2μC	q 
+Tačan odgovor 2 boda___________________________________________________________
+4.
+B.
+Tačan odgovor 2 boda____________________________________________________________
+5.
+Tvrdnja Tačna Netačna
+A. Na kuglu 4. djeluje sila potiska najvećeg inteziteta X
+B. Na kuglu 3. djeluje sila potiska najmanjeg inteziteta X
+C. Na kuglu 1. i 2. djeluju sile potiska jednakog inteziteta X
+D. Na sve kugle djeluju sile potiska jednakog inteziteta X
+Tri tačna odgovora 1 bod
+Četiri tačna odgovora 2 boda_____________________________________________________
+
+-- 2 of 6 --
+
+3
+6.
+Tri tačna odgovora 1 bod
+Četiri tačna odgovora 2 boda_____________________________________________________
+7.
+Longitudinalni talas
+Tačan odgovor 1 bod_____________________________________________________________
+8.
+1. provođenje
+2. strujanje (konvekcija)
+3. zračenje
+Za dva tačna odgovora 1 bod
+Za tri tačna odgovora 2 boda______________________________________________________
+9.
+Za dva tačna odgovora 1 bod
+Za tri tačna odgovora 2 boda______________________________________________________
+Tvrdnja Tačna Netačna
+A.	 		5,0 0,1 cm	l  	 X
+B.	 		5,00 0,01 cm	l  	 X
+C.	 		5,0 1 mm	l  	 X
+D.	 		50,0 0,1 mm	l  	 X
+Stvaran (realan) x
+Prividan
+(imaginaran)
+Uspravan
+Izvrnut x
+Uvećan x
+Umanjen
+
+-- 3 of 6 --
+
+4
+10.
+4m	R 
+Tačan odgovor 1 bod_____________________________________________________________
+11.
+2 	2
+2 	2 2
+2 	2
+2 	5 2
+325 dm 3, 25 m
+415 cm 4,5 10 m
+28325 mm 0, 028325 m
+0,8 km 8 10 m
+
+
+ 
+
+ 
+Tri tačna odgovora 1 bod
+Četiri tačna odgovora 2 boda_____________________________________________________
+12.
+0
+1
+1
+0
+1
+2
+1
+m
+40 s
+m
+10 s
+5s
+m
+6 s
+125 m.................1 bod
+2
+o
+v
+v
+t
+v v
+a t
+at
+S v t
+
+
+
+
+ 
+  
+2
+2
+2 2 2
+7 s
+m
+10 s
+70 m...................1 bod
+t
+v
+S v t
+
+
+  
+1 2 195m..........................1bod	S S	 
+Ukupno 3 boda___________________________________________________
+
+-- 4 of 6 --
+
+5
+13..
+.............1bod
+P UI
+E
+P E UIt
+t
+
+  
+148..............1bodu
+u
+E
+E nUIt n UIt
+   
+Za tačno urađen zadatak 2 boda___________________________________________________
+14.
+1
+1
+2
+2
+2
+2
+l
+T g
+l
+T g
+
+
+
+
+1	1
+2 2
+1 2
+1	2
+2 2
+1
+2
+..........1bod
+2
+2 .......1bod
+4................1bod
+l	T
+T l
+T T
+l	T
+T l
+l
+l
+
+
+
+
+Za tačno urađen zadatak 3 boda___________________________________________________
+15.
+3
+3 2
+.............1bod
+kg m
+1000 1m 9,81 10 m
+m s
+98,1kJ.........................1 bod
+p
+p
+p
+E mgh Vgh
+E
+E
+	 
+   
+
+
+-- 5 of 6 --
+
+6
+Za tačno urađen zadatak 2 boda___________________________________________________
+
+-- 6 of 6 --
+

@@ -1,0 +1,233 @@
+FIZIKA
+EKSTERNA PROVJERA ZNANJA NA KRAJU III CIKLUSA OSNOVNE ŠKOLE
+APRIL 2022.GOD.
+UPUTSTVO ZA BODOVANJE
+Napomene:
+ Pridržavajte se predloženog uputstva za bodovanje kako bi svi učenici bili na isti način
+ocijenjeni.
+ Ne ispravljajte i ne dopunjujte zadatke već bodujte samo ono što je napisano.
+ Zadatke otvorenog tipa učenici bi trebalo da rješavaju postupno, kao i da pravilno
+zapisuju jedinice mjere. Učenici mogu tokom rada brojne vrijednosti zaokružiti na dvije
+decimale pa to morate uzeti u ubzir prilikom ocjenjivanja.
+ Prilikom rješavanja zadataka, za vrijednost ubrzanje slobodnog pada pri površini
+Zemlje umjesto g= 9,81 m/s2 učenici često koriste g= 10 m/s2, pa time prave grešku u
+izračunavanju brojne vrijednosti. Ukoliko je postupak rješavanja tačan može se i brojna
+vrijednost dobijena na ovaj način način uzeti kao tačna.
+ Prilikom rješavanja zadataka otvorenog tipa, kada učenici treba da daju kratak
+odgovor, greške u pravopisu i gramatici treba zanemariti, osim ako su takve da utiču
+na tačno rješenje.
+ Ukoliko je učenik napisao tačno rješenje zadatka otvorenog tipa a ono ne slijedi iz
+tačnog postupka, rješenje se ne priznaje.
+ Ukoliko je učenik radio zadatak na neki drugi ispravan način koji nije predviđen
+datom shemom vrednujte ga sa maksimalnim brojem bodova.
+ Ukoliko je učenik rješevao zadatak otvorenog tipa na više mjesta i načina a nije
+nedvosmislemo označio koje rješenje ocjenjivač treba da boduje, tada bodujte prvo
+rješenje tj. prvi način.
+Učenikov rad mora biti napisan hemijskom olovkom. Samo skice i grafici mogu biti nacrtani
+grafitnom olovkom.
+Zadatak vrednujte sa nula bodova ako je:
+- netačan ili nije rađen
+- zaokruženo više ponuđenih odgovora
+- nečitko i nejasno napisan
+- rješenje napisano grafitnom olovkom
+Maksimalan broj bodova u ovom testu je 30.
+Netačno riješen zadatak ne donosi negativne bodove
+.
+
+-- 1 of 6 --
+
+2
+Rješenja sa uputstvom za bodovanje
+1.
+C. 20 s
+Tačan odgovor 2 boda__________________________________________________________
+2.
+A. poveća dva puta
+Tačan odgovor 2 boda____________________________________________________________
+3.
+B.
+Tačan odgovor 2 boda___________________________________________________________
+4.
+C. umanjen, obrnut i realan
+Tačan odgovor 2 boda____________________________________________________________
+5.
+Napomena
+Prihvatiti svako tačno ređanja supstance po vrijednostima gustine.
+Tačno ređanje 1 bod_____________________________________________________________
+1
+3
+2
+4
+
+-- 2 of 6 --
+
+3
+6.
+Tvrdnja Tačna Netačna
+A. Prostiranjem talasa prenose se djelići supstance. X
+B. Prostiranjem talasa prenosi se energija kroz sredinu. X
+C. Period oscilovanja talasa nije isti kao period oscilovanja izvora. X
+D. Talas i sredina u kojoj se prostire osciluju istom frekvancijom. X
+E. Talas se prostire zbog međusobnog djelovanja čestica sredine. X
+Tri tačna odgovora 1 bod
+Četiri tačna odgovora 2 boda
+Pet tačnih odgovora 3 boda______________________________________________________
+7.
+Pri kontaktu dva različito zagrijana tijela:
+Tvrdnja Tačna Netačna
+A. količina toplote koju odaje toplije tijelo, jednaka je količini
+toplote koju dobija hladnije tijelo X
+B. toplota prelazi sa tijela niže temperature na tijelo više
+temperature. X
+C. količina toplote koju prima toplije tijelo jednaka je količini
+toplote koju predaje hladnije tijelo. X
+D. toplota spontano prelazi sa tijela više na tijelo niže
+temperture X
+Tri tačna odgovora 1 bod
+Četiri tačna odgovora 2 boda______________________________________________________
+8.
+Međunarodni sistem jedinica
+Tačan odgovor 1 bod_____________________________________________________________
+9.
+Unutrašnji otpor izvora/ unutrašnji otpor
+Tačan odgovor 1 bod_____________________________________________________________
+
+-- 3 of 6 --
+
+4
+10.
+pravolinijska (prava linija).
+Tačan odgovor 1 bod_____________________________________________________________
+11.
+fazni prelaz
+Tačan odgovor 1 bod_____________________________________________________________
+12.
+X -hemijski element (jezgo hemijskog elementa)
+Z -redni broj (broj protona)
+A- maseni broj jezgra
+Tačan odgovor 1 bod_____________________________________________________________
+13.
+A.
+² ² ²
+144N² 256N²
+20N .1bod
+R F F
+R
+R
+ 
+ 
+ 
+₁ ₂
+B.
+Tačno nacrtana slike 1 bod
+Za tačno urađen zadatak 2 boda___________________________________________________
+
+-- 4 of 6 --
+
+5
+14.
+2 2
+......1bod
+.....1bod
+m m
+6000 kg 0,8 0,04 6000kg 9,81
+s s
+7154,4N=7,15kN.....1bod
+tr
+tr
+ma F F
+F ma F
+F ma mg
+F
+F
+
+ 
+ 
+ 
+    
+
+Prihvata se i rješnje	=7,2kN	F	 , ako je učenik koristio za	2
+m
+10 s
+g 
+Za tačno urađen zadatak 3 boda___________________________________________________
+15.
+ 
+ 
+ 	
+ 	
+2
+1 2
+2
+2 2
+1 2
+2 2 2 2
+2	2 2 2
+2
+	6	2
+9
+2	2
+3
+.....1bod
+4
+.....1bod
+1 15
+1 .
+16 16	4
+2 10 C	15 Nm
+9 10
+16 C 0,5m
+135 10 0,13N......1bod
+q
+F k r
+q
+F k r
+F F F
+q q q q
+F k k k k
+r r r	r
+F
+F
+
+
+
+
+  
+ 
+      	 
+ 
+
+  
+   
+Za tačno urađen zadatak 3 boda___________________________________________________
+16.
+3
+..............1bod
+12 10 Wb 0, 4 T......1bod
+0,15m 0, 20m
+
+  
+
+
+ 
+  
+ 
+B S
+B S
+B a b
+Za tačno urađen zadatak 2 boda___________________________________________________
+
+-- 5 of 6 --
+
+6
+17.
+90 55 3 .	5 ...1bod	
+   
+35	
+ 	 
+.. . d	70 . 1bo	
+ 	 
+Za tačno urađen zadatak 1 boda___________________________________________________
+
+-- 6 of 6 --
+

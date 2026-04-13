@@ -1,65 +1,88 @@
-import Image from "next/image";
+import Link from "next/link";
+
+import { Card, CardDescription, CardTitle } from "@/components/ui/card";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+    <main className="min-h-screen bg-[radial-gradient(circle_at_top_left,_rgba(45,212,191,0.16),_transparent_30%),linear-gradient(180deg,_#f8fafc_0%,_#eef2f7_100%)] px-4 py-8 sm:px-6 lg:px-8">
+      <div className="mx-auto flex max-w-7xl flex-col gap-10">
+        <section className="rounded-[2.5rem] border border-white/80 bg-white/82 p-8 shadow-[0_28px_90px_-50px_rgba(15,23,42,0.45)] backdrop-blur sm:p-12">
+          <div className="grid gap-10 lg:grid-cols-[1.3fr_0.9fr] lg:items-end">
+            <div className="space-y-6">
+              <p className="text-xs font-semibold uppercase tracking-[0.32em] text-slate-500">
+                School Questions
+              </p>
+              <div className="space-y-4">
+                <h1 className="max-w-4xl text-4xl font-semibold leading-tight tracking-tight text-slate-950 sm:text-6xl">
+                  Zvanični PDF testovi za eksterni, bez haosa i bez komplikacija.
+                </h1>
+                <p className="max-w-2xl text-lg leading-8 text-slate-600">
+                  Jednostavan frontend za pregled svih godina iz maternjeg,
+                  matematike i engleskog, sa lokalnim bilješkama i označavanjem
+                  završenih PDF-ova.
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-3">
+                <Link
+                  href="/login"
+                  className="btn-primary rounded-full px-6 py-3 text-sm font-semibold"
+                >
+                  Otvori login
+                </Link>
+                <Link
+                  href="/student"
+                  className="btn-secondary rounded-full px-6 py-3 text-sm font-semibold"
+                >
+                  Student dashboard
+                </Link>
+              </div>
+            </div>
+            <Card className="space-y-4 bg-slate-950 text-white">
+              <CardTitle className="text-white">Svedeno na ono što stvarno treba</CardTitle>
+              <CardDescription className="text-slate-300">
+                Fokus je sada samo na testovima, PDF preview-u i jednostavnom
+                praćenju šta je završeno.
+              </CardDescription>
+              <div className="grid gap-3 text-sm text-slate-200">
+                <div className="rounded-2xl bg-white/8 p-4">
+                  3 glavna predmeta su skupljena na jednom mjestu.
+                </div>
+                <div className="rounded-2xl bg-white/8 p-4">
+                  Login radi bez baze, samo kroz browser.
+                </div>
+                <div className="rounded-2xl bg-white/8 p-4">
+                  Notes i završeni PDF-ovi se čuvaju lokalno.
+                </div>
+              </div>
+            </Card>
+          </div>
+        </section>
+
+        <section className="grid gap-6 lg:grid-cols-3">
+          {[
+            {
+              title: "Login",
+              description:
+                "Jedan studentski nalog, bez baze i bez dodatnih korisničkih uloga.",
+            },
+            {
+              title: "PDF arhiva",
+              description:
+                "Preview i originalni PDF za sve dostupne godine iz tri glavna predmeta.",
+            },
+            {
+              title: "Lokalni progres",
+              description:
+                "Završeno i notes ostaju sačuvani u browseru, bez servera.",
+            },
+          ].map((item) => (
+            <Card key={item.title} className="space-y-3">
+              <CardTitle>{item.title}</CardTitle>
+              <CardDescription>{item.description}</CardDescription>
+            </Card>
+          ))}
+        </section>
+      </div>
+    </main>
   );
 }

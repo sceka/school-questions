@@ -1,0 +1,235 @@
+1
+FIZIKA
+EKSTERNA PROVJERA ZNANJA NA KRAJU III CIKLUSA OSNOVNE ŠKOLE
+MAJ 2015.GOD.
+UPUTSTVO ZA BODOVANJE
+Napomene:
+ Pridržavajte se predloženog uputstva za bodovanje kako bi svi učenici bili na isti način
+ocijenjeni.
+ Ne ispravljajte i ne dopunjujte zadatke već bodujte samo ono što je napisano.
+ Zadatke otvorenog tipa učenici bi trebalo da rješavaju postupno, kao i da pravilno
+zapisuju jedinice mjere. Učenici mogu tokom rada brojne vrijednosti zaokružiti na dvije
+decimale pa to morate uzeti u ubzir prilikom ocjenjivanja.
+ Prilikom rješavanja zadataka, za vrijednost ubrzanje slobodnog pada pri površini
+Zemlje umjesto g= 9,81 m/s2 učenici često koriste g= 10 m/s2, pa time prave grešku u
+izračunavanju brojne vrijednosti. Ukoliko je postupak rješavanja tačan može se i brojna
+vrijednost dobijena na ovaj način način uzeti kao tačna.
+ Prilikom rješavanja zadataka otvorenog tipa, kada učenici treba da daju kratak
+odgovor, greške u pravopisu i gramatici treba zanemariti, osim ako su takve da utiču
+na tačno rješenje.
+ Ukoliko je učenik napisao tačno rješenje zadatka otvorenog tipa a ono ne slijedi iz
+tačnog postupka, rješenje se ne priznaje.
+ Ukoliko je učenik radio zadatak na neki drugi ispravan način koji nije predviđen
+datom shemom vrednujte ga sa maksimalnim brojem bodova.
+ Ukoliko je učenik rješevao zadatak otvorenog tipa na više mjesta i načina a nije
+nedvosmislemo označio koje rješenje ocjenjivač treba da boduje, tada bodujte prvo
+rješenje tj. prvi način.
+Učenikov rad mora biti napisan hemijskom olovkom. Samo skice i grafici mogu biti nacrtani
+grafitnom olovkom.
+Zadatak vrednujte sa nula bodova ako je:
+- netačan ili nije rađen
+- zaokruženo više ponuđenih odgovora
+- nečitko i nejasno napisan
+- koriščen pribor koji nije dozvoljen
+Maksimalan broj bodova u ovom testu je 29.
+Netačno riješen zadatak ne donosi negativne bodove.
+
+-- 1 of 6 --
+
+2
+Rješenja sa uputstvom za bodovanjem
+1.
+C. 12 s
+Tačan odgovor 2 boda__________________________________________________________
+2.
+D. težnja tijela da zadrži prvobitno stanje
+Tačan odgovor 2 boda____________________________________________________________
+3.
+D. 400
+Tačan odgovor 2 boda___________________________________________________________
+4.
+A. desne ruke
+Tačan odgovor 2 boda____________________________________________________________
+5.
+A. prvo i treće
+Tačan odgovor 2 boda____________________________________________________________
+6.
+Tačno Netačno
+sila x
+put x
+brzina x
+ubrzanje x
+vrijeme x
+Četiri tačna odgovora 1 bod.
+Pet tačnih odgovora 2 boda_____________________________________________________
+
+-- 2 of 6 --
+
+3
+7.
+Sila trenja klizanja Slila trenja kotrljanja
+Tačan odgovor 1 bod________________________________________________________
+8.
+4 2 3 1 5
+Tačno ređanje 1 boda__________________________________________________________
+9.
+Elektrolitima i gasovitim sredinama
+Tačan odgovor 1 bod___________________________________________________________
+10.
+T 7K
+T t
+t 7 C........................1bod
+30 C 7 C 37 C...............1bod
+ 
+  
+ 
+   
+Tačno riješen zadatak2 boda________________________________________________
+11.
+s 10m
+m
+v 0,05 s
+s
+v t
+s
+t ................................1bod
+v
+10m
+t 200s..................1bod
+m
+0,05 s
+
+
+
+
+ 
+Tačno urađen zadatak 2 boda______________________________________________________
+>
+
+-- 3 of 6 --
+
+4
+12.
+3 2
+p gh
+kg m
+p 750 9,81 1m 7357,5Pa...........................1bod
+m s
+ 
+   
+Prihvata se i rjšenje p= 7500 Pa
+2
+F
+p s
+F
+s ....................................1bod
+p
+7,3575
+s 0,001m ................1bod
+7357,5
+
+
+ 
+Tačno urađen zadatak 3 boda______________________________________________________
+13.
+Način I:
+0
+s
+s
+s
+v v
+V 2
+m m
+20 0 m	s sV 10 ..........................1bod
+2 s
+m
+s v t 10 10s 100m................1bod
+s
+
+
+
+
+    
+Način II:
+ 	
+0
+2
+2
+2
+2
+v v
+a t
+m m
+20 0 m	s sa 2 .................1bod
+10s s
+a t
+s 2
+m
+2 10s
+sS 100m..............1bod
+2
+
+
+
+ 
+
+
+
+ 
+
+-- 4 of 6 --
+
+5
+Način III:
+Računati put direktno kao površinu ispod grafika funkcije V(t):
+v t
+s ................................1bod
+2
+m
+20 10s
+ss 100m........1bod
+2
+
+
+
+ 
+Tačno urađen zadatak 2boda______________________________________________________
+14.
+A. Gornja ploča naelekrisana je pozitivno, a donja negativno..............................1 bod
+B.
+15
+4
+19
+F 5 10 N N
+E 3,125 10 ..........................1bod
+e 1,6 10 C C
+
+
+
+   
+
+C.
+4 3	N
+U E d 3,125 10 25 10 m 781,25V......................1bod
+C
+
+      
+Tačno urađen zadatak 3 boda_____________________________________________________
+15.
+q 0,36kC 360C
+t 2 min 120s
+360C	q
+I ...................................1bod
+t 120s
+ 
+ 
+ 
+I 3A...................................1bod	
+Tačno urađen zadatak 2 boda______________________________________________________
+
+-- 5 of 6 --
+
+6
+
+-- 6 of 6 --
+

@@ -1,0 +1,306 @@
+QERSHOR, VITIT MËSIMOR 2022-2023
+MATEMATIKË
+UDHËZIM
+KOHA PËR ZGJIDHJEN E TESTIT: 70 MINUTA
+Mjetet e punës: lapsi grafit dhe goma, lapsi kimik, veglat gjeometrike.
+Nuk lejohet përdorimi i llogaritësit elektronik (digitronit) dhe korrektorit.
+Me kujdes lexoni udhëzimin.
+Mos e hapni testin dhe mos filloni me zgjidhjen e detyrave pa ju dhënë leje mësimdhënësi
+kujdestar. Testi përmban 15 detyra. Gjatë punës mund të shfrytëzoni formulat që janë dhënë
+në faqen 4 dhe 5. Lexoni me kujdes detyrat dhe mendoni para se t’i zgjedhni atë. Nëse detyra
+ju duket tepër e vështirë, mos humbni shumë kohë në të, por tentoni ta zgjidhni detyrën tjetër
+vijuese. Në detyrat e pazgjedhura kthehuni më vonë.
+Testi duhet të plotësohet me lapsin kimik, kurse lapsin e thjeshtë mund ta përdorni gjatë
+vizatimit dhe gjatë punës. Nëse gaboni, vizojeni atë dhe punojeni përsëri. Nëse detyrën e keni
+punuar në më shumë mënyra, shënojeni të qartë versionin që duhet vlerësuar.
+Kur t’i kryeni zgjidhjet, vërtetoni përgjigjet tuaja.
+Detyra do të vlerësohet me 0 pikë nëse:
+►është e pasaktë
+►janë rrethuar më shumë përgjigje të ofruara
+►është e palexueshme dhe nuk është e qartë
+►zgjidhja është shkruar me laps të thjeshtë
+Ju dëshirojmë sukses të plotë!
+
+-- 1 of 20 --
+
+
+
+-- 2 of 20 --
+
+F A Q J A 	E 	Z B R A Z Ë T
+
+-- 3 of 20 --
+
+4
+▪ 	Katrori i shumës: 2	2	2 2	)	( 	b	b	a	a	b	a 	+	+	=	+
+▪ 	Katrori i ndryshimit: 2	2	2 2	)	( 	b	b	a	a	b	a 	+	−	=	−
+▪ 	Ndryshimi i katrorëve: 	)	(	)	(2	2 b	a	b	a	b	a
+▪ 	Shumëzimi i fuqive me baza të njëjta: n	m	n	m a	a	a +
+=	⋅
+▪ 	Pjesëtimi i fuqive me baza të njëjta: n	m	n	m a	a	a −
+=	:
+▪ 	Rrënja e prodhimit: 	b	a	b	a 	⋅	=
+▪ 	Rrënja e herësit: 	b	a	b	a 	:	: 	=
+▪ 	Teorema e Pitagorës: 2	2	2 b	a	c 	+	=
+(c – gjatësia e hipotenuzës, a i b – gjatësia e katetave)
+▪ 	Sipërfaqja e trekëndëshit: S 2	2	2
+c	b	a 	h	c	h	b	h	a
+P 	=	=	=
+(a, b dhe c – gjatësia e brinjëve, 	b	a h	h , 	dhe 	c	h – gjatësitë e lartësive përkatëse)
+▪ 	Sipërfaqja dhe lartësia e trekëndëshit barabrinjës 2 3
+4
+= a
+S 	, 2
+3	a
+h =
+(a – gjatësia e brinjës)
+▪ 	Sipërfaqja e paralelogramit: S 	b	a 	h	b	h	a	P 	⋅	=	⋅	=
+(a dhe b – gjatësitë e brinjëve, 	a	h 	dhe 	b	h – gjatësitë e lartësive)
+▪ 	Sipërfaqja e rombit: S 2
+2	1 d	d
+P ⋅
+=
+(d1 dhe d2 – gjatësitë e diagonaleve)
+▪ 	Sipërfaqja e trapezit: S 	h
+b	a
+P 	⋅
++
+= 2
+(a dhe b – gjatësitë e bazave, h – gjatësia e lartësisë)
+▪ 	Perimetri i rrethit: P = 2r�, Sipërfaqja e rrethit: S = r2�
+(r – gjatësia e rrezes)
+FORMULAT
+
+-- 4 of 20 --
+
+5
+▪ 	Sipërfaqja e kubit: S 2
+6a	P =
+(a – gjatësia e brinjës)
+▪ 	Vëllimi i kubit: 3
+a	V =
+(a – gjatësia e brinjës)
+▪ 	Sipërfaqja e kuadrit (kuboidit): S 	)	(	2 	c	b	c	a	b	a	P 	+	+	=
+(a, b dhe c – gjatësitë e brinjëve)
+▪ 	Vëllimi i kuadrit (kuboidit): 	c	b	a	V =
+(a, b dhe c – gjatësitë e brinjëve)
+Shenjat: B – sipërfaqja e bazës, M – sipërfaqja e mbështjellësit dhe H – gjatësia e
+lartësisë
+▪ 	Sipërfaqja e prizmit: S 	M	B	P 	+	= 2
+▪ 	Vëllimi prizmit: 	⋅	=
+▪ 	Sipërfaqja piramidës: S 	M	B	P 	+	=
+▪ 	Vëllimi piramidës : 	H	B	V 	⋅	= 3
+1
+▪ 	Sipërfaqja cilindrit: S = 2B + M = 2r�(r+H)
+(r – gjatësia e rrezes së bazës)
+▪ 	Vëllimi cilindrit: V = B · H = r2�H
+(r – gjatësia e rrezes së bazës)
+▪ 	Sipërfaqja konit: S = B + M = r�(r+s)
+(r – gjatësia e rrezes së bazës dhe s – gjatësia e përftueses-gjeneratrisës)
+▪ 	Vëllimi konit: V = 3
+1 B · H = 3
+1 r2�H
+(r – gjatësia e rrezes së bazës)
+FORMULAT
+
+-- 5 of 20 --
+
+6
+Në detyrat në vijim rrethoni shkronjën para përgjigjes së saktë.
+1. 	Cili nga numrat e dhënë është pjesëtuesi më i madh i përbashkët i numrave 42, 126 dhe 210?
+A. 	2
+B. 	3
+C. 	6
+D. 	9
+1 pikë
+2. 	Sa herë është numri 77,77 më i madh se numri 7,7?
+A. 	10
+B. 	10,1
+C. 	11
+D. 	70,07
+1 pikë
+3. 	Mario gjatë sezonit ka dhënë me qira disa çadra në plazh. Më poshtë janë të
+dhënat mbi numrin e çadrave për 4 ditë të dhëna (të pa dhëna) me qira në raport me
+numrin e përgjithshëm të çadrave të plazhit.
+Të hënën: 2
+3 janë dhënë me qira
+Të martën: 1
+2 janë dhënë me qira
+Të mërkurën: 3
+4 nuk janë dhënë me qira
+Të enjten: 2
+5 nuk janë dhënë me qira
+Cilën ditë kanë dhënë më së shumti çadra?
+A. 	Të hënën
+B. 	Të martën
+C. 	Të mërkurën
+D. 	Të enjten
+1 pikë
+
+-- 6 of 20 --
+
+7
+4. 	Cili nga shënimet e mëposhtëm është i vërtetë?
+A. 	( 	)3
+0, 2 	0, 06	=
+B. 	( 	)3
+0,3 	0, 27	=
+C. 	( 	)2
+1, 2 	2, 40	=
+D. 	( 	)2
+2,5 	6, 25	=
+1 pikë
+5. 	Cilit nga grafikët e dhënë i përket pika A(2, 5)?
+A. 	y1
+B. 	y2
+C. 	y3
+D. 	y4
+1 pikë
+
+-- 7 of 20 --
+
+8
+6. 	Cili nga segmentet e dhënë është hipotenuza e trekëndëshit DAC?
+A. 	AD
+B. 	AC
+C. 	CD
+D. 	AM
+1 pikë
+
+-- 8 of 20 --
+
+9
+Detyrat në vazhdim të zgjidhen me ecuri. Pikat grumbullohen në bazë të formulimit
+të saktë, ecurisë së zgjidhjes dhe rezultatit, që rrjedh nga puna korrekte.
+7. 	Njehsoni vlerën e shprehjes.
+Vërejtje: do të pranohet vetëm zgjidhja që rrjedh nga puna me ecuri.
+a) 1 	1
+5 	2
+2 	4
+− 	=
+Zgjidhje:
+1 pikë
+b) 5 	7
+2 	8
+− 	− =
+− 	+
+Zgjidhje:
+1 pikë
+c) ( 	)	288 	300 :12	− 	=
+Zgjidhje:
+1 pikë
+
+-- 9 of 20 --
+
+10
+8. 	Thjeshtoni shprehjen ( 	)( 	) 	( 	)2
+3 	3 	3	a 	a 	a	− 	+ 	+ 	− 	.
+Zgjidhje:
+2 pikë
+
+-- 10 of 20 --
+
+11
+9. 	Bileta për koncert është 60 euro. Organizatori ofron 25% ulje, nëse biletat blihen
+një muaj më herët dhe 10% ulje nëse bileta blihet një javë më herët. Ana e ka ble
+biletën një muajt më herët, Jetmiri një javë më herët, kurse Mimoza në ditën e
+koncertit. Sa kanë shpenzuar ata të tre për bileta?
+Zgjidhje:
+3 pikë
+
+-- 11 of 20 --
+
+12
+10. 	Zgjidhni inekuacionin 1 1
+4
+x x
+− − 	< 	.
+Zgjidhje:
+3 pikë
+
+-- 12 of 20 --
+
+13
+11. 	Lorena në shitoren e suvenireve ka ble 4 magnete dhe 2 filxhanë që kanë kushtuar
+së bashku 40 euro. Filxhani është 3 herë më i shtrenjtë se magneti. Sa kushton filxhani dhe
+sa kushton magneti?
+Zgjidhje:
+3 pikë
+
+-- 13 of 20 --
+
+14
+12. 	Në një hulumtim, të anketuarit janë përgjigjur në pyetje çfarë punojnë gjatë kohës së
+lirë. Përgjigjet e tyre janë paraqitur në diagramet me shtylla në vazhdim.
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+100
+N u m r i
+ 
+i p ë r g j i g j e v e
+P ë r g j i g j e 	t ë 	z g j e d h u r a
+Lexoj
+librin Ushtoj 	Shikoj TV 	Përcjelli
+rrjetet
+sociale
+Qëndroj
+në natyrë
+R e z u l t a t e t 	e 	h u l u m t i m i t
+a) Sa njerëz kanë marrë pjesë në anketim?
+Përgjigje: __________________________________________________
+1 pikë
+b) Shënoni në tabelë dy nga aktivitetet që janë zgjedhur më së pakti dhe sa të anketuar i kanë
+zgjedhur ato aktivitete.
+Përgjigjet 	Numri i përgjigjeve 
+1 pikë
+
+-- 14 of 20 --
+
+15
+13. 	Duke përdorur të dhënat nga skica, njehsoni sipërfaqen e figurës së dhënë.
+5 cm
+10 cm
+6 cm
+3 cm
+15 cm
+Zgjidhje:
+3 pikë
+
+-- 15 of 20 --
+
+16
+14. 	Njehsoni sipërfaqen e piramidës së drejtë të rregull trekëndore, ashtu që brinja e bazës ka
+gjatësinë 10 cm, kurse lartësia e faqes anësore ka gjatësinë 12 cm.
+2 pikë
+Zgjidhje:
+
+-- 16 of 20 --
+
+17
+15. 	Perimetri i bazës së cilindrit është 16πcm2, kurse lartësia është për 4 cm më e madhe se
+rrezja e bazës. Njehsoni vëllimin e tij.
+Zgjidhje:
+3 pikë
+
+-- 17 of 20 --
+
+18
+
+-- 18 of 20 --
+
+
+
+-- 19 of 20 --
+
+
+
+-- 20 of 20 --
+

@@ -1,0 +1,224 @@
+FIZIKA
+EKSTERNA PROVJERA ZNANJA NA KRAJU III CIKLUSA OSNOVNE ŠKOLE
+JUN, 2016.GOD.
+UPUTSTVO ZA BODOVANJE
+Napomene:
+ Pridržavajte se predloženog uputstva za bodovanje kako bi svi učenici bili na isti način
+ocijenjeni.
+ Ne ispravljajte i ne dopunjujte zadatke već bodujte samo ono što je napisano.
+ Zadatke otvorenog tipa učenici bi trebalo da rješavaju postupno, kao i da pravilno
+zapisuju jedinice mjere. Učenici mogu tokom rada brojne vrijednosti zaokružiti na dvije
+decimale pa to morate uzeti u ubzir prilikom ocjenjivanja.
+ Prilikom rješavanja zadataka, za vrijednost ubrzanje slobodnog pada pri površini
+Zemlje umjesto g= 9,81 m/s2 učenici često koriste g= 10 m/s2, pa time prave grešku u
+izračunavanju brojne vrijednosti. Ukoliko je postupak rješavanja tačan može se i brojna
+vrijednost dobijena na ovaj način način uzeti kao tačna.
+ Prilikom rješavanja zadataka otvorenog tipa, kada učenici treba da daju kratak
+odgovor, greške u pravopisu i gramatici treba zanemariti, osim ako su takve da utiču
+na tačno rješenje.
+ Ukoliko je učenik napisao tačno rješenje zadatka otvorenog tipa a ono ne slijedi iz
+tačnog postupka, rješenje se ne priznaje.
+ Ukoliko je učenik radio zadatak na neki drugi ispravan način koji nije predviđen
+datom shemom vrednujte ga sa maksimalnim brojem bodova.
+ Ukoliko je učenik rješevao zadatak otvorenog tipa na više mjesta i načina a nije
+nedvosmislemo označio koje rješenje ocjenjivač treba da boduje, tada bodujte prvo
+rješenje tj. prvi način.
+Učenikov rad mora biti napisan hemijskom olovkom. Samo skice i grafici mogu biti nacrtani
+grafitnom olovkom.
+Zadatak vrednujte sa nula bodova ako je:
+- netačan ili nije rađen
+- zaokruženo više ponuđenih odgovora
+- nečitko i nejasno napisan
+- koriščen pribor koji nije dozvoljen
+Maksimalan broj bodova u ovom testu je 30.
+Netačno riješen zadatak ne donosi negativne bodove.
+
+-- 1 of 6 --
+
+Rješenja sa uputstvom za bodovanje
+1.
+D. 6,25 cm
+Tačan odgovor 2 boda__________________________________________________________
+2.
+A. 36 MJ
+Tačan odgovor 2 boda____________________________________________________________
+3.
+C. 78,48 m
+Tačan odgovor 2 boda___________________________________________________________
+4.
+Fizička veličina Tačno Netačno
+dužina x
+površina x
+termodinamička
+temperatura
+x
+težina x
+gustina x
+Četiri tačna odgovora 1 bod.
+Pet tačnih odgovora 2 boda_____________________________________________________
+5.
+Da bi u električnom provodniku bilo struje potrebno je da:
+Tvrdnja Tačno Netačno
+se na njegovim krajevima neprekidno održava
+razlika potencijala
+x
+se u njemu održava stalno električno polje x
+u njemu nema slobodnih naelektrisanja x
+je napon na njegovim krajevima jednak nuli x
+Tri tačna odgovora 1 bod.
+Četiri tačna odgovora 2 boda_____________________________________________________
+
+-- 2 of 6 --
+
+6.
+A E D C B
+Tačno ređanje 1 boda__________________________________________________________
+7.
+5	2,5	 3
+8 4 1
+40 10 3
+Za dvije tačno izračunate vrijednosti 1 bod
+Za tri tačno izračunate vrijednosti 2 boda_________________________________________
+8.
+A. atmosferskog pritiska (prihvata se i odgovor pritisak)
+B. vremena
+Za svaki tačan odgovor 1 bod
+Ukupno 2 boda________________________________________________
+9.
+Pol A označava južni pol magneta.
+Tačan odgovor 1 bod________________________________________________________
+10.
+Potencijal date tačke pola je 3V. 		3V	 
+Tačan odgovor 1 bod___________________________________________________________
+11.
+p
+p v pot. v
+t
+v t
+t v 3 3
+F Q.............................1bod
+3
+F gV g V
+4
+Q gV
+3
+g V gV..............1bod
+4
+kg kg	3 3
+1000 750 ...........1bod
+4 m 4 m
+
+   
+ 
+  
+     
+Tačno riješen zadatak 3 boda________________________________________________
+
+-- 3 of 6 --
+
+12.
+2
+2
+2
+2 10
+2
+E Ek Ep
+m v
+E mgh.........................1bod
+2
+km m
+950 263, 89
+h s
+m
+263, 89 m	sE 190000kg 10 6000m 1, 8 10 J 18 GJ...........1bod
+2 s
+ 
+
+ 
+
+ 
+ 
+ 	      
+ 
+ 
+ 
+Tačno riješen zadatak 2 boda________________________________________________
+13.
+Fe k x
+Fe
+k ..............................................1bod
+x
+10N
+k 0, 1m
+N
+k 100 ....................................1bod
+m
+ 
+
+
+
+Tačno riješen zadatak 2 boda________________________________________________
+14.
+1 2
+1 1 1
+A. Re R R
+1 1 1 Re 1, 2 ............1bod
+Re 3 2
+ 
+    
+ 
+e
+U
+B. I 8, 33A...................1bod
+R
+ 
+1
+1
+2
+1
+U 10V
+C. I 3, 33A
+R 3
+U 10V
+I 5A..............................1bod
+R 2
+  
+
+  
+
+Tačno riješen zadatak 3 boda________________________________________________
+
+-- 4 of 6 --
+
+15.
+ 		2 1
+2 1
+2
+2
+Q m c T
+Q m c T T .......................1bod
+Q
+T T
+m c
+2000J
+T 293K...............1bod
+J
+1kg 1900 kgK
+T 1, 05K 293K 294, 05K...........1bod
+   
+   
+ 
+
+ 
+
+  
+Priznati odgovor ako učenik koristiti skalu Celzijusa i dobije rezultat:
+2	t 1,05 C 20 C 21,05 C	  
+Tačno urađen zadatak 3 boda______________________________________________________
+
+-- 5 of 6 --
+
+
+
+-- 6 of 6 --
+

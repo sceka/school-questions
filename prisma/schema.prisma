@@ -1,0 +1,784 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum Subject {
+  NATIVE_LANGUAGE
+  MATHEMATICS
+  ENGLISH
+}
+
+enum TaskType {
+  MULTIPLE_CHOICE
+  SHORT_ANSWER
+  OPEN_RESPONSE
+  NUMERIC_ANSWER
+  FILL_IN_BLANK
+  MATCHING
+  READING_COMPREHENSION
+  WRITING
+  VOCABULARY
+  GRAMMAR_TRANSFORMATION
+  ESSAY
+  READING_TASK
+  WRITING_REFLECTION
+  ORAL_RETELLING
+  REVISION_TASK
+}
+
+enum AnswerFormat {
+  SINGLE_OPTION
+  MULTIPLE_OPTION
+  FREE_TEXT
+  NUMERIC
+  MATCHING_MAP
+  ESSAY_TEXT
+  ORAL_SUMMARY
+}
+
+enum CognitiveLevel {
+  RECALL
+  UNDERSTAND
+  APPLY
+  ANALYZE
+  EVALUATE
+  CREATE
+}
+
+enum Difficulty {
+  EASY
+  MEDIUM
+  HARD
+}
+
+enum PlanStatus {
+  PENDING
+  IN_PROGRESS
+  COMPLETED
+  SKIPPED
+}
+
+enum AttemptStatus {
+  STARTED
+  SUBMITTED
+  EVALUATED
+  SKIPPED
+  EXPIRED
+}
+
+enum ExplanationType {
+  CANONICAL_SHORT
+  CANONICAL_DETAILED
+  STEP_BY_STEP
+  RULE
+  MISCONCEPTION_OPTION
+  ATTEMPT_FEEDBACK
+  TOPIC_REMEDIATION
+  MINI_LESSON
+}
+
+enum ExplanationScope {
+  QUESTION
+  OPTION
+  ATTEMPT
+  TOPIC
+}
+
+enum WeaknessSeverity {
+  LOW
+  MEDIUM
+  HIGH
+  CRITICAL
+}
+
+enum UserRole {
+  STUDENT
+  GUARDIAN
+  CONTENT_ADMIN
+  SUPER_ADMIN
+}
+
+enum PracticeSource {
+  DAILY_PLAN
+  WEEKLY_ASSESSMENT
+  EXAM_SIMULATION
+  REVIEW
+  MANUAL
+}
+
+enum LearningTaskKind {
+  QUESTION_TASK
+  READING_TASK
+  WRITING_REFLECTION_TASK
+  ORAL_RETELLING_TASK
+  REVISION_TASK
+}
+
+enum AssessmentStatus {
+  DRAFT
+  READY
+  IN_PROGRESS
+  COMPLETED
+  CANCELLED
+}
+
+enum ImportJobStatus {
+  PENDING
+  RUNNING
+  COMPLETED
+  FAILED
+}
+
+enum ImportJobType {
+  SUBJECTS
+  TOPICS
+  EXAMS
+  QUESTIONS
+  EXPLANATIONS
+  FULL_DATASET
+}
+
+enum AuditAction {
+  CREATED
+  UPDATED
+  ACTIVATED
+  DEACTIVATED
+  IMPORTED
+  LINKED
+  REVIEWED
+  DELETED
+}
+
+enum SessionStatus {
+  PENDING
+  ACTIVE
+  COMPLETED
+  ABANDONED
+}
+
+model User {
+  id             String       @id @default(cuid())
+  email          String       @unique
+  passwordHash   String
+  fullName       String
+  role           UserRole
+  isActive       Boolean      @default(true)
+  lastLoginAt    DateTime?
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @updatedAt
+  studentProfile StudentProfile?
+  guardianLinks  GuardianStudentLink[] @relation("GuardianLinks")
+  authSessions   AuthSession[]
+  importJobs     ImportJob[]  @relation("ImportUploadedBy")
+  auditLogs      AuditLog[]   @relation("AuditActor")
+}
+
+model AuthSession {
+  id         String    @id @default(cuid())
+  userId     String
+  tokenHash  String    @unique
+  expiresAt  DateTime
+  createdAt  DateTime  @default(now())
+  lastSeenAt DateTime?
+  ipAddress  String?
+  userAgent  String?
+  revokedAt  DateTime?
+  user       User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, expiresAt])
+}
+
+model StudentProfile {
+  id                    String               @id @default(cuid())
+  userId                String               @unique
+  gradeLevel            Int                  @default(9)
+  timezone              String               @default("Europe/Podgorica")
+  dailyTargetMinutes    Int                  @default(45)
+  streakCount           Int                  @default(0)
+  lastActiveDate        DateTime?            @db.Date
+  focusTopicId          String?
+  focusSetAt            DateTime?
+  preferredName         String?
+  onboardingCompletedAt DateTime?
+  createdAt             DateTime             @default(now())
+  updatedAt             DateTime             @updatedAt
+  user                  User                 @relation(fields: [userId], references: [id], onDelete: Cascade)
+  focusTopic            Topic?               @relation("StudentFocusTopic", fields: [focusTopicId], references: [id], onDelete: SetNull)
+  guardianLinks         GuardianStudentLink[]
+  dailyPlans            DailyPlan[]
+  practiceSessions      PracticeSession[]
+  attempts              Attempt[]
+  attemptAttachments    AttemptAttachment[]
+  weakTopicSnapshots    WeakTopicSnapshot[]
+  weeklyAssessments     WeeklyAssessment[]
+  examSimulations       ExamSimulation[]
+}
+
+model GuardianStudentLink {
+  id                String         @id @default(cuid())
+  guardianId        String
+  studentId         String
+  relationshipLabel String?
+  createdAt         DateTime       @default(now())
+  guardian          User           @relation("GuardianLinks", fields: [guardianId], references: [id], onDelete: Cascade)
+  student           StudentProfile @relation(fields: [studentId], references: [id], onDelete: Cascade)
+
+  @@unique([guardianId, studentId])
+  @@index([studentId])
+}
+
+model SubjectCatalog {
+  id           String          @id @default(cuid())
+  code         Subject         @unique
+  name         String
+  shortLabel   String
+  description  String?
+  displayOrder Int             @default(0)
+  isActive     Boolean         @default(true)
+  createdAt    DateTime        @default(now())
+  updatedAt    DateTime        @updatedAt
+  topics       Topic[]
+  exams        Exam[]
+  questionGroups QuestionGroup[]
+  questions    Question[]
+
+  @@map("subjects")
+}
+
+model Topic {
+  id                     String                 @id @default(cuid())
+  subjectId              String
+  parentId               String?
+  code                   String?
+  slug                   String
+  name                   String
+  normalizedName         String
+  depth                  Int                    @default(0)
+  description            String?
+  gradeTags              Int[]
+  frequencyWeight        Float                  @default(1)
+  remediationLesson      String?
+  isActive               Boolean                @default(true)
+  metadata               Json?
+  createdAt              DateTime               @default(now())
+  updatedAt              DateTime               @updatedAt
+  subject                SubjectCatalog         @relation(fields: [subjectId], references: [id], onDelete: Restrict)
+  parent                 Topic?                 @relation("TopicHierarchy", fields: [parentId], references: [id], onDelete: SetNull)
+  children               Topic[]                @relation("TopicHierarchy")
+  aliases                TopicAlias[]
+  primaryQuestions       Question[]             @relation("PrimaryTopicQuestions")
+  secondaryQuestionMaps  QuestionSecondaryTopic[]
+  explanations           Explanation[]          @relation("TopicExplanations")
+  explanationLinks       ExplanationLink[]      @relation("TopicExplanationLinks")
+  dailyPlanItems         DailyPlanItem[]
+  weakTopicSnapshots     WeakTopicSnapshot[]
+  weeklyAssessmentItems  WeeklyAssessmentItem[]
+  examSimulationItems    ExamSimulationItem[]
+  focusedByStudents      StudentProfile[]       @relation("StudentFocusTopic")
+
+  @@unique([subjectId, slug])
+  @@index([subjectId, normalizedName])
+  @@index([parentId])
+}
+
+model TopicAlias {
+  id             String   @id @default(cuid())
+  topicId         String
+  alias           String
+  normalizedAlias String
+  createdAt       DateTime @default(now())
+  topic           Topic    @relation(fields: [topicId], references: [id], onDelete: Cascade)
+
+  @@unique([topicId, normalizedAlias])
+  @@index([normalizedAlias])
+}
+
+model Exam {
+  id               String         @id @default(cuid())
+  subjectId        String
+  title            String
+  year             Int?
+  season           String?
+  isOfficial       Boolean        @default(true)
+  durationMinutes  Int?
+  sourcePdfUrl     String?
+  markingSchemeUrl String?
+  metadata         Json?
+  createdAt        DateTime       @default(now())
+  updatedAt        DateTime       @updatedAt
+  subject          SubjectCatalog @relation(fields: [subjectId], references: [id], onDelete: Restrict)
+  sections         ExamSection[]
+  questionGroups   QuestionGroup[]
+  questions        Question[]
+
+  @@index([subjectId, year])
+}
+
+model ExamSection {
+  id            String       @id @default(cuid())
+  examId        String
+  title         String
+  description   String?
+  displayOrder  Int
+  targetMinutes Int?
+  taskType      TaskType?
+  metadata      Json?
+  createdAt     DateTime     @default(now())
+  updatedAt     DateTime     @updatedAt
+  exam          Exam         @relation(fields: [examId], references: [id], onDelete: Cascade)
+  questionGroups QuestionGroup[]
+  questions     Question[]
+
+  @@unique([examId, displayOrder])
+}
+
+model QuestionGroup {
+  id            String         @id @default(cuid())
+  subjectId     String
+  examSectionId String?
+  sourceExamId  String?
+  title         String?
+  leadText      String?
+  sharedPassage String?
+  instructions  String?
+  mediaUrl      String?
+  metadata      Json?
+  isActive      Boolean        @default(true)
+  createdAt     DateTime       @default(now())
+  updatedAt     DateTime       @updatedAt
+  subject       SubjectCatalog @relation(fields: [subjectId], references: [id], onDelete: Restrict)
+  examSection   ExamSection?   @relation(fields: [examSectionId], references: [id], onDelete: SetNull)
+  sourceExam    Exam?          @relation(fields: [sourceExamId], references: [id], onDelete: SetNull)
+  questions     Question[]
+
+  @@index([subjectId, examSectionId])
+}
+
+model Question {
+  id                   String                  @id @default(cuid())
+  subjectId            String
+  sourceExamId         String?
+  sourceExamSectionId  String?
+  sourceQuestionNumber String?
+  questionGroupId      String?
+  topicId              String
+  gradeFoundation      Int
+  taskType             TaskType
+  answerFormat         AnswerFormat
+  cognitiveLevel       CognitiveLevel
+  difficulty           Difficulty
+  originalText         String
+  normalizedPrompt     String
+  canonicalAnswer      String?
+  referenceAnswer      Json?
+  points               Decimal                 @default(1) @db.Decimal(5, 2)
+  estimatedDurationSec Int?
+  frequencyWeight      Float                   @default(1)
+  sourcePdfUrl         String?
+  markingSchemeUrl     String?
+  isOfficial           Boolean                 @default(true)
+  isActive             Boolean                 @default(true)
+  metadata             Json?
+  createdAt            DateTime                @default(now())
+  updatedAt            DateTime                @updatedAt
+  subject              SubjectCatalog          @relation(fields: [subjectId], references: [id], onDelete: Restrict)
+  sourceExam           Exam?                   @relation(fields: [sourceExamId], references: [id], onDelete: SetNull)
+  sourceExamSection    ExamSection?            @relation(fields: [sourceExamSectionId], references: [id], onDelete: SetNull)
+  questionGroup        QuestionGroup?          @relation(fields: [questionGroupId], references: [id], onDelete: SetNull)
+  topic                Topic                   @relation("PrimaryTopicQuestions", fields: [topicId], references: [id], onDelete: Restrict)
+  secondaryTopics      QuestionSecondaryTopic[]
+  options              QuestionOption[]
+  explanations         Explanation[]           @relation("QuestionExplanations")
+  explanationLinks     ExplanationLink[]       @relation("QuestionExplanationLinks")
+  dailyPlanItems       DailyPlanItem[]
+  attempts             Attempt[]
+  attemptAttachments   AttemptAttachment[]
+  weeklyAssessmentItems WeeklyAssessmentItem[]
+  examSimulationItems  ExamSimulationItem[]
+
+  @@unique([sourceExamId, sourceQuestionNumber])
+  @@index([subjectId, taskType, difficulty, isActive])
+  @@index([topicId, difficulty, isActive])
+}
+
+model QuestionSecondaryTopic {
+  questionId String
+  topicId    String
+  createdAt  DateTime @default(now())
+  question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  topic      Topic    @relation(fields: [topicId], references: [id], onDelete: Cascade)
+
+  @@id([questionId, topicId])
+  @@index([topicId])
+}
+
+model QuestionOption {
+  id               String           @id @default(cuid())
+  questionId       String
+  optionKey        String
+  text             String
+  normalizedValue  String?
+  isCorrect        Boolean          @default(false)
+  sortOrder        Int
+  misconceptionTag String?
+  metadata         Json?
+  createdAt        DateTime         @default(now())
+  updatedAt        DateTime         @updatedAt
+  question         Question         @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  explanations     Explanation[]    @relation("OptionExplanations")
+  explanationLinks ExplanationLink[] @relation("OptionExplanationLinks")
+
+  @@unique([questionId, optionKey])
+  @@index([questionId, sortOrder])
+}
+
+model Explanation {
+  id                String            @id @default(cuid())
+  type              ExplanationType
+  scope             ExplanationScope
+  questionId        String?
+  questionOptionId  String?
+  topicId           String?
+  title             String?
+  shortText         String?
+  detailedText      String?
+  stepsJson         Json?
+  ruleText          String?
+  commonMistakesText String?
+  triggerPattern    Json?
+  aiFallbackPrompt  String?
+  isActive          Boolean           @default(true)
+  createdAt         DateTime          @default(now())
+  updatedAt         DateTime          @updatedAt
+  question          Question?         @relation("QuestionExplanations", fields: [questionId], references: [id], onDelete: SetNull)
+  questionOption    QuestionOption?   @relation("OptionExplanations", fields: [questionOptionId], references: [id], onDelete: SetNull)
+  topic             Topic?            @relation("TopicExplanations", fields: [topicId], references: [id], onDelete: SetNull)
+  links             ExplanationLink[]
+  feedbackAttempts  Attempt[]         @relation("FeedbackExplanation")
+
+  @@index([scope, type, isActive])
+  @@index([questionId])
+  @@index([questionOptionId])
+  @@index([topicId])
+}
+
+model ExplanationLink {
+  id               String          @id @default(cuid())
+  explanationId    String
+  questionId       String?
+  questionOptionId String?
+  topicId          String?
+  label            String?
+  sortOrder        Int             @default(0)
+  metadata         Json?
+  createdAt        DateTime        @default(now())
+  explanation      Explanation     @relation(fields: [explanationId], references: [id], onDelete: Cascade)
+  question         Question?       @relation("QuestionExplanationLinks", fields: [questionId], references: [id], onDelete: SetNull)
+  questionOption   QuestionOption? @relation("OptionExplanationLinks", fields: [questionOptionId], references: [id], onDelete: SetNull)
+  topic            Topic?          @relation("TopicExplanationLinks", fields: [topicId], references: [id], onDelete: SetNull)
+
+  @@index([explanationId, sortOrder])
+  @@index([questionId])
+  @@index([questionOptionId])
+  @@index([topicId])
+}
+
+model DailyPlan {
+  id                    String          @id @default(cuid())
+  studentId             String
+  date                  DateTime        @db.Date
+  totalEstimatedMinutes Int             @default(0)
+  engineVersion         String
+  notes                 String?
+  status                PlanStatus      @default(PENDING)
+  generatedAt           DateTime        @default(now())
+  completedAt           DateTime?
+  student               StudentProfile  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  items                 DailyPlanItem[]
+  practiceSessions      PracticeSession[]
+
+  @@unique([studentId, date])
+  @@index([studentId, status])
+}
+
+model DailyPlanItem {
+  id                       String            @id @default(cuid())
+  dailyPlanId              String
+  displayOrder             Int
+  subject                  Subject
+  topicId                  String?
+  questionId               String?
+  taskKind                 LearningTaskKind  @default(QUESTION_TASK)
+  taskType                 TaskType?
+  difficulty               Difficulty
+  estimatedDurationMinutes Int
+  selectionReason          String
+  priorityScore            Float?
+  sourceFrequencyWeight    Float?
+  status                   PlanStatus        @default(PENDING)
+  completedAt              DateTime?
+  skippedAt                DateTime?
+  metadata                 Json?
+  dailyPlan                DailyPlan         @relation(fields: [dailyPlanId], references: [id], onDelete: Cascade)
+  topic                    Topic?            @relation(fields: [topicId], references: [id], onDelete: SetNull)
+  question                 Question?         @relation(fields: [questionId], references: [id], onDelete: SetNull)
+  practiceSessions         PracticeSession[]
+
+  @@unique([dailyPlanId, displayOrder])
+  @@index([dailyPlanId, status])
+  @@index([topicId])
+  @@index([questionId])
+}
+
+model PracticeSession {
+  id                    String                @id @default(cuid())
+  studentId             String
+  dailyPlanId           String?
+  dailyPlanItemId       String?
+  weeklyAssessmentId    String?
+  weeklyAssessmentItemId String?
+  examSimulationId      String?
+  examSimulationItemId  String?
+  source                PracticeSource
+  subject               Subject?
+  status                SessionStatus         @default(PENDING)
+  startedAt             DateTime              @default(now())
+  endedAt               DateTime?
+  totalQuestions        Int                   @default(0)
+  answeredQuestions     Int                   @default(0)
+  totalAwardedPoints    Decimal               @default(0) @db.Decimal(8, 2)
+  totalPossiblePoints   Decimal               @default(0) @db.Decimal(8, 2)
+  metadata              Json?
+  student               StudentProfile        @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  dailyPlan             DailyPlan?            @relation(fields: [dailyPlanId], references: [id], onDelete: SetNull)
+  dailyPlanItem         DailyPlanItem?        @relation(fields: [dailyPlanItemId], references: [id], onDelete: SetNull)
+  weeklyAssessment      WeeklyAssessment?     @relation(fields: [weeklyAssessmentId], references: [id], onDelete: SetNull)
+  weeklyAssessmentItem  WeeklyAssessmentItem? @relation(fields: [weeklyAssessmentItemId], references: [id], onDelete: SetNull)
+  examSimulation        ExamSimulation?       @relation(fields: [examSimulationId], references: [id], onDelete: SetNull)
+  examSimulationItem    ExamSimulationItem?   @relation(fields: [examSimulationItemId], references: [id], onDelete: SetNull)
+  attempts              Attempt[]
+  attemptAttachments    AttemptAttachment[]
+
+  @@index([studentId, startedAt])
+  @@index([dailyPlanId])
+  @@index([weeklyAssessmentId])
+  @@index([examSimulationId])
+}
+
+model Attempt {
+  id                   String           @id @default(cuid())
+  studentId            String
+  questionId           String
+  sessionId            String
+  rawAnswer            Json?
+  normalizedAnswer     String?
+  selectedOptionIds    String[]
+  correctness          Boolean?
+  awardedPoints        Decimal          @default(0) @db.Decimal(8, 2)
+  possiblePoints       Decimal          @default(0) @db.Decimal(8, 2)
+  startedAt            DateTime         @default(now())
+  submittedAt          DateTime?
+  durationMs           Int?
+  skipped              Boolean          @default(false)
+  hintsUsed            Int              @default(0)
+  confidenceRating     Int?
+  misconceptionTags    String[]
+  feedbackSummary      String?
+  feedbackDetailed     String?
+  explanationShown     Boolean          @default(false)
+  status               AttemptStatus    @default(STARTED)
+  source               PracticeSource
+  evaluationPayload    Json?
+  evaluationVersion    String?
+  feedbackExplanationId String?
+  student              StudentProfile   @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  question             Question         @relation(fields: [questionId], references: [id], onDelete: Restrict)
+  session              PracticeSession  @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  feedbackExplanation  Explanation?     @relation("FeedbackExplanation", fields: [feedbackExplanationId], references: [id], onDelete: SetNull)
+  attachments          AttemptAttachment[]
+
+  @@index([studentId, questionId, submittedAt])
+  @@index([sessionId])
+  @@index([studentId, source, submittedAt])
+}
+
+model AttemptAttachment {
+  id          String         @id @default(cuid())
+  attemptId   String
+  studentId   String
+  sessionId   String
+  questionId  String
+  fileName    String
+  storageKey  String         @unique
+  publicUrl   String
+  mimeType    String
+  byteSize    Int
+  createdAt   DateTime       @default(now())
+  attempt     Attempt        @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  student     StudentProfile @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  session     PracticeSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  question    Question       @relation(fields: [questionId], references: [id], onDelete: Cascade)
+
+  @@index([attemptId, createdAt])
+  @@index([studentId, createdAt])
+  @@index([sessionId])
+  @@index([questionId])
+}
+
+model WeakTopicSnapshot {
+  id                  String            @id @default(cuid())
+  studentId           String
+  topicId             String
+  subject             Subject
+  accuracy            Float             @default(0)
+  attemptCount        Int               @default(0)
+  correctCount        Int               @default(0)
+  consecutiveIncorrect Int              @default(0)
+  reviewIntervalDays  Int               @default(2)
+  lastPracticedAt     DateTime?
+  nextReviewAt        DateTime?
+  overdueSince        DateTime?
+  severity            WeaknessSeverity  @default(LOW)
+  skipCount           Int               @default(0)
+  confidenceProxy     Float?
+  capturedAt          DateTime          @default(now())
+  metadata            Json?
+  student             StudentProfile    @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  topic               Topic             @relation(fields: [topicId], references: [id], onDelete: Cascade)
+
+  @@unique([studentId, topicId])
+  @@index([studentId, subject, severity])
+  @@index([nextReviewAt])
+}
+
+model WeeklyAssessment {
+  id                    String               @id @default(cuid())
+  studentId             String
+  weekStartDate         DateTime             @db.Date
+  status                AssessmentStatus     @default(DRAFT)
+  generatedAt           DateTime             @default(now())
+  startedAt             DateTime?
+  completedAt           DateTime?
+  engineVersion         String
+  durationMinutes       Int                  @default(45)
+  recommendationSummary String?
+  reportJson            Json?
+  student               StudentProfile       @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  items                 WeeklyAssessmentItem[]
+  practiceSessions      PracticeSession[]
+
+  @@unique([studentId, weekStartDate])
+  @@index([studentId, status])
+}
+
+model WeeklyAssessmentItem {
+  id                       String            @id @default(cuid())
+  weeklyAssessmentId       String
+  displayOrder             Int
+  subject                  Subject
+  topicId                  String?
+  questionId               String?
+  taskKind                 LearningTaskKind  @default(QUESTION_TASK)
+  taskType                 TaskType?
+  difficulty               Difficulty
+  estimatedDurationMinutes Int
+  pointsPossible           Decimal           @default(1) @db.Decimal(8, 2)
+  selectionReason          String
+  status                   PlanStatus        @default(PENDING)
+  metadata                 Json?
+  weeklyAssessment         WeeklyAssessment  @relation(fields: [weeklyAssessmentId], references: [id], onDelete: Cascade)
+  topic                    Topic?            @relation(fields: [topicId], references: [id], onDelete: SetNull)
+  question                 Question?         @relation(fields: [questionId], references: [id], onDelete: SetNull)
+  practiceSessions         PracticeSession[]
+
+  @@unique([weeklyAssessmentId, displayOrder])
+  @@index([weeklyAssessmentId, status])
+}
+
+model ExamSimulation {
+  id              String               @id @default(cuid())
+  studentId       String
+  title           String?
+  scheduledFor    DateTime?
+  status          AssessmentStatus     @default(DRAFT)
+  generatedAt     DateTime             @default(now())
+  startedAt       DateTime?
+  completedAt     DateTime?
+  durationMinutes Int                  @default(90)
+  blueprintJson   Json?
+  reportJson      Json?
+  engineVersion   String
+  student         StudentProfile       @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  items           ExamSimulationItem[]
+  practiceSessions PracticeSession[]
+
+  @@index([studentId, status])
+}
+
+model ExamSimulationItem {
+  id                       String            @id @default(cuid())
+  examSimulationId         String
+  displayOrder             Int
+  subject                  Subject
+  topicId                  String?
+  questionId               String?
+  taskKind                 LearningTaskKind  @default(QUESTION_TASK)
+  taskType                 TaskType?
+  difficulty               Difficulty
+  estimatedDurationMinutes Int
+  pointsPossible           Decimal           @default(1) @db.Decimal(8, 2)
+  selectionReason          String
+  status                   PlanStatus        @default(PENDING)
+  metadata                 Json?
+  examSimulation           ExamSimulation    @relation(fields: [examSimulationId], references: [id], onDelete: Cascade)
+  topic                    Topic?            @relation(fields: [topicId], references: [id], onDelete: SetNull)
+  question                 Question?         @relation(fields: [questionId], references: [id], onDelete: SetNull)
+  practiceSessions         PracticeSession[]
+
+  @@unique([examSimulationId, displayOrder])
+  @@index([examSimulationId, status])
+}
+
+model ImportJob {
+  id               String           @id @default(cuid())
+  type             ImportJobType
+  status           ImportJobStatus  @default(PENDING)
+  sourceName       String
+  sourceChecksum   String?
+  payloadPath      String?
+  summaryJson      Json?
+  conflictLog      Json?
+  errorMessage     String?
+  startedAt        DateTime?
+  finishedAt       DateTime?
+  uploadedByUserId String?
+  createdAt        DateTime         @default(now())
+  uploadedBy       User?            @relation("ImportUploadedBy", fields: [uploadedByUserId], references: [id], onDelete: SetNull)
+  auditLogs        AuditLog[]
+
+  @@index([status, type, createdAt])
+  @@index([sourceChecksum])
+}
+
+model AuditLog {
+  id          String      @id @default(cuid())
+  actorUserId String?
+  action      AuditAction
+  entityType  String
+  entityId    String
+  before      Json?
+  after       Json?
+  metadata    Json?
+  importJobId String?
+  createdAt   DateTime    @default(now())
+  actor       User?       @relation("AuditActor", fields: [actorUserId], references: [id], onDelete: SetNull)
+  importJob   ImportJob?  @relation(fields: [importJobId], references: [id], onDelete: SetNull)
+
+  @@index([entityType, entityId])
+  @@index([createdAt])
+}

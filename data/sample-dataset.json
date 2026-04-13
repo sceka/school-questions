@@ -1,0 +1,58 @@
+{
+  "subjects": [
+    {
+      "code": "NATIVE_LANGUAGE",
+      "name": "Maternji jezik",
+      "shortLabel": "Jezik"
+    },
+    {
+      "code": "MATHEMATICS",
+      "name": "Matematika",
+      "shortLabel": "Mat"
+    },
+    {
+      "code": "ENGLISH",
+      "name": "Engleski jezik",
+      "shortLabel": "Eng"
+    }
+  ],
+  "topics": [
+    {
+      "subject": "MATHEMATICS",
+      "slug": "linearne-jednacine",
+      "name": "Linearne jednačine",
+      "gradeTags": [7, 8, 9]
+    },
+    {
+      "subject": "ENGLISH",
+      "slug": "reported-speech",
+      "name": "Reported speech",
+      "gradeTags": [8, 9]
+    }
+  ],
+  "questions": [
+    {
+      "subject": "MATHEMATICS",
+      "topicSlug": "linearne-jednacine",
+      "sourceQuestionNumber": "1",
+      "taskType": "NUMERIC_ANSWER",
+      "answerFormat": "NUMERIC",
+      "difficulty": "MEDIUM",
+      "cognitiveLevel": "APPLY",
+      "gradeFoundation": 8,
+      "originalText": "Riješi jednačinu: 3x - 5 = 16.",
+      "normalizedPrompt": "Riješi jednačinu 3x - 5 = 16.",
+      "canonicalAnswer": "7",
+      "points": 2
+    }
+  ],
+  "explanations": [
+    {
+      "scope": "QUESTION",
+      "type": "STEP_BY_STEP",
+      "sourceQuestionNumber": "1",
+      "shortText": "Prvo izoluj x, zatim podijeli.",
+      "detailedText": "Dodaj 5 na obje strane pa podijeli sa 3."
+    }
+  ]
+}
