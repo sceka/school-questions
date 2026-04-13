@@ -10,8 +10,8 @@ import {
 
 export function FrontendLoginForm() {
   const router = useRouter();
-  const [email, setEmail] = useState(FRONTEND_STUDENT.email);
-  const [password, setPassword] = useState(FRONTEND_STUDENT.password);
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
   const [error, setError] = useState<string | null>(null);
 
   const submit = (event: React.FormEvent<HTMLFormElement>) => {

@@ -2,7 +2,6 @@ import Link from "next/link";
 
 import { FrontendLoginForm } from "@/components/auth/frontend-login-form";
 import { Card, CardDescription, CardTitle } from "@/components/ui/card";
-import { FRONTEND_STUDENT } from "@/lib/frontend-auth";
 
 export default function LoginPage() {
   return (
@@ -23,13 +22,8 @@ export default function LoginPage() {
               </p>
             </div>
           </div>
-          <div className="grid gap-3 text-sm text-slate-300">
-            <div className="rounded-2xl bg-white/8 p-4">
-              Email: `{FRONTEND_STUDENT.email}`
-            </div>
-            <div className="rounded-2xl bg-white/8 p-4">
-              Lozinka: `{FRONTEND_STUDENT.password}`
-            </div>
+          <div className="rounded-2xl bg-white/8 p-4 text-sm text-slate-300">
+            Studentski pristup je lokalni i ostaje samo unutar ove frontend aplikacije.
           </div>
         </Card>
 
